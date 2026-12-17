@@ -1,0 +1,20 @@
+{
+  "name": "sprachen-lernen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch:sources": "tsx tools/fetch-sources.ts",
+    "build:lexicon": "tsx tools/build-lexicon.ts",
+    "jobs": "tsx tools/jobs.ts",
+    "validate": "tsx tools/validate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

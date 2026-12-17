@@ -1,0 +1,200 @@
+// Builds the lexicon drafts the workers start from: a frequency-ranked lemma list with Wiktionary
+// senses, inflection tables, stress and IPA, plus Tatoeba example candidates. No AI involved.
+//
+// Usage: npm run build:lexicon -- [ru|ro] [--forms=12000] [--keep=3200]
+// Input:  content/sources/ (npm run fetch:sources)
+// Output: content/build/<course>/lexicon.json  the drafts, ranked
+//         content/build/<course>/dict.tsv      every written form Wiktionary knows (Russian: with stress), for the checker
+
+import fs from "node:fs";
+import path from "node:path";
+import readline from "node:readline";
+import { COURSES } from "../content/courses.ts";
+import type { CourseId, Draft, Pos } from "../content/schema.ts";
+import { allForms, canonical, ownForms, cleanRu, convertForms, glossesOf, ipaOf, key, mapPos, referredLemmas, usableSenses, validHeadword, type KEntry } from "./core/wiktionary.ts";
+import { buildDir, coursesFromArgs, parseArgs, sourcesDir, wordId, writeJson } from "./lib.ts";
+
+const { flags, rest } = parseArgs();
+const FORMS = Number(flags.forms ?? 12000);
+const KEEP = Number(flags.keep ?? 3200);
+const CANDIDATES = 8;
+
+async function* lines(file: string) {
+  const rl = readline.createInterface({ input: fs.createReadStream(file), crlfDelay: Infinity });
+  for await (const line of rl) if (line) yield line;
+}
+
+const plain = (s: string) => s.normalize("NFD").replace(/[́̀]/g, "").normalize("NFC");
+const lemmaWord = (course: CourseId, w: string) => (course === "ro" ? plain(w).replaceAll("ş", "ș").replaceAll("ţ", "ț") : plain(w));
+const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
+
+function readFrequency(course: CourseId, limit: number) {
+  const merged = new Map<string, number>();
+  for (const line of fs.readFileSync(path.join(sourcesDir(), `${course}_50k.txt`), "utf8").split("\n")) {
+    const [raw, n] = line.trim().split(" ");
+    if (!raw || !n || !/^\p{L}+(-\p{L}+)?$/u.test(raw)) continue;
+    const k = key(course, raw);
+    merged.set(k, (merged.get(k) ?? 0) + Number(n));
+    if (merged.size >= limit) break;
+  }
+  return merged;
+}
+
+async function build(course: CourseId) {
+  const kaikki = path.join(sourcesDir(), "kaikki", `${course}.jsonl`);
+  const t0 = Date.now();
+
+  // Pass 1: which written forms point to which lemmas; which lemmas are usable; the spelling dictionary.
+  const formmap = new Map<string, Set<string>>();
+  const valid = new Set<string>();
+  const dict = new Map<string, Set<string>>();
+  const participles = new Set<string>(); // verb participle forms: no headword bonus for a noun/adj spelled the same (văzut, fost)
+  const link = (form: string, lemmaKey: string) => {
+    const k = key(course, form);
+    if (!formmap.has(k)) formmap.set(k, new Set());
+    formmap.get(k)!.add(lemmaKey);
+  };
+  const spell = (form: string) => {
+    const k = key(course, form);
+    if (!dict.has(k)) dict.set(k, new Set());
+    dict.get(k)!.add(course === "ru" ? cleanRu(form.toLowerCase()) : form.toLowerCase().normalize("NFC"));
+  };
+  for await (const line of lines(kaikki)) {
+    const e = JSON.parse(line) as KEntry;
+    if (e.lang_code !== course) continue;
+    const forms = allForms(course, e);
+    const head = course === "ru" ? (canonical(e) ?? e.word) : e.word;
+    if (validHeadword(course, e.word) && !head.includes(" ")) spell(head);
+    // Multi-word forms (Romanian "să rezolve", Russian "бу́ду чита́ть"): each word counts; table labels like "1st conjugation" do not.
+    for (const f of forms) if (!/\d|conjugation|declension/.test(f.form)) for (const w of f.form.split(" ")) if (w) spell(w);
+    const pos = mapPos(e.pos);
+    if (!pos) continue;
+    const word = lemmaWord(course, e.word);
+    for (const target of referredLemmas(e)) link(word, `${lemmaWord(course, target)}|${pos}`);
+    if (!validHeadword(course, word) || !usableSenses(e).length) continue;
+    const lk = `${word}|${pos}`;
+    valid.add(lk);
+    link(word, lk);
+    for (const f of ownForms(course, e)) if (!f.form.includes(" ")) link(f.form, lk);
+    if (pos === "verb") for (const f of forms) if (f.tags?.includes("participle")) participles.add(key(course, f.form));
+  }
+  console.log(`${course}: Wiktionary pass 1 in ${((Date.now() - t0) / 1000).toFixed(0)} s: ${valid.size} usable lemmas, ${dict.size} written forms`);
+
+  // Rank: subtitle counts per lemma. An ambiguous form's count is shared among its lemmas in proportion to
+  // their current scores (a few EM rounds), so "стали" mostly counts for стать, not for сталь.
+  const freq = readFrequency(course, FORMS);
+  // One-letter forms only count for a lemma spelled that way (subtitle "п" is not параграф).
+  const cands = [...freq].map(([form, count]) => ({
+    form,
+    count,
+    lemmas: [...(formmap.get(form) ?? [])].filter((l) => valid.has(l) && (form.length > 1 || key(course, l.split("|")[0]) === form) && !(l.endsWith("|noun") && l.split("|")[0].length === 1)),
+  }));
+  let score = new Map<string, number>();
+  for (let round = 0; round < 8; round++) {
+    const next = new Map<string, number>();
+    for (const c of cands) {
+      // A form that is itself the lemma's headword (cine → cine, not the plural of cină) is the likelier reading.
+      // Not for Romanian verbs: their bare infinitive (adresa, masa, lista) is spelled like the definite form of a noun
+      // (adresa "the address"), and the noun is by far the more common reading.
+      const bonus = (l: string) => key(course, l.split("|")[0]) === c.form && !participles.has(c.form) && !(course === "ro" && l.endsWith("|verb"));
+      const weights = c.lemmas.map((l) => (bonus(l) ? 10 : 1) * (round === 0 ? 1 : (score.get(l) ?? 0) + 1e-9));
+      const sum = weights.reduce((a, b) => a + b, 0);
+      c.lemmas.forEach((l, i) => next.set(l, (next.get(l) ?? 0) + (c.count * weights[i]) / sum));
+    }
+    score = next;
+  }
+  const top = [...score].sort((a, b) => b[1] - a[1]).slice(0, KEEP);
+  const topSet = new Map(top.map(([lk, count], i) => [lk, { rank: i + 1, count: Math.round(count) }]));
+  const seen = new Map<string, string[]>();
+  for (const c of cands.sort((a, b) => b.count - a.count)) for (const l of c.lemmas) if (topSet.has(l)) seen.set(l, [...(seen.get(l) ?? []), c.form]);
+  const covered = cands.filter((c) => c.lemmas.length).reduce((a, c) => a + c.count, 0) / cands.reduce((a, c) => a + c.count, 0);
+  console.log(`${course}: ${freq.size} frequency forms, ${(covered * 100).toFixed(1)}% of tokens matched to a lemma; kept top ${top.length}`);
+
+  // Pass 2: details for the kept lemmas.
+  const details = new Map<string, { glosses: string[]; stressed: string | null; ipa: string | null; forms: Draft["forms"] }>();
+  for await (const line of lines(kaikki)) {
+    if (!line.includes(`"lang_code": "${course}"`)) continue;
+    const e = JSON.parse(line) as KEntry;
+    const pos = mapPos(e.pos);
+    if (e.lang_code !== course || !pos) continue;
+    const lk = `${lemmaWord(course, e.word)}|${pos}`;
+    if (!topSet.has(lk) || !usableSenses(e).length) continue;
+    const d = details.get(lk) ?? { glosses: [], stressed: null, ipa: null, forms: null };
+    // The canonical form sometimes carries extras ("с (s)"); it must spell the lemma.
+    const written = course === "ru" ? cleanRu((canonical(e) ?? e.word).split(" (")[0]) : null;
+    const stressed = written === null ? null : plain(written) === lemmaWord(course, e.word) ? written : cleanRu(e.word);
+    const glosses = glossesOf(e);
+    // Homographs with different stress (за́мок / замо́к) get their stress in front of their senses.
+    const tag = course === "ru" && d.stressed && stressed !== d.stressed ? `(${stressed}) ` : "";
+    d.glosses.push(...glosses.map((g) => tag + g));
+    d.stressed ??= stressed;
+    d.ipa ??= ipaOf(e);
+    d.forms ??= convertForms(course, pos, e, (w) => score.get(`${lemmaWord(course, w)}|verb`) ?? 0);
+    details.set(lk, d);
+  }
+
+  // Tatoeba sentences that have an English translation.
+  const tat = path.join(sourcesDir(), "tatoeba");
+  const code = COURSES[course].tatoeba;
+  const toEng = new Map<number, number>();
+  for await (const line of lines(path.join(tat, `${code}-eng_links.tsv`))) {
+    const [a, b] = line.split("\t").map(Number);
+    if (!toEng.has(a)) toEng.set(a, b);
+  }
+  const lemmaSentences = new Map<string, { id: number; text: string; words: number }[]>();
+  for await (const line of lines(path.join(tat, `${code}_sentences.tsv`))) {
+    const [id, , text] = line.split("\t");
+    if (!toEng.has(Number(id))) continue;
+    const words = wordsOf(text);
+    if (words.length < 3 || words.length > 14) continue;
+    const hit = new Set(words.flatMap((w) => [...(formmap.get(key(course, w)) ?? [])].filter((l) => topSet.has(l))));
+    for (const l of hit) {
+      const list = lemmaSentences.get(l) ?? [];
+      if (list.length < 300) list.push({ id: Number(id), text, words: words.length });
+      lemmaSentences.set(l, list);
+    }
+  }
+  const engNeeded = new Set<number>();
+  const picked = new Map<string, { id: number; text: string }[]>();
+  for (const [l, list] of lemmaSentences) {
+    const unique = [...new Map(list.map((s) => [s.text.toLowerCase(), s])).values()].sort((a, b) => a.words - b.words);
+    const n = Math.min(CANDIDATES, unique.length);
+    const choice = Array.from({ length: n }, (_, i) => unique[Math.floor(((i + 0.5) * unique.length) / n)]);
+    picked.set(l, choice);
+    for (const s of choice) engNeeded.add(toEng.get(s.id)!);
+  }
+  const eng = new Map<number, string>();
+  for await (const line of lines(path.join(tat, "eng_sentences.tsv"))) {
+    const [id, , text] = line.split("\t");
+    if (engNeeded.has(Number(id))) eng.set(Number(id), text);
+  }
+
+  const drafts: Draft[] = top.map(([lk]) => {
+    const [lemma, pos] = lk.split("|") as [string, Pos];
+    const d = details.get(lk)!;
+    return {
+      id: wordId(course, lemma, pos),
+      ...topSet.get(lk)!,
+      lemma,
+      pos,
+      stressed: d.stressed,
+      ipa: d.ipa,
+      glosses: d.glosses.slice(0, 8),
+      forms: d.forms,
+      seen: (seen.get(lk) ?? []).slice(0, 6),
+      candidates: (picked.get(lk) ?? []).map((s) => ({ id: s.id, text: s.text, en: eng.get(toEng.get(s.id)!) ?? "" })).filter((s) => s.en),
+    };
+  });
+
+  const dir = buildDir(course);
+  writeJson(path.join(dir, "lexicon.json"), { builtAt: new Date().toISOString(), formsRead: freq.size, lemmas: drafts });
+  fs.writeFileSync(path.join(dir, "dict.tsv"), [...dict].map(([k, v]) => `${k}\t${[...v].join("|")}`).join("\n") + "\n");
+  const pct = (f: (d: Draft) => boolean) => `${((drafts.filter(f).length / drafts.length) * 100).toFixed(0)}%`;
+  const inflecting = (d: Draft) => d.pos === "noun" || d.pos === "verb" || d.pos === "adj";
+  console.log(
+    `${course}: ${drafts.length} drafts in ${((Date.now() - t0) / 1000).toFixed(0)} s. Inflection table ${pct((d) => !inflecting(d) || !!d.forms)}, IPA ${pct((d) => !!d.ipa)}, ` +
+      `3+ Tatoeba candidates ${pct((d) => d.candidates.length >= 3)} → ${path.relative(process.cwd(), dir)}/`,
+  );
+}
+
+for (const course of coursesFromArgs(rest)) await build(course);

@@ -1,0 +1,9 @@
+node_modules/
+# Downloaded open data (re-create with: npm run fetch:sources)
+content/sources/
+# Derived data (re-create with: npm run build:lexicon)
+content/build/
+# Reference copy of the Nordlys site (someone else's content, keep it out of the repo)
+scraped/
+# Job files and worker results
+jobs/
