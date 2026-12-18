@@ -41,6 +41,10 @@ npm run jobs -- prepare ru --count=64                  # prepare jobs without a 
 
 A job file holds the drafts and the task; instructions and answer schema are shared per course (`jobs/<course>/words.instructions.md`, `.schema.json`). Workers follow [tools/WORKER.md](tools/WORKER.md).
 
+## Core words and curation
+
+Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000.
+
 ## What the checker verifies
 
 - The answer matches the schema and covers exactly the requested lemmas, in order.
@@ -66,6 +70,5 @@ For personal use.
 
 ## Next steps
 
-1. Run the sessions (`/vocab-session`) until both courses have 2,500 words.
-2. Curate: subtitles over-represent drama vocabulary and miss everyday words (months, food, authorities). Compare with official level lists (Russian: TRKI lexical minimum; Romanian: Descrierea minimală) and add what is missing.
-3. Grammar lessons, reading texts and tests, then the app.
+1. Grammar lessons (Russian cases and aspect, Romanian articles, subjunctive and the "o să" future), reading texts and tests.
+2. The app.

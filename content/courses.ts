@@ -52,7 +52,7 @@ Pronunciation "simple": English-friendly respelling with the stressed syllable i
 
 Explanations: point out aspect (and the partner verb), case government, movable stress and the one or two forms a learner gets wrong. Learners are English speakers who know no other Slavic language.
 
-If the task says a lemma has no inflection table, write "forms" yourself: nouns "ru-noun" with all six cases in singular and plural (accusative of animate masculine nouns and of animate plurals equals the genitive); verbs "ru-verb" ("nonPast" is the present for imperfective verbs, the simple future for perfective verbs); adjectives "ru-adj"; every form with stress marks.`,
+If the task says a lemma has no inflection table, write "forms" yourself: nouns "ru-noun" with all six cases in singular and plural (accusative of animate masculine nouns and of animate plurals equals the genitive); verbs "ru-verb" ("nonPast" is the present for imperfective verbs, the simple future for perfective verbs; null for the persons of impersonal verbs like тошни́т); adjectives "ru-adj"; every form with stress marks.`,
   },
   ro: {
     id: "ro",
@@ -73,7 +73,7 @@ Pronunciation "simple": English-friendly respelling with the stressed syllable i
 
 Explanations: point out gender (especially the neuter, which is masculine in the singular and feminine in the plural), the enclitic definite article, the verb group where it matters, and where Romanian resembles Latin, Italian, French or English (memory aids) or has false friends. Learners are English speakers who may know some French, Spanish or Italian.
 
-If the task says a lemma has no inflection table, write "forms" yourself: nouns "ro-noun" (sgIndef with "un"/"o", the other forms enclitic: "omul", "oamenii", "omului", "oamenilor"; null for forms that do not exist, so plural-only nouns like ochelari have null singular forms; replace a given table that puts plural forms in the singular slots); verbs "ro-verb" (infinitive with "a", group I, I-ez, II, III, IV, IV-esc, IV-ăsc or irregular, present without pronouns, conjunctive3 with "să"); adjectives "ro-adj" (masculine/feminine singular and plural).`,
+If the task says a lemma has no inflection table, write "forms" yourself: nouns "ro-noun" (sgIndef with "un"/"o", the other forms enclitic: "omul", "oamenii", "omului", "oamenilor"; null for forms that do not exist, so plural-only nouns like ochelari have null singular forms; replace a given table that puts plural forms in the singular slots); verbs "ro-verb" (infinitive with "a", group I, I-ez, II, III, IV, IV-esc, IV-ăsc or irregular, present without pronouns, null for the persons of impersonal verbs like plouă, conjunctive3 with "să"); adjectives "ro-adj" (masculine/feminine singular and plural).`,
   },
 };
 

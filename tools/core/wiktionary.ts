@@ -73,7 +73,12 @@ const BAD_SENSE = new Set(["archaic", "obsolete", "dated", "rare", "misspelling"
 /** Senses a learner may need: not form-of/alt-of, not archaic etc. */
 export function usableSenses(e: KEntry): KSense[] {
   return (e.senses ?? []).filter(
-    (s) => s.glosses?.length && !s.form_of && !s.alt_of && !(s.tags ?? []).some((t) => BAD_SENSE.has(t) || t === "form-of" || t === "alt-of"),
+    // Derived nouns carry a "form-of" tag next to "noun-from-verb" (роди́тель, сто́имость) but are lemmas of their own.
+    (s) =>
+      s.glosses?.length &&
+      !s.form_of &&
+      !s.alt_of &&
+      !(s.tags ?? []).some((t) => BAD_SENSE.has(t) || (t === "form-of" && !s.tags?.includes("noun-from-verb")) || t === "alt-of"),
   );
 }
 
@@ -200,7 +205,7 @@ function ruNoun(e: KEntry): Forms | null {
  */
 // Suppletive pairs the rules below cannot see.
 // null: Wiktionary's partner is archaic (полага́ть "suppose" has no perfective; положи́ть belongs to класть).
-const RU_PARTNERS: Record<string, string | null> = { говорить: "сказа́ть", класть: "положи́ть", положить: "класть", ловить: "пойма́ть", полагать: null, носить: null, помнить: null, обожать: null, погодить: null, приготовить: "гото́вить", съесть: "есть", сходить: "ходи́ть", ценить: "оцени́ть", посадить: "сажа́ть", уважать: null, повторить: "повторя́ть", поделать: null, творить: "сотвори́ть" };
+const RU_PARTNERS: Record<string, string | null> = { говорить: "сказа́ть", класть: "положи́ть", положить: "класть", ловить: "пойма́ть", полагать: null, носить: null, помнить: null, обожать: null, погодить: null, приготовить: "гото́вить", съесть: "есть", сходить: "ходи́ть", стирать: "постира́ть", ценить: "оцени́ть", посадить: "сажа́ть", уважать: null, повторить: "повторя́ть", поделать: null, творить: "сотвори́ть" };
 
 function pickPartner(e: KEntry, aspect: string, candidates: string[], popularity: (word: string) => number): string | null {
   const lemma = key("ru", e.word);

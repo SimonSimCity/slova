@@ -83,7 +83,9 @@ export const RuNounForms = z.object({
   plural: RuCases.nullable().describe("null for singulare tantum"),
 });
 
-const PersonForms = z.object({ sg1: z.string(), sg2: z.string(), sg3: z.string(), pl1: z.string(), pl2: z.string(), pl3: z.string() });
+// null for persons a verb does not use: impersonal verbs have only the 3rd person singular (plouă, тошни́т).
+const Person = z.string().nullable();
+const PersonForms = z.object({ sg1: Person, sg2: Person, sg3: z.string(), pl1: Person, pl2: Person, pl3: Person });
 
 export const RuVerbForms = z.object({
   kind: z.literal("ru-verb"),

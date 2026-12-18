@@ -3,6 +3,7 @@
 // a worker writes the English explanations, picks examples, sets level and tags, or drops the lemma.
 //
 //   npm run jobs -- session [--words=256] [--per-job=16] [--per-agent=4]  # next session: prepares jobs, prints one brief per subagent
+//   npm run jobs -- session --core                                        # jobs for the core words of content/courses/<course>/core.txt
 //   npm run jobs -- progress                                              # how far each course is
 //   npm run jobs -- check jobs/ru/ru-words-0001.json                      # a worker checks its own result until it passes
 //   npm run jobs -- ingest [ru|ro]                                        # merges finished results into content/courses/<course>/words.json
@@ -19,7 +20,7 @@ import { COURSES } from "../content/courses.ts";
 import { COURSE_IDS, CourseId, LEVELS, type Draft, type WordEntry, type WordsFile } from "../content/schema.ts";
 import { checkEntries, printIssues } from "./core/check.ts";
 import { key } from "./core/wiktionary.ts";
-import { answerSchemaFor, loadWords, pendingDrafts, saveWords, toEntries, wordsInstructions, wordsTask } from "./core/words.ts";
+import { answerSchemaFor, coreWords, loadWords, pendingDrafts, saveWords, toEntries, wordsInstructions, wordsTask } from "./core/words.ts";
 import { chunk, parseArgs, readJson, ROOT, writeJson } from "./lib.ts";
 
 type Job = {
@@ -60,9 +61,11 @@ function nextNumber(course: CourseId) {
   return nums.length ? Math.max(...nums) + 1 : 1;
 }
 
-function prepare(course: CourseId, count: number, perJob: number) {
+function prepare(course: CourseId, count: number, perJob: number, only?: Set<string>) {
   const queued = new Set(listJobs(course).flatMap(({ job }) => job.input.drafts.map((d) => d.id)));
-  const todo = pendingDrafts(course, loadWords(course)).filter((d) => !queued.has(d.id)).slice(0, count);
+  const todo = pendingDrafts(course, loadWords(course))
+    .filter((d) => !queued.has(d.id) && (!only || only.has(d.id)))
+    .slice(0, count);
   // Instructions and schema are rewritten on every prepare, so rule changes reach the next jobs.
   const instructions = path.join(jobDir(course), "words.instructions.md");
   const schema = path.join(jobDir(course), "words.schema.json");
@@ -99,6 +102,12 @@ function session(flags: Record<string, string>) {
     const open = listJobs(course);
     if (open.length) {
       console.log(`${course}: ${open.length} unfinished jobs from an earlier session; reusing them`);
+      continue;
+    }
+    if (flags.core) {
+      // Core words from the official lists, whatever the course size; curation then retires as many weak cards.
+      const created = prepare(course, Infinity, perJob, new Set(coreWords(course).keys()));
+      console.log(`${course}: ${created.length ? `core words, ${created.length} jobs` : "all core words written"}`);
       continue;
     }
     const missing = courseTotal(course) - loadWords(course).entries.length;

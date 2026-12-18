@@ -5,6 +5,7 @@
 // Input:  content/sources/ (npm run fetch:sources)
 // Output: content/build/<course>/lexicon.json  the drafts, ranked
 //         content/build/<course>/dict.tsv      every written form Wiktionary knows (Russian: with stress), for the checker
+// Also kept: content/courses/<course>/core.txt, core words from the official lists, whatever their frequency.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -12,6 +13,7 @@ import readline from "node:readline";
 import { COURSES } from "../content/courses.ts";
 import type { CourseId, Draft, Pos } from "../content/schema.ts";
 import { allForms, canonical, ownForms, cleanRu, convertForms, glossesOf, ipaOf, key, mapPos, referredLemmas, usableSenses, validHeadword, type KEntry } from "./core/wiktionary.ts";
+import { coreWords } from "./core/words.ts";
 import { buildDir, coursesFromArgs, parseArgs, sourcesDir, wordId, writeJson } from "./lib.ts";
 
 const { flags, rest } = parseArgs();
@@ -103,8 +105,21 @@ async function build(course: CourseId) {
     }
     score = next;
   }
-  const top = [...score].sort((a, b) => b[1] - a[1]).slice(0, KEEP);
+  const ranked = [...score].sort((a, b) => b[1] - a[1]);
+  const top = ranked.slice(0, KEEP);
   const topSet = new Map(top.map(([lk, count], i) => [lk, { rank: i + 1, count: Math.round(count) }]));
+  // Core words from the official lists are kept even below the cut-off: subtitles under-count everyday words
+  // (colours, months, food), so they would never come up by frequency alone.
+  const rankOf = new Map(ranked.map(([lk], i) => [lk, i + 1]));
+  const unknownCore: string[] = [];
+  for (const id of coreWords(course).keys()) {
+    const [, lemma, pos] = id.split(":");
+    const lk = `${lemmaWord(course, lemma)}|${pos}`;
+    if (topSet.has(lk)) continue;
+    if (!valid.has(lk)) unknownCore.push(lk);
+    else topSet.set(lk, { rank: rankOf.get(lk) ?? ranked.length + 1, count: Math.round(score.get(lk) ?? 0) });
+  }
+  if (unknownCore.length) console.log(`${course}: core words not in Wiktionary with that part of speech: ${unknownCore.join(", ")}`);
   const seen = new Map<string, string[]>();
   for (const c of cands.sort((a, b) => b.count - a.count)) for (const l of c.lemmas) if (topSet.has(l)) seen.set(l, [...(seen.get(l) ?? []), c.form]);
   const covered = cands.filter((c) => c.lemmas.length).reduce((a, c) => a + c.count, 0) / cands.reduce((a, c) => a + c.count, 0);
@@ -169,7 +184,7 @@ async function build(course: CourseId) {
     if (engNeeded.has(Number(id))) eng.set(Number(id), text);
   }
 
-  const drafts: Draft[] = top.map(([lk]) => {
+  const drafts: Draft[] = [...topSet.keys()].filter((lk) => details.has(lk)).map((lk) => {
     const [lemma, pos] = lk.split("|") as [string, Pos];
     const d = details.get(lk)!;
     return {

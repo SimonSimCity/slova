@@ -52,6 +52,26 @@ export function wordsInstructions(course: CourseId) {
   return `${SHARED_GUIDE}\n\nAllowed tags: ${tags}\n\n${COURSES[course].styleGuide}`;
 }
 
+/**
+ * content/courses/<course>/core.txt: core words from the official lists that subtitles under-count, one "lemma pos" per
+ * line; a "# --- A1 ---" style header gives the level of the lines below it. Keys are lexicon ids (course:lemma:pos).
+ */
+export function coreWords(course: CourseId): Map<string, Level | null> {
+  const file = path.join(courseDir(course), "core.txt");
+  const out = new Map<string, Level | null>();
+  if (!fs.existsSync(file)) return out;
+  let level: Level | null = null;
+  for (const raw of fs.readFileSync(file, "utf8").split("\n")) {
+    const header = raw.match(/^#\s*---\s*(A1|A2|B1)\b/);
+    if (header) level = header[1] as Level;
+    const line = raw.replace(/#.*/, "").trim();
+    if (!line) continue;
+    const cut = line.lastIndexOf(" ");
+    out.set(`${course}:${line.slice(0, cut).normalize("NFC")}:${line.slice(cut + 1)}`, level);
+  }
+  return out;
+}
+
 export function suggestedLevel(course: CourseId, rank: number): Level {
   const t = COURSES[course].levelTargets;
   if (rank <= t.A1) return "A1";
@@ -69,11 +89,16 @@ function flatForms(forms: object): string {
 
 /** `existing`: entries already in the course, so a worker sees when a lemma already has a card under another part of speech. */
 export function wordsTask(course: CourseId, drafts: Draft[], existing: { lemma: string; pos: string; translations: string[] }[] = []) {
+  const core = coreWords(course);
   const blocks = drafts.map((d, i) => {
     const same = existing.filter((e) => e.lemma === d.lemma && e.pos !== d.pos);
     const inflects = d.pos === "noun" || d.pos === "verb" || d.pos === "adj";
+    const isCore = core.has(d.id);
     const lines = [
-      `### ${i + 1}. lemma "${d.lemma}", pos ${d.pos}, rank ${d.rank}, suggested level ${suggestedLevel(course, d.rank)}`,
+      `### ${i + 1}. lemma "${d.lemma}", pos ${d.pos}, rank ${d.rank}, suggested level ${isCore ? (core.get(d.id) ?? "A1 or A2, by how basic it is") : suggestedLevel(course, d.rank)}`,
+      isCore
+        ? `Core word from the official ${course === "ru" ? "TRKI" : "Descrierea minimală"} lists: subtitles under-count it, so ignore the rank. Keep it unless it is the same word as an existing card.`
+        : null,
       course === "ru" ? `Stressed: ${d.stressed}` : null,
       d.ipa ? `IPA (Wiktionary): ${d.ipa}` : `IPA: none in Wiktionary; write pronunciation.ipa yourself`,
       `Wiktionary senses: ${d.glosses.join(" | ") || "(none)"}`,
