@@ -4,6 +4,9 @@
 //
 //   npm run jobs -- session [--words=256] [--per-job=16] [--per-agent=4]  # next session: prepares jobs, prints one brief per subagent
 //   npm run jobs -- session --core                                        # jobs for the core words of content/courses/<course>/core.txt
+//   npm run jobs -- session --grammar [--lessons=8] [--only=id,…] [--per-agent=2]  # grammar lessons from content/courses/<course>/grammar-syllabus.json
+//   npm run jobs -- sentences ru 'в \S+е\b' [--level=A1] [--limit=30]        # Tatoeba sentences for a grammar pattern, easiest vocabulary first
+//   npm run jobs -- word ru книга                                         # a word card's level and inflection table
 //   npm run jobs -- progress                                              # how far each course is
 //   npm run jobs -- check jobs/ru/ru-words-0001.json                      # a worker checks its own result until it passes
 //   npm run jobs -- ingest [ru|ro]                                        # merges finished results into content/courses/<course>/words.json
@@ -17,36 +20,34 @@ import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { COURSES } from "../content/courses.ts";
-import { COURSE_IDS, CourseId, LEVELS, type Draft, type WordEntry, type WordsFile } from "../content/schema.ts";
+import { COURSE_IDS, CourseId, Level, LEVELS, type Draft, type GrammarLesson, type SyllabusLesson, type WordEntry, type WordsFile } from "../content/schema.ts";
 import { checkEntries, printIssues } from "./core/check.ts";
+import { checkLesson, grammarAnswerSchema, grammarInstructions, grammarTask, loadGrammar, loadSyllabus, pendingLessons, saveGrammar, searchSentences, toLesson } from "./core/grammar.ts";
 import { key } from "./core/wiktionary.ts";
 import { answerSchemaFor, coreWords, loadWords, pendingDrafts, saveWords, toEntries, wordsInstructions, wordsTask } from "./core/words.ts";
 import { chunk, parseArgs, readJson, ROOT, writeJson } from "./lib.ts";
 
-type Job = {
-  id: string;
-  course: CourseId;
-  instructionsFile: string;
-  outputSchemaFile: string;
-  task: string;
-  outputFile: string;
-  input: { drafts: Draft[] };
-};
+type Kind = "words" | "grammar";
+type JobBase = { id: string; course: CourseId; instructionsFile: string; outputSchemaFile: string; task: string; outputFile: string };
+type WordsJob = JobBase & { kind?: "words"; input: { drafts: Draft[] } };
+type GrammarJob = JobBase & { kind: "grammar"; input: { lesson: SyllabusLesson } };
+type Job = WordsJob | GrammarJob;
+const kindOf = (job: Job): Kind => job.kind ?? "words";
 
 const JOBS = path.join(ROOT, "jobs");
 const rel = (p: string) => path.relative(ROOT, p);
 const jobDir = (course: CourseId) => path.join(JOBS, course);
 const doneDir = (course: CourseId) => path.join(jobDir(course), "done");
-const isJobFile = (f: string) => /^(ru|ro)-words-\d+\.json$/.test(f);
+const isJobFile = (f: string, kind?: Kind) => new RegExp(`^(ru|ro)-(${kind ?? "words|grammar"})-\\d+\\.json$`).test(f);
 const courseTotal = (course: CourseId) => Object.values(COURSES[course].levelTargets).reduce((a, b) => a + b, 0);
 
-function listJobs(course?: CourseId): { file: string; job: Job; ready: boolean }[] {
+function listJobs(course?: CourseId, kind?: Kind): { file: string; job: Job; ready: boolean }[] {
   return (course ? [course] : COURSE_IDS).flatMap((c) => {
     const dir = jobDir(c);
     if (!fs.existsSync(dir)) return [];
     return fs
       .readdirSync(dir)
-      .filter(isJobFile)
+      .filter((f) => isJobFile(f, kind))
       .sort()
       .map((f) => {
         const job = readJson<Job>(path.join(dir, f));
@@ -55,14 +56,14 @@ function listJobs(course?: CourseId): { file: string; job: Job; ready: boolean }
   });
 }
 
-function nextNumber(course: CourseId) {
+function nextNumber(course: CourseId, kind: Kind = "words") {
   const all = [jobDir(course), doneDir(course)].flatMap((d) => (fs.existsSync(d) ? fs.readdirSync(d) : []));
-  const nums = all.map((f) => f.match(/^(?:ru|ro)-words-(\d+)\.json$/)?.[1]).filter(Boolean).map(Number);
+  const nums = all.map((f) => f.match(new RegExp(`^(?:ru|ro)-${kind}-(\\d+)\\.json$`))?.[1]).filter(Boolean).map(Number);
   return nums.length ? Math.max(...nums) + 1 : 1;
 }
 
 function prepare(course: CourseId, count: number, perJob: number, only?: Set<string>) {
-  const queued = new Set(listJobs(course).flatMap(({ job }) => job.input.drafts.map((d) => d.id)));
+  const queued = new Set(listJobs(course, "words").flatMap(({ job }) => (job as WordsJob).input.drafts.map((d) => d.id)));
   const todo = pendingDrafts(course, loadWords(course))
     .filter((d) => !queued.has(d.id) && (!only || only.has(d.id)))
     .slice(0, count);
@@ -75,7 +76,7 @@ function prepare(course: CourseId, count: number, perJob: number, only?: Set<str
   let n = nextNumber(course);
   return chunk(todo, perJob).map((drafts) => {
     const id = `${course}-words-${String(n++).padStart(4, "0")}`;
-    const job: Job = {
+    const job: WordsJob = {
       id,
       course,
       instructionsFile: rel(instructions),
@@ -90,6 +91,62 @@ function prepare(course: CourseId, count: number, perJob: number, only?: Set<str
   });
 }
 
+/** One job per grammar lesson of the syllabus that is neither written nor queued. */
+function prepareGrammar(course: CourseId, count: number, only?: Set<string>) {
+  const queued = new Set(listJobs(course, "grammar").map(({ job }) => (job as GrammarJob).input.lesson.id));
+  const todo = pendingLessons(course).filter((l) => !queued.has(l.id) && (!only || only.has(l.id))).slice(0, count);
+  const instructions = path.join(jobDir(course), "grammar.instructions.md");
+  const schema = path.join(jobDir(course), "grammar.schema.json");
+  fs.mkdirSync(jobDir(course), { recursive: true });
+  fs.writeFileSync(instructions, grammarInstructions(course) + "\n");
+  writeJson(schema, z.toJSONSchema(grammarAnswerSchema));
+  let n = nextNumber(course, "grammar");
+  return todo.map((lesson) => {
+    const id = `${course}-grammar-${String(n++).padStart(4, "0")}`;
+    const job: GrammarJob = {
+      id,
+      course,
+      kind: "grammar",
+      instructionsFile: rel(instructions),
+      outputSchemaFile: rel(schema),
+      task: grammarTask(course, lesson),
+      outputFile: rel(path.join(jobDir(course), `${id}.result.json`)),
+      input: { lesson },
+    };
+    const file = path.join(jobDir(course), `${id}.json`);
+    writeJson(file, job);
+    return file;
+  });
+}
+
+/** Grammar session: merges finished lessons, prepares the next ones and prints one brief per subagent. */
+function grammarSession(flags: Record<string, string>) {
+  const count = Number(flags.lessons ?? 8);
+  const perAgent = Number(flags["per-agent"] ?? 2);
+  const only = flags.only ? new Set(flags.only.split(",")) : undefined;
+  for (const course of COURSE_IDS) {
+    if (listJobs(course, "grammar").some((j) => j.ready)) ingest(course);
+    const open = listJobs(course, "grammar");
+    if (open.length) {
+      console.log(`${course}: ${open.length} unfinished lesson jobs from an earlier session; reusing them`);
+      continue;
+    }
+    const created = prepareGrammar(course, count, only && new Set([...only].filter((id) => id.startsWith(`${course}:`))));
+    console.log(`${course}: ${created.length ? `${created.length} lessons` : "no lessons to write"}`);
+  }
+  printBriefs("grammar", perAgent);
+}
+
+function printBriefs(kind: Kind, perAgent: number) {
+  const bundles = COURSE_IDS.flatMap((course) => chunk(listJobs(course, kind), perAgent).map((b) => b.map((j) => rel(j.file))));
+  if (!bundles.length) return console.log("\nNothing to do.");
+  console.log(`\nStart ${bundles.length} subagents, all at once, each with this brief:\n`);
+  bundles.forEach((files, i) => {
+    console.log(`--- agent ${i + 1} ---`);
+    console.log(`Work in ${ROOT}. Read tools/WORKER.md and follow it. Your job files, in order:\n${files.join("\n")}\n`);
+  });
+}
+
 /** Merges finished jobs, prepares the next jobs per course and prints one brief per subagent. */
 function session(flags: Record<string, string>) {
   const words = Number(flags.words ?? 256);
@@ -98,8 +155,8 @@ function session(flags: Record<string, string>) {
 
   for (const course of COURSE_IDS) {
     // Jobs still in the folder after merging are unfinished or failed their check: the next agent fixes them.
-    if (listJobs(course).some((j) => j.ready)) ingest(course);
-    const open = listJobs(course);
+    if (listJobs(course, "words").some((j) => j.ready)) ingest(course);
+    const open = listJobs(course, "words");
     if (open.length) {
       console.log(`${course}: ${open.length} unfinished jobs from an earlier session; reusing them`);
       continue;
@@ -119,19 +176,13 @@ function session(flags: Record<string, string>) {
     console.log(`${course}: next ${Math.min(words, missing)} lemmas, ${created.length} jobs`);
   }
 
-  const bundles = COURSE_IDS.flatMap((course) => chunk(listJobs(course), perAgent).map((b) => b.map((j) => rel(j.file))));
-  if (!bundles.length) return console.log("\nNothing to do.");
-  console.log(`\nStart ${bundles.length} subagents, all at once, each with this brief:\n`);
-  bundles.forEach((files, i) => {
-    console.log(`--- agent ${i + 1} ---`);
-    console.log(`Work in ${ROOT}. Read tools/WORKER.md and follow it. Your job files, in order:\n${files.join("\n")}\n`);
-  });
+  printBriefs("words", perAgent);
 }
 
 /** Example sentences of other jobs' results that are already written (parallel workers), by sentence key. */
 function siblingSentences(job: Job): Map<string, string> {
   const out = new Map<string, string>();
-  for (const { job: other } of listJobs(job.course)) {
+  for (const { job: other } of listJobs(job.course, "words")) {
     if (other.id === job.id) continue;
     try {
       const raw = JSON.parse(fs.readFileSync(path.join(ROOT, other.outputFile), "utf8")) as { entries?: { lemma?: string; examples?: { text?: string }[] }[] };
@@ -148,19 +199,41 @@ function siblingSentences(job: Job): Map<string, string> {
  * A worker's check ("worker") also rejects sentences used by other workers' results; when merging ("ingest"), a sentence
  * that another job of the same session already added is only a warning, so the job is not lost; the session fixes it.
  */
-function checkJob(job: Job, verbose: boolean, mode: "worker" | "ingest" = "worker"): { entries: WordEntry[]; dropped: WordsFile["dropped"] } | null {
+function readResult(job: Job): unknown | null {
   const out = path.join(ROOT, job.outputFile);
   if (!fs.existsSync(out)) {
     console.log(`${job.id}: no result yet (${job.outputFile})`);
     return null;
   }
-  let raw: unknown;
   try {
-    raw = JSON.parse(fs.readFileSync(out, "utf8"));
+    return JSON.parse(fs.readFileSync(out, "utf8"));
   } catch (error) {
     console.log(`${job.id}: ERROR result is not valid JSON: ${error instanceof Error ? error.message : error}`);
     return null;
   }
+}
+
+/** Parses and checks a grammar job's result; returns the lesson on success, or null after printing the problems. */
+function checkGrammarJob(job: GrammarJob, verbose: boolean): GrammarLesson | null {
+  const raw = readResult(job);
+  if (raw === null) return null;
+  const parsed = grammarAnswerSchema.safeParse(raw);
+  if (!parsed.success) {
+    console.log(`${job.id}: ERROR answer does not match the schema:`);
+    for (const i of parsed.error.issues.slice(0, 10)) console.log(`  ${i.path.join(".")}: ${i.message}`);
+    return null;
+  }
+  const { lesson, errors } = toLesson(job.course, job.input.lesson, parsed.data);
+  const checked = checkLesson(job.course, lesson, loadGrammar(job.course).lessons);
+  errors.push(...checked.errors);
+  console.log(`${job.id} (${lesson.id}): ${lesson.sections.length} sections, ${lesson.exercises.length} exercises, ${errors.length} errors, ${checked.warnings.length} warnings`);
+  printIssues(errors, checked.warnings, verbose);
+  return errors.length ? null : lesson;
+}
+
+function checkJob(job: WordsJob, verbose: boolean, mode: "worker" | "ingest" = "worker"): { entries: WordEntry[]; dropped: WordsFile["dropped"] } | null {
+  const raw = readResult(job);
+  if (raw === null) return null;
   const parsed = answerSchemaFor(job.course).safeParse(raw);
   if (!parsed.success) {
     console.log(`${job.id}: ERROR answer does not match the schema:`);
@@ -194,15 +267,32 @@ function moveToDone(file: string, job: Job) {
   fs.renameSync(path.join(ROOT, job.outputFile), path.join(doneDir(job.course), path.basename(job.outputFile)));
 }
 
+function ingestGrammar(course: CourseId) {
+  const ready = listJobs(course, "grammar").filter((j) => j.ready);
+  if (!ready.length) return;
+  const grammar = loadGrammar(course);
+  let added = 0;
+  for (const j of ready) {
+    const lesson = checkGrammarJob(j.job as GrammarJob, false);
+    if (!lesson) continue;
+    grammar.lessons = [...grammar.lessons.filter((l) => l.id !== lesson.id), lesson];
+    saveGrammar(course, grammar);
+    moveToDone(j.file, j.job);
+    added++;
+  }
+  console.log(`${course}: added ${added} lessons; grammar.json now has ${grammar.lessons.length} of ${loadSyllabus(course).lessons.length}`);
+}
+
 function ingest(course: CourseId) {
-  const ready = listJobs(course).filter((j) => j.ready);
+  ingestGrammar(course);
+  const ready = listJobs(course, "words").filter((j) => j.ready);
   if (!ready.length) return;
   const words = loadWords(course);
   const have = new Set([...words.entries.map((e) => e.id), ...words.dropped.map((d) => d.id)]);
   let added = 0;
   let droppedCount = 0;
   for (const j of ready) {
-    const result = checkJob(j.job, false, "ingest");
+    const result = checkJob(j.job as WordsJob, false, "ingest");
     if (!result) continue;
     for (const e of result.entries) if (!have.has(e.id)) (words.entries.push(e), have.add(e.id), added++);
     for (const d of result.dropped) if (!have.has(d.id)) (words.dropped.push(d), have.add(d.id), droppedCount++);
@@ -218,9 +308,10 @@ function progress() {
     const targets = COURSES[course].levelTargets;
     const perLevel = LEVELS.map((l) => `${l} ${entries.filter((e) => e.level === l).length}/${targets[l]}`).join(", ");
     const jobs = listJobs(course);
+    const lessons = loadGrammar(course).lessons.length;
     console.log(
       `${COURSES[course].name}: words ${entries.length}/${courseTotal(course)} (${perLevel}), ${dropped.length} lemmas dropped; ` +
-        `jobs pending ${jobs.filter((j) => !j.ready).length}, ready ${jobs.filter((j) => j.ready).length}`,
+        `grammar lessons ${lessons}/${loadSyllabus(course).lessons.length}; jobs pending ${jobs.filter((j) => !j.ready).length}, ready ${jobs.filter((j) => j.ready).length}`,
     );
   }
 }
@@ -229,8 +320,24 @@ const { flags, rest } = parseArgs();
 const [command, ...args] = rest;
 switch (command) {
   case "session":
-    session(flags);
+    if (flags.grammar) grammarSession(flags);
+    else session(flags);
     break;
+  case "sentences": {
+    const course = CourseId.parse(args[0]);
+    const level = Level.parse(flags.level ?? "B1");
+    const { total, hits } = searchSentences(course, args[1], level, Number(flags.limit ?? 30));
+    console.log(`${total} sentences match; easiest first (words above ${level} in brackets, * = already used in the course):`);
+    for (const h of hits) console.log(`${h.used ? "*" : ""}[${h.id}] ${h.text} | ${h.en}${h.above.length ? `  (${h.above.join(", ")})` : ""}`);
+    break;
+  }
+  case "word": {
+    const course = CourseId.parse(args[0]);
+    const found = loadWords(course).entries.filter((e) => key(course, e.lemma) === key(course, args[1] ?? ""));
+    if (!found.length) console.log(`"${args[1]}" is not a word card in the ${course} course`);
+    for (const e of found) console.log(`${e.stressed ?? e.lemma} (${e.pos}, ${e.level}): ${e.translations.join(", ")}\n${JSON.stringify(e.forms)}`);
+    break;
+  }
   case "progress":
     progress();
     break;
@@ -244,12 +351,12 @@ switch (command) {
     break;
   case "check": {
     const job = readJson<Job>(path.resolve(args[0]));
-    process.exit(checkJob(job, true) ? 0 : 1);
+    process.exit((job.kind === "grammar" ? checkGrammarJob(job, true) : checkJob(job, true)) ? 0 : 1);
   }
   case "ingest":
     for (const c of args.length ? args.map((a) => CourseId.parse(a)) : COURSE_IDS) ingest(c);
     break;
   default:
-    console.log("Usage: npm run jobs -- session | progress | check <job.json> | ingest [course] | prepare <course> | status");
+    console.log("Usage: npm run jobs -- session [--core|--grammar] | progress | check <job.json> | ingest [course] | prepare <course> | status | sentences <course> <regex> | word <course> <lemma>");
     process.exit(1);
 }

@@ -10,7 +10,7 @@ import { cleanRu, key } from "./wiktionary.ts";
 export type Issue = { id: string; msg: string };
 
 /** All target-language strings of an entry's forms, flattened. */
-function formStrings(forms: unknown): string[] {
+export function formStrings(forms: unknown): string[] {
   if (typeof forms === "string") return [forms];
   if (forms && typeof forms === "object") {
     return Object.entries(forms).flatMap(([k, v]) => (["kind", "gender", "aspect", "group", "government"].includes(k) ? [] : formStrings(v)));
@@ -23,7 +23,7 @@ const EXPECTED_FORMS: Record<string, string> = { noun: "noun", verb: "verb", adj
 // ---------- Wiktionary spelling dictionary (content/build/<course>/dict.tsv) ----------
 
 const dicts = new Map<CourseId, Map<string, string[]> | null>();
-function dictFor(course: CourseId) {
+export function dictFor(course: CourseId) {
   if (!dicts.has(course)) {
     const file = path.join(buildDir(course), "dict.tsv");
     dicts.set(
@@ -49,7 +49,7 @@ function roKnown(dict: Map<string, string[]>, w: string): boolean {
 }
 
 /** Words of a sentence that Wiktionary does not know, or (Russian) whose stress Wiktionary gives differently. */
-function dictionaryIssues(course: CourseId, text: string): { unknown: string[]; stress: string[] } {
+export function dictionaryIssues(course: CourseId, text: string): { unknown: string[]; stress: string[] } {
   const dict = dictFor(course);
   const out = { unknown: [] as string[], stress: [] as string[] };
   if (!dict) return out;

@@ -1408,10 +1408,7 @@
     },
     "conjunctive3": "să poată",
     "participle": "putut",
-    "imperative": {
-     "sg": "poate",
-     "pl": "puteți"
-    }
+    "imperative": null
    },
    "examples": [
     {
@@ -1472,7 +1469,7 @@
     "conjunctive3": "să știe",
     "participle": "știut",
     "imperative": {
-     "sg": "știe",
+     "sg": "știi",
      "pl": "știți"
     }
    },
@@ -5416,7 +5413,7 @@
     "conjunctive3": "să audă",
     "participle": "auzit",
     "imperative": {
-     "sg": "aude",
+     "sg": "auzi",
      "pl": "auziți"
     }
    },
@@ -6996,7 +6993,7 @@
     "conjunctive3": "să ajungă",
     "participle": "ajuns",
     "imperative": {
-     "sg": "ajunge",
+     "sg": "ajungi",
      "pl": "ajungeți"
     }
    },
@@ -17372,7 +17369,7 @@
     "conjunctive3": "să doarmă",
     "participle": "dormit",
     "imperative": {
-     "sg": "doarme",
+     "sg": "dormi",
      "pl": "dormiți"
     }
    },
@@ -20102,7 +20099,7 @@
     "conjunctive3": "să tacă",
     "participle": "tăcut",
     "imperative": {
-     "sg": "tace",
+     "sg": "taci",
      "pl": "tăceți"
     }
    },
@@ -33408,7 +33405,7 @@
     "conjunctive3": "să râdă",
     "participle": "râs",
     "imperative": {
-     "sg": "râde",
+     "sg": "râzi",
      "pl": "râdeți"
     }
    },
@@ -43373,7 +43370,7 @@
    "translations": [
     "tea"
    ],
-   "explanation": "Tea, the drink; in Romania it very often means herbal tea (\"ceai de mentă\", mint tea; \"ceai de mușețel\", camomile tea). It is masculine and normally used in the singular: \"un ceai\", \"ceaiul\". \"O ceașcă de ceai\" is a cup of tea.",
+   "explanation": "Tea, the drink; in Romania it very often means herbal tea (\"ceai de mentă\", mint tea; \"ceai de mușețel\", camomile tea). It is neuter (plural \"ceaiuri\", kinds of tea) and mostly used in the singular: \"un ceai\", \"ceaiul\". \"O ceașcă de ceai\" is a cup of tea.",
    "confusions": null,
    "mnemonic": "Sounds just like \"chai\".",
    "pronunciation": {
@@ -43382,13 +43379,13 @@
    },
    "forms": {
     "kind": "ro-noun",
-    "gender": "m",
+    "gender": "n",
     "sgIndef": "un ceai",
     "sgDef": "ceaiul",
-    "plIndef": null,
-    "plDef": null,
+    "plIndef": "ceaiuri",
+    "plDef": "ceaiurile",
     "genDatSgDef": "ceaiului",
-    "genDatPlDef": null
+    "genDatPlDef": "ceaiurilor"
    },
    "examples": [
     {
@@ -45820,7 +45817,7 @@
     "conjunctive3": "să acopere",
     "participle": "acoperit",
     "imperative": {
-     "sg": "acopere",
+     "sg": "acoperă",
      "pl": "acoperiți"
     }
    },
@@ -63149,7 +63146,7 @@
     "conjunctive3": "să adoarmă",
     "participle": "adormit",
     "imperative": {
-     "sg": "adoarme",
+     "sg": "adormi",
      "pl": "adormiți"
     }
    },
@@ -124086,7 +124083,7 @@
     "conjunctive3": "să absolve",
     "participle": "absolvit",
     "imperative": {
-     "sg": "absolve",
+     "sg": "absolvă",
      "pl": "absolviți"
     }
    },

@@ -4,7 +4,7 @@
 
 A vocabulary trainer in the style of Nordlys: one app, two courses (Russian and Romanian), both taught in English, levels A1 to B1, 2,500 words per course.
 
-This repo currently holds the **content pipeline**. The app comes next.
+This repo currently holds the **content pipeline**: word cards and grammar lessons. The app comes next.
 
 ## How the content is made
 
@@ -45,6 +45,22 @@ A job file holds the drafts and the task; instructions and answer schema are sha
 
 Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000.
 
+## Grammar lessons
+
+`content/courses/<course>/grammar-syllabus.json` lists the lessons per level with the points each covers, taken from the official level descriptions: for Romanian the grammar inventories (*Clase gramaticale*) of the *Descrierea minimală* (33 lessons), for Russian the grammar of the TRKI standards for the elementary, basic and first levels (36 lessons; the standard texts were not reachable for download, so the points follow their published contents).
+
+A lesson (`content/courses/<course>/grammar.json`, format in [content/schema.ts](content/schema.ts)) has 3-6 sections (explanation, table, examples), a summary, 10-12 exercises (fill the gap, multiple choice) and up to three form drills. Drills hold no words: the app fills them from the inflection tables of the word cards at or below the lesson's level, so practice comes from Wiktionary data.
+
+In Claude Code, run `/grammar-session`; the building blocks:
+
+```
+npm run jobs -- session --grammar [--lessons=8] [--per-agent=2] [--only=ru:g:prepositional]
+npm run jobs -- sentences ru '\bв \w+е\b' --level=A1   # Tatoeba sentences for a pattern, easiest vocabulary first
+npm run jobs -- word ru книга                            # a word card's level and inflection table
+```
+
+`build:lexicon` also writes `content/build/<course>/sentences.tsv` (every Tatoeba sentence with an English translation) and `lemmas.tsv` (which lemmas a written form belongs to), so the search can rank sentences by the vocabulary they need. The checker applies the word-card rules to every target-language word in a lesson (stress and spelling against Wiktionary, Tatoeba sentences copied exactly) and checks the structure, that each exercise has one gap and a valid answer, that a one-word answer is a form of its hint, that drills match at least 15 word cards, and which words are above the lesson's level.
+
 ## What the checker verifies
 
 - The answer matches the schema and covers exactly the requested lemmas, in order.
@@ -58,6 +74,7 @@ Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and u
 - [content/schema.ts](content/schema.ts): the data format (Zod), shared by pipeline, checker and, later, the app.
 - [content/courses.ts](content/courses.ts): per-course settings, data sources and the rules given to the workers.
 - `content/courses/<course>/words.json`: the course vocabulary, plus the lemmas that were reviewed and dropped.
+- `content/courses/<course>/grammar-syllabus.json` and `grammar.json`: the grammar syllabus and the written lessons.
 - [tools/](tools/): the pipeline. `content/sources/`, `content/build/` and `jobs/` are generated and not in git.
 
 ## Sources and licences
@@ -70,5 +87,6 @@ For personal use.
 
 ## Next steps
 
-1. Grammar lessons (Russian cases and aspect, Romanian articles, subjunctive and the "o să" future), reading texts and tests.
+1. Reading texts and tests.
 2. The app.
+3. Russian locative forms in -у́ (*в лесу́*) on the noun cards, so drills can cover them.

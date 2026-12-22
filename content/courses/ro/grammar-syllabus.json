@@ -1,0 +1,394 @@
+{
+ "source": "Grammar inventories (Clase gramaticale) of Descrierea minimală a limbii române, levels A1, A2, B1. Universitatea Babeș-Bolyai, Cluj-Napoca, 2016.",
+ "lessons": [
+  {
+   "id": "ro:g:gender-plural",
+   "level": "A1",
+   "title": "Nouns: gender, plural and the indefinite article",
+   "points": [
+    "Three genders: masculine, feminine, neuter (masculine in the singular, feminine in the plural: un tren, două trenuri)",
+    "Indefinite article: un (m, n), o (f), plural niște",
+    "Plural endings: masculine -i (elev → elevi), feminine -e/-i (casă → case, carte → cărți), neuter -uri/-e (tren → trenuri, scaun → scaune); vowel and consonant changes (ă → e, t → ț, s → ș)",
+    "Irregular plurals at A1: soră → surori, om → oameni, ou → ouă; invariable nouns (ochi, pui, ochelari, vânzătoare)",
+    "Nouns without a plural: lapte, carne, miere, unt, zahăr",
+    "Numbers with gender: un/o, doi/două; de after 20 (douăzeci de lei)"
+   ]
+  },
+  {
+   "id": "ro:g:a-fi-a-avea",
+   "level": "A1",
+   "title": "Pronouns and the verbs a fi and a avea",
+   "points": [
+    "Subject pronouns eu, tu, el, ea, noi, voi, ei, ele; usually dropped because the verb shows the person",
+    "Polite dumneavoastră (with the 2nd person plural verb) and dumneata",
+    "a fi: sunt, ești, este (e), suntem, sunteți, sunt",
+    "a avea: am, ai, are, avem, aveți, au; am … ani (age)",
+    "Negation with nu (nu sunt, nu e, n-am)"
+   ]
+  },
+  {
+   "id": "ro:g:definite-article",
+   "level": "A1",
+   "title": "The definite article on the end of the noun",
+   "points": [
+    "Singular: masculine and neuter -ul (-le after -e: frate → fratele), feminine -a (casă → casa, carte → cartea)",
+    "Plural: masculine -i (elevii), feminine and neuter -le (casele, trenurile)",
+    "Nouns ending in -u, -i and -ie: fiul, tatăl (tată), ziua, familia",
+    "After a preposition the article usually drops: pe masă, în parc (but cu: cu trenul, cu mașina)",
+    "Definite article with names of countries and with general statements (România este frumoasă. Îmi place cafeaua.)"
+   ]
+  },
+  {
+   "id": "ro:g:present-tense",
+   "level": "A1",
+   "title": "The present tense and the verb groups",
+   "points": [
+    "Infinitive endings: -a (a lucra), -ea (a vedea), -e (a merge), -i/-î (a dormi, a coborî)",
+    "Endings of the present per group; for -a verbs the 3rd person singular and plural are the same (el lucrează / ei lucrează, el cântă / ei cântă)",
+    "Verbs with -ez (lucrez) and -esc (vorbesc, citesc) in sg1-sg3 and pl3",
+    "Sound changes in the stem: a purta → port, porți; a putea → pot, poți; a ști → știu, știi",
+    "Irregular: a face, a da, a sta, a lua, a bea, a vrea, a merge, a veni (vin, vii, vine), a ști"
+   ]
+  },
+  {
+   "id": "ro:g:adjectives",
+   "level": "A1",
+   "title": "Adjectives: four forms, position and comparison",
+   "points": [
+    "Agreement with four forms: alb, albă, albi, albe; mic, mică, mici, mici; frumos, frumoasă, frumoși, frumoase",
+    "Position after the noun (o casă mare); the article goes on the noun (casa mare)",
+    "Neuter nouns take masculine adjectives in the singular and feminine in the plural (un tren rapid, trenuri rapide)",
+    "Comparison: mai … decât (Ana este mai înaltă decât Ion); foarte + adjective",
+    "mult, puțin, tot, fiecare and cât? agree with the noun (mulți elevi, multe case, câți ani?)"
+   ]
+  },
+  {
+   "id": "ro:g:possessives",
+   "level": "A1",
+   "title": "Possessives: meu, tău, său, nostru, vostru",
+   "points": [
+    "After a definite noun: prietenul meu, prietena mea, prietenii mei, prietenele mele",
+    "All forms of tău, său, nostru, vostru",
+    "His, her, their: lui, ei, lor (cartea lui, casa ei, copiii lor)",
+    "Family nouns with possessive: mama mea, tatăl meu (also maică-mea, taică-tău in speech, for recognition)",
+    "With names: bicicleta lui Vlad, bicicleta Mariei"
+   ]
+  },
+  {
+   "id": "ro:g:perfect-compus",
+   "level": "A1",
+   "title": "The past: perfect compus",
+   "points": [
+    "Auxiliary am, ai, a, am, ați, au + past participle (am mers, ai văzut, a făcut)",
+    "Participles per group: -at (lucrat), -ut (văzut, avut), -it (dormit, citit), -s/-t for many -e verbs (mers, scris, spus, făcut, rupt)",
+    "Irregular participles: fost (a fi), avut, putut, vrut, știut, dat, stat, luat, venit",
+    "Negation: n-am mers, nu ai văzut",
+    "Time words: ieri, aseară, alaltăieri, săptămâna trecută, anul trecut, deja"
+   ]
+  },
+  {
+   "id": "ro:g:future-subjunctive",
+   "level": "A1",
+   "title": "The future and să: vreau să merg, o să merg",
+   "points": [
+    "Literary future: voi, vei, va, vom, veți, vor + infinitive (voi merge)",
+    "Spoken future: o să + subjunctive (o să merg); am să merg for recognition",
+    "Subjunctive (conjunctiv) in the 1st and 2nd person: să + the present form (să merg, să mergi, să mergem, să mergeți)",
+    "After vreau, pot, trebuie, îmi place, a încerca: vreau să plec, trebuie să învăț; a putea + bare infinitive (pot merge)",
+    "Negation: nu vreau să plec, să nu uiți"
+   ]
+  },
+  {
+   "id": "ro:g:dative-feelings",
+   "level": "A1",
+   "title": "Îmi place and mi-e foame: dative pronouns",
+   "points": [
+    "Dative short forms îmi, îți, îi, ne, vă, le",
+    "a plăcea: îmi place cafeaua / îmi plac merele (the thing liked is the subject; plural plac)",
+    "States: mi-e foame, sete, somn, frig, cald, rău, dor de cineva, frică de ceva (mi-e, ți-e, i-e, ne e, vă e, le e)",
+    "Negation and questions: nu-mi place, nu ți-e foame?",
+    "With nouns and names: lui Vlad îi plac bananele, Mariei îi place teatrul"
+   ]
+  },
+  {
+   "id": "ro:g:reflexive-present",
+   "level": "A1",
+   "title": "Reflexive verbs: mă, te, se",
+   "points": [
+    "Accusative reflexive pronouns: mă, te, se, ne, vă, se (mă spăl, te scoli, se plimbă)",
+    "Verbs that are always reflexive: a se numi (mă numesc), a se întâmpla, a se bucura, a se teme",
+    "Meaning changes: a duce / a se duce, a plimba / a se plimba",
+    "Reflexive verbs with a person: Cum te cheamă? (a chema without se)",
+    "Negation: nu mă simt bine"
+   ]
+  },
+  {
+   "id": "ro:g:prepositions-place",
+   "level": "A1",
+   "title": "Prepositions: in, at, on, from, to",
+   "points": [
+    "la (to/at a place or event, la școală, la medic), în (in, into: în oraș), pe (on), din (from inside, din România), de la (from a place or person), până la",
+    "cu (with, by: cu trenul), fără, despre, lângă, sub, între, după",
+    "Prepositions with the accusative take no article except with a modifier (pe masă, pe masa din bucătărie)",
+    "Time: la ora opt, de la 8 până la 9, în weekend, peste o oră, dimineața, seara",
+    "Contracted forms: într-un, dintr-o, printr-un"
+   ]
+  },
+  {
+   "id": "ro:g:questions-negation",
+   "level": "A1",
+   "title": "Questions, negation and linking sentences",
+   "points": [
+    "Question words: cine, ce, unde, când, cum, de ce, cât/câtă/câți/câte",
+    "Yes/no questions by intonation only (Ai timp?)",
+    "Double negation: nu … nimeni, nu … nimic, nu … niciodată, nu … deloc, nici … nici",
+    "Linking: și, sau, dar, iar; că (Spune că vine), pentru că, dacă (Dacă ai timp, …), (ca) să",
+    "da/nu answers and ba da (contradicting a negative question)"
+   ]
+  },
+  {
+   "id": "ro:g:imperative-plural",
+   "level": "A1",
+   "title": "Instructions and polite requests",
+   "points": [
+    "Imperative plural = present 2nd person plural (mergeți!, veniți!, luați!)",
+    "Polite requests: vă rog, vreți să…?, puteți să…?, aș vrea…",
+    "Negative plural: nu plecați!",
+    "Polite pronoun dumneavoastră with the plural verb (Dumneavoastră unde locuiți?)",
+    "Singular for recognition: hai!, vino!, uite!"
+   ]
+  },
+  {
+   "id": "ro:g:genitive-dative",
+   "level": "A2",
+   "title": "The genitive and dative of nouns",
+   "points": [
+    "Definite forms: masculine and neuter -ului, feminine -ei/-ii (casei, cărții), plural -lor (elevilor, caselor)",
+    "Genitive = 'of': urechile elefantului, gâtul girafei, casa părinților",
+    "Dative = 'to': îi dau cartea profesorului, le scriu prietenilor; the pronoun îi/le doubles the noun",
+    "Indefinite forms unui, unei, unor (Îi telefonează unei prietene.)",
+    "Names: lui + masculine name, -ei on feminine names (lui Ion, Mariei)"
+   ]
+  },
+  {
+   "id": "ro:g:genitival-article",
+   "level": "A2",
+   "title": "al, a, ai, ale: 'of' after an indefinite noun",
+   "points": [
+    "After an indefinite noun or adjective the genitive needs al/a/ai/ale agreeing with the possessed noun (un prieten al meu, o prietenă a fratelui, niște cărți ale profesorului)",
+    "Possessive pronouns al meu, a mea, ai mei, ale mele (Al meu e mai mare.)",
+    "Al cui? A cui? Whose? (Al cui este dicționarul?)",
+    "Ordinal numbers use the same article: al doilea, a doua"
+   ]
+  },
+  {
+   "id": "ro:g:accusative-pronouns",
+   "level": "A2",
+   "title": "Object pronouns: îl, o, îi, le and pe",
+   "points": [
+    "Accusative short forms mă, te, îl, o, ne, vă, îi, le and their hyphenated forms (m-, te-, l-, -l, -o, v-, i-)",
+    "With perfect compus: l-am văzut, am văzut-o, m-a sunat, i-am întâlnit",
+    "pe before a person object, doubled by the pronoun: Îl aștept pe Ion. O văd pe Maria.",
+    "Long forms after prepositions: cu mine, pentru tine, despre el, la ei",
+    "With the future and să: îl voi suna, o să-l sun, vreau să-l sun"
+   ]
+  },
+  {
+   "id": "ro:g:dative-pronouns",
+   "level": "A2",
+   "title": "Indirect object pronouns in all tenses",
+   "points": [
+    "Dative short forms with hyphen: mi-a spus, ți-am dat, i-am scris, le-am trimis",
+    "Long forms for emphasis: mie, ție, lui, ei, nouă, vouă, lor (Mie îmi place, ție?)",
+    "Interrogative cui? and pe cine? (Cui i-ai dat cartea? Pe cine aștepți?)",
+    "a-i plăcea and a-i fi foame in perfect compus, future and subjunctive (mi-a plăcut, o să-ți placă, i-a fost frig)",
+    "Order of two pronouns for recognition: mi-l dai? ți-o dau"
+   ]
+  },
+  {
+   "id": "ro:g:demonstratives",
+   "level": "A2",
+   "title": "This and that: acest, acel and același",
+   "points": [
+    "Before the noun: acest, această, acești, aceste; acel, acea, acei, acele (acest elefant)",
+    "After the noun (with article) or alone: acesta, aceasta, aceștia, acestea; acela, aceea, aceia, acelea (elefantul acesta)",
+    "același, aceeași, aceiași, aceleași",
+    "niciun, nicio (no, not any): Nu am nicio idee.",
+    "Spoken forms ăsta, asta, ăștia, astea for recognition"
+   ]
+  },
+  {
+   "id": "ro:g:subjunctive-third",
+   "level": "A2",
+   "title": "The subjunctive in the 3rd person: să facă",
+   "points": [
+    "3rd person: -e for -a verbs (să lucreze, să cânte), -ă for most others (să facă, să vină, să citească); singular and plural the same",
+    "Irregular: să fie, să aibă, să vrea, să știe, să dea, să stea, să ia",
+    "o să + 3rd person (o să plece, o să fie)",
+    "Uses: trebuie să, vreau ca el să vină, e bine să, înainte să, fără să",
+    "Reflexive verbs in all tenses: s-a plimbat, se va plimba, o să se plimbe, vrea să se plimbe"
+   ]
+  },
+  {
+   "id": "ro:g:adjective-comparison",
+   "level": "A2",
+   "title": "More adjective types and comparison",
+   "points": [
+    "Adjectives with three forms (nou, nouă, noi, noi), two forms (mare, mari; verde, verzi) and invariable ones (roz, gri, maro, bej)",
+    "Comparison of equality: la fel de … ca (și); inferiority: mai puțin … decât",
+    "Relative superlative: cel mai, cea mai, cei mai, cele mai (cea mai înaltă clădire, cel mai bine)",
+    "Absolute superlative: foarte, extrem de, extraordinar de",
+    "Adverbs from adjectives: same form as masculine singular (Vorbește frumos.)"
+   ]
+  },
+  {
+   "id": "ro:g:numbers-time",
+   "level": "A2",
+   "title": "Ordinals, frequency and time expressions",
+   "points": [
+    "Ordinals: primul/prima, al doilea/a doua, al treilea/a treia …; dates use cardinals (pe 5 mai, întâi decembrie)",
+    "Frequency: o dată, de două ori, de trei ori pe săptămână",
+    "Time: peste trei zile, în urmă cu o lună (acum o lună), pe la trei, în timpul + genitive, înainte de, după",
+    "Days and parts of the day with the article: lunea, duminica, dimineața, seara (every Monday, in the morning)",
+    "Clock time: e ora trei, trei și un sfert, trei fără zece"
+   ]
+  },
+  {
+   "id": "ro:g:relative-clauses",
+   "level": "A2",
+   "title": "Relative and indirect question words: care, ce, cât",
+   "points": [
+    "care for people and things (Omul care vine. Cartea care îmi place.)",
+    "Indirect questions: Nu știu care a plecat / ce a citit / unde locuiește / când vine / cât costă",
+    "ce in relative clauses and ce (what) in exclamations: Ce frumos!",
+    "Care? Ce? as questions: Care carte? Ce carte?"
+   ]
+  },
+  {
+   "id": "ro:g:place-cause-links",
+   "level": "A2",
+   "title": "Place prepositions with the genitive, and linking words",
+   "points": [
+    "Prepositions with the genitive: în fața, în spatele, în mijlocul, în jurul, deasupra, din cauza, cu excepția (în fața casei, din cauza vremii)",
+    "With pronouns: în fața mea, în spatele lui",
+    "Conjunctions: iar, însă, ori, deci, după ce, din cauză că, ca să",
+    "prin, spre: through, towards"
+   ]
+  },
+  {
+   "id": "ro:g:imperfect",
+   "level": "B1",
+   "title": "The imperfect: used to, was doing",
+   "points": [
+    "Endings -am, -ai, -a, -am, -ați, -au on the stem (cântam, puteam, mergeam, veneam, dormeam)",
+    "Irregular: eram (a fi), aveam, voiam/vroiam, mâncam, beam, luam, stăteam, dădeam",
+    "Uses: habits in the past, background and description, an action in progress (Când m-ai sunat, dormeam)",
+    "Imperfect vs perfect compus",
+    "Reflexive and with pronouns: se plimba, îl aștepta, îi trimitea"
+   ]
+  },
+  {
+   "id": "ro:g:conditional",
+   "level": "B1",
+   "title": "The conditional: aș merge",
+   "points": [
+    "aș, ai, ar, am, ați, ar + infinitive (aș merge, ar fi, ar putea)",
+    "Polite requests and wishes: Aș vrea o cafea. Ați putea să…? Mi-ar plăcea.",
+    "Hypothetical conditions: Dacă aș avea timp, aș merge. Dacă ar ploua, …",
+    "Real conditions with dacă + present/future (Dacă plouă, rămânem acasă.)",
+    "With pronouns: m-aș duce, s-ar duce, l-ar aștepta, i-ar trimite; past conditional ar fi fost for recognition"
+   ]
+  },
+  {
+   "id": "ro:g:imperative-singular",
+   "level": "B1",
+   "title": "The imperative singular and with pronouns",
+   "points": [
+    "Singular: -ă for -a verbs (lucrează!, cântă!), -e/-i for others (citește!, dormi!, scrie!)",
+    "Irregular: vino!, du-te!, fă!, zi!, adu!, fii!, ia!, dă!, stai!",
+    "Negative singular = nu + infinitive (nu pleca!, nu uita!, nu te grăbi!)",
+    "Pronouns after the positive imperative with a hyphen: așteaptă-mă!, spune-mi!, amintește-ți!, du-te!; before the negative: nu mă aștepta!",
+    "Plural with pronouns: ajutați-mă!, spuneți-mi!"
+   ]
+  },
+  {
+   "id": "ro:g:gerund-supine",
+   "level": "B1",
+   "title": "The gerund (mergând) and the supine (de făcut)",
+   "points": [
+    "Gerund: -ând/-ind (ascultând, mergând, venind, putând); pronouns attached (plimbându-se, așteptând-o)",
+    "Uses of the gerund: manner, time or cause (Mergând pe stradă, l-am văzut.); after a vedea (L-am văzut trecând.)",
+    "Supine: de + participle (de citit, de făcut, de spus): am multe de făcut, mașină de spălat, e greu de spus",
+    "fiind (being) and având (having) in written language"
+   ]
+  },
+  {
+   "id": "ro:g:passive-participle",
+   "level": "B1",
+   "title": "The passive and participles as adjectives",
+   "points": [
+    "a fi + participle agreeing with the subject: este așteptat, a fost construită, va fi anunțat, era deschis",
+    "Agent with de (către in formal texts): Cartea a fost scrisă de Eminescu.",
+    "Passive with se: Aici se vorbește engleza. Se vând bilete.",
+    "Participles as adjectives with four forms: pictat, pictată, pictați, pictate (tabloul pictat de elefant)"
+   ]
+  },
+  {
+   "id": "ro:g:vocative",
+   "level": "B1",
+   "title": "Addressing people: the vocative",
+   "points": [
+    "Masculine -e or -ule (domnule, prietene, Ioane), feminine -o (bunico, Mario, Ano) or unchanged",
+    "Plural -lor (doamnelor și domnilor, copiilor)",
+    "With titles and names: Bună ziua, domnule Popescu! Doamnă profesoară,",
+    "When the vocative is common, when the nominative is preferred (names in everyday speech)"
+   ]
+  },
+  {
+   "id": "ro:g:reflexive-dative",
+   "level": "B1",
+   "title": "Reflexive dative and pronoun clusters: își amintește",
+   "points": [
+    "Dative reflexive îmi, îți, își, ne, vă, își (îmi amintesc, își spală mâinile, mi-am cumpărat)",
+    "Verbs: a-și aminti, a-și imagina, a-și da seama, a-și dori, a-și face griji",
+    "Hyphenated forms in all tenses: și-a amintit, o să-și amintească, amintește-ți!",
+    "Possessive dative instead of a possessive (Mi-am pierdut cheile.)"
+   ]
+  },
+  {
+   "id": "ro:g:indefinites",
+   "level": "B1",
+   "title": "Someone, anything, other: indefinite and negative pronouns",
+   "points": [
+    "cineva, ceva, altcineva, altceva, undeva, cândva",
+    "oricine, orice, oricare, oriunde, oricând",
+    "alt, altă, alți, alte (another, other) and unii, unele; celălalt",
+    "Negative: niciunul, niciuna, nicăieri, niciodată with nu",
+    "Indefinite with a preposition: cu cineva, despre ceva"
+   ]
+  },
+  {
+   "id": "ro:g:cel-relatives",
+   "level": "B1",
+   "title": "cel, cea and relative care with prepositions",
+   "points": [
+    "Demonstrative article cel, cea, cei, cele: the one(s) (cel din Franța, cea roșie, cei care…)",
+    "care in the accusative: pe care (with a doubling pronoun: omul pe care l-am văzut), cu care, la care, despre care, în care",
+    "Relative pronouns cine, ce with prepositions (Nu știu pe cine să întreb.)",
+    "al cărui, a cărei (whose) for recognition"
+   ]
+  },
+  {
+   "id": "ro:g:complex-sentences",
+   "level": "B1",
+   "title": "Complex sentences: although, while, until, so that",
+   "points": [
+    "Concession: deși, chiar dacă, cu toate că (…, totuși)",
+    "Time: în timp ce, până când/până ce, înainte să, imediat ce, de îndată ce",
+    "Cause: fiindcă, deoarece; manner: fără să; condition: cu condiția să, în caz că",
+    "Result and correlation: încât (atât de … încât), nu numai … ci și, atât … cât și, așa că",
+    "Contrast: în loc să, în timp ce; conclusion: în concluzie, în consecință"
+   ]
+  }
+ ]
+}

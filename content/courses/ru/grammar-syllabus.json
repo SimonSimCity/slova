@@ -1,0 +1,425 @@
+{
+ "source": "Grammar of the TRKI standards: elementary level (A1), basic level (A2), first certificate level (B1). Gosudarstvennyi obrazovatel'nyi standart po russkomu iazyku kak inostrannomu, Zlatoust 2001.",
+ "lessons": [
+  {
+   "id": "ru:g:gender-plural",
+   "level": "A1",
+   "title": "Nouns: gender and plural",
+   "points": [
+    "Gender from the ending: consonant/-й masculine, -а/-я feminine, -о/-е neuter; -ь either (день m, ночь f); папа, дядя, мужчина are masculine",
+    "Он, она, оно for things as well as people; это + noun (Это мой дом)",
+    "Nominative plural: -ы/-и (spelling rule: и after г к х ж ш ч щ), neuter -а/-я; stress shifts (окно → окна)",
+    "Common irregular plurals: друг → друзья, брат → братья, человек → люди, ребёнок → дети, город → города, дом → дома, глаз → глаза",
+    "No articles in Russian; no verb 'to be' in the present (Это книга. Мама дома.)"
+   ]
+  },
+  {
+   "id": "ru:g:pronouns-possessives",
+   "level": "A1",
+   "title": "Personal pronouns and 'my, your'",
+   "points": [
+    "я, ты, он, она, оно, мы, вы, они; ты vs вы (polite and plural)",
+    "Possessives мой/моя/моё/мои, твой, наш, ваш agree with the noun; его, её, их never change",
+    "Чей? чья? чьё? чьи?",
+    "у меня есть / у тебя есть … (having): у + genitive pronoun as a set phrase (у меня, у тебя, у него, у неё, у нас, у вас, у них)"
+   ]
+  },
+  {
+   "id": "ru:g:present-tense",
+   "level": "A1",
+   "title": "The present tense: two conjugations",
+   "points": [
+    "First conjugation (-ешь/-ет, -ют/-ут): читать, знать, понимать, жить (живу), писать (пишу, пишешь)",
+    "Second conjugation (-ишь/-ит, -ят/-ат): говорить, любить (люблю: л after б в м п ф in the я-form), смотреть, учить",
+    "Irregular: хотеть (хочу, хочешь, хотим), есть (ем, ешь, ест, едим, едите, едят), мочь (могу, можешь, могут)",
+    "Endings are stressed or not by the verb; stress can move in the present (писа́ть: пишу́, пи́шешь)",
+    "Negation with не before the verb"
+   ]
+  },
+  {
+   "id": "ru:g:past-future",
+   "level": "A1",
+   "title": "The past tense and the future with буду",
+   "points": [
+    "Past: stem + -л, -ла, -ло, -ли; agrees with the subject's gender and number, not person (я читал / я читала)",
+    "Irregular pasts: идти → шёл, шла, шли; мочь → мог, могла; есть → ел",
+    "Past of быть: был, была, было, были; stress of не был, не была",
+    "Compound future of imperfective verbs: буду, будешь, будет … + infinitive; future of быть: буду, будешь …",
+    "Time words: вчера, сегодня, завтра, сейчас, скоро, потом"
+   ]
+  },
+  {
+   "id": "ru:g:prepositional",
+   "level": "A1",
+   "title": "Where? The prepositional case",
+   "points": [
+    "Где? в/на + prepositional: ending -е (в городе, в школе, на работе), -и for nouns in -ия, -ие, -ь feminine (в России, в тетради)",
+    "в vs на: в for enclosed places, на for open spaces, events and some fixed words (на работе, на почте, на концерте, на улице, на вокзале, на море)",
+    "Special locative -у: в лесу, в саду, на полу, в аэропорту, на мосту",
+    "о/об + prepositional: talking about something (о брате, об отце); prepositional of я/ты/он: обо мне, о тебе, о нём",
+    "Plural prepositional -ах/-ях (в магазинах) for recognition"
+   ]
+  },
+  {
+   "id": "ru:g:accusative",
+   "level": "A1",
+   "title": "The direct object and 'where to': the accusative case",
+   "points": [
+    "Что? The direct object: feminine -а → -у, -я → -ю (читаю книгу); masculine inanimate and neuter unchanged (вижу дом, окно)",
+    "Кого? Animate masculine nouns take -а/-я like the genitive (вижу брата, люблю отца)",
+    "Accusative of pronouns: меня, тебя, его, её, нас, вас, их",
+    "Куда? в/на + accusative for direction (иду в школу, еду на работу) vs где? + prepositional; домой",
+    "Verbs with the accusative: видеть, любить, знать, читать, слушать, ждать, звать (Как тебя зовут?)"
+   ]
+  },
+  {
+   "id": "ru:g:genitive-basic",
+   "level": "A1",
+   "title": "The genitive case: 'of', 'not have' and quantities",
+   "points": [
+    "Singular endings: masculine/neuter -а/-я, feminine -ы/-и (стол → стола, мама → мамы, неделя → недели)",
+    "Possession and 'of': книга брата, центр города",
+    "Нет + genitive: у меня нет времени, нет брата; не было + genitive in the past",
+    "Numbers: 1 + nominative, 2-4 + genitive singular (два брата, три книги), 5+ and сколько, много, мало + genitive plural (пять лет, много людей) — the common forms только for now (лет, человек, раз, рублей, минут, часов)",
+    "у + genitive (у брата есть машина), из, от, до, без, для, около for recognition"
+   ]
+  },
+  {
+   "id": "ru:g:dative-basic",
+   "level": "A1",
+   "title": "The dative case: 'to someone', likes and age",
+   "points": [
+    "Кому? The indirect object: endings -у/-ю (masc./neut.), -е/-и (fem.): даю брату, пишу маме",
+    "Dative pronouns: мне, тебе, ему, ей, нам, вам, им",
+    "Нравиться: мне нравится город / мне нравятся книги (the thing liked is the subject)",
+    "Мне надо / нужно / можно / нельзя + infinitive",
+    "Age: мне двадцать лет, ему один год, ей три года",
+    "к + dative (иду к врачу), по + dative (по телефону, по улице)"
+   ]
+  },
+  {
+   "id": "ru:g:instrumental-basic",
+   "level": "A1",
+   "title": "The instrumental case: 'with' and 'as'",
+   "points": [
+    "Endings: masculine/neuter -ом/-ем (-ём), feminine -ой/-ей (-ью for -ь nouns): с братом, с мамой, с дочерью",
+    "с + instrumental: together with (кофе с молоком, я с другом)",
+    "Работать кем, быть кем (в прошлом/будущем): он был врачом, хочу стать учителем",
+    "Заниматься чем (спортом, музыкой), интересоваться чем",
+    "Instrumental pronouns: мной, тобой, ним, ней, нами, вами, ними (со мной)"
+   ]
+  },
+  {
+   "id": "ru:g:adjectives",
+   "level": "A1",
+   "title": "Adjectives: agreement, этот and тот",
+   "points": [
+    "Nominative endings: -ый/-ий/-ой, -ая/-яя, -ое/-ее, -ые/-ие (новый, синий, большой; spelling rule after г к х ж ш ч щ)",
+    "Какой? какая? какое? какие?",
+    "этот/эта/это/эти and тот/та/то/те; это as 'this is' vs этот as 'this (one)'",
+    "Adverbs from adjectives in -о: хороший → хорошо (Он хорошо говорит.)",
+    "Prepositional and accusative singular of adjectives in set contexts for recognition (в новом доме, читаю интересную книгу)"
+   ]
+  },
+  {
+   "id": "ru:g:motion-basic",
+   "level": "A1",
+   "title": "Going: идти/ходить and ехать/ездить",
+   "points": [
+    "On foot vs by transport: идти/ходить vs ехать/ездить",
+    "One direction now (идти, ехать) vs round trips and habit (ходить, ездить): я иду в школу / я хожу в школу каждый день",
+    "Present forms: иду, идёшь, идут; хожу, ходишь, ходят; еду, едешь, едут; езжу, ездишь, ездят",
+    "Past ходил/ездил = 'went and came back' (Вчера я ходил в кино.)",
+    "на + transport (на автобусе, на машине), пешком; куда? and откуда? (из, с)"
+   ]
+  },
+  {
+   "id": "ru:g:aspect-basic",
+   "level": "A1",
+   "title": "Aspect: imperfective and perfective",
+   "points": [
+    "Each verb is imperfective (process, repeated action) or perfective (one completed action with a result); most come in pairs (делать/сделать, читать/прочитать, писать/написать, покупать/купить, говорить/сказать)",
+    "Past: Я читал книгу (activity) vs Я прочитал книгу (finished)",
+    "Perfective verbs have no present: their conjugated forms are future (сделаю = I will do)",
+    "Future: буду делать (process) vs сделаю (will get done)",
+    "Signal words: каждый день, часто, обычно, долго → imperfective; уже, наконец, вдруг → often perfective"
+   ]
+  },
+  {
+   "id": "ru:g:imperative",
+   "level": "A1",
+   "title": "Requests and commands: the imperative",
+   "points": [
+    "Formation from the present stem: -й (читай), -и (говори, пиши), -ь (будь, встань); polite/plural -те",
+    "Common forms: дай(те), скажи(те), покажи(те), подожди(те), извини(те), садись/садитесь",
+    "Polite requests: Скажите, пожалуйста, … ; Можно …? ; Дайте, пожалуйста, …",
+    "Давай(те) + infinitive or 1st person plural: Давай пойдём в кино!",
+    "Negative imperative usually imperfective: Не говори! Не опаздывайте!"
+   ]
+  },
+  {
+   "id": "ru:g:time-numbers",
+   "level": "A1",
+   "title": "Time, days and dates",
+   "points": [
+    "Который час? / Сколько времени? Сейчас два часа, пять часов, час",
+    "When? в + accusative for clock times and weekdays (в три часа, в понедельник, в среду)",
+    "в + prepositional for months and years (в январе, в 2020 году); seasons and parts of day in the instrumental (летом, утром, вечером)",
+    "Numbers 1-1000 in the nominative; один/одна/одно, два/две",
+    "Dates: Какое сегодня число? Сегодня первое мая (ordinal neuter + genitive month)"
+   ]
+  },
+  {
+   "id": "ru:g:modals-sentences",
+   "level": "A1",
+   "title": "Can, must, want, and linking sentences",
+   "points": [
+    "мочь, уметь, хотеть + infinitive; должен/должна/должны + infinitive",
+    "Мне можно / нельзя / надо / нужно + infinitive (impersonal, the person in the dative)",
+    "Joining clauses: и, а, но, или; потому что vs поэтому",
+    "Subordinate clauses with что, где, когда, если, почему, как (Я знаю, что он дома. Я не знаю, где он.)",
+    "Comma before что, где, когда, если, потому что"
+   ]
+  },
+  {
+   "id": "ru:g:genitive-plural",
+   "level": "A2",
+   "title": "The genitive plural and quantities",
+   "points": [
+    "Masculine: -ов/-ев (столов, музеев), -ей after ж ш ч щ and -ь (врачей, рублей); zero ending for some (раз, человек, солдат)",
+    "Feminine and neuter: zero ending (книг, мест), fill vowel (девушка → девушек, окно → окон, сестра → сестёр); -ей for -ь nouns (дверей)",
+    "After 5-20, many/few, сколько, несколько, большинство",
+    "Prepositions with the genitive: из, от, до, без, для, после, около, кроме, у, мимо, напротив, вокруг",
+    "Partitive sense: купить хлеба, налить чаю (recognition)"
+   ]
+  },
+  {
+   "id": "ru:g:plural-cases",
+   "level": "A2",
+   "title": "Plural cases: dative, instrumental, prepositional",
+   "points": [
+    "Dative -ам/-ям, instrumental -ами/-ями, prepositional -ах/-ях, the same for all genders",
+    "Irregular: людьми, детьми; друзьям, братьям",
+    "Typical uses: по выходным, с друзьями, в магазинах, детям",
+    "Accusative plural: inanimate = nominative, animate = genitive (вижу дома / вижу детей)"
+   ]
+  },
+  {
+   "id": "ru:g:animate-accusative",
+   "level": "A2",
+   "title": "Animate accusative and the full case system in the singular",
+   "points": [
+    "Overview table of all six cases, singular, for the three declension types",
+    "Animate masculine accusative = genitive; feminine animate unaffected in the singular (вижу маму)",
+    "Neuter nouns in -мя (время, имя) and мать/дочь (матери, дочери)",
+    "Questions per case: кто/что, кого/чего, кому/чему, кого/что, кем/чем, о ком/о чём",
+    "Choosing the case from the verb or preposition (government): помогать кому, ждать кого, звонить кому, бояться чего"
+   ]
+  },
+  {
+   "id": "ru:g:adjective-declension",
+   "level": "A2",
+   "title": "Adjectives and pronouns in all cases",
+   "points": [
+    "Adjective endings for all cases, singular and plural (нового, новому, новым, о новом; новой; новых, новым, новыми)",
+    "Soft adjectives (синий, последний) and spelling rules (хорошего, большого)",
+    "мой/твой/наш/ваш and этот/тот/весь in all cases",
+    "Adjectives used as nouns: столовая, ванная, взрослый, знакомый"
+   ]
+  },
+  {
+   "id": "ru:g:personal-pronoun-cases",
+   "level": "A2",
+   "title": "Pronouns in all cases; себя and свой",
+   "points": [
+    "Full table of я, ты, он, она, мы, вы, они in all cases; н- after prepositions (у него, к ней, с ними)",
+    "Кто/что in all cases (кого, кому, кем, о ком; чего, чему, чем, о чём)",
+    "свой: 'one's own', referring to the subject (Он любит свою жену vs его жену)",
+    "себя: reflexive pronoun (купить себе, думать о себе)"
+   ]
+  },
+  {
+   "id": "ru:g:aspect-more",
+   "level": "A2",
+   "title": "Aspect in infinitives, imperatives and the future",
+   "points": [
+    "After начинать/начать, кончать/закончить, продолжать, нравиться, любить, надоело: imperfective infinitive",
+    "надо/нужно/можно + perfective for a single result; нельзя + imperfective = forbidden, + perfective = impossible",
+    "Imperative: perfective for a single request (Закройте окно), imperfective for invitations and general rules (Садитесь, Входите), не + imperfective",
+    "Sequence of actions (perfective, perfective) vs simultaneous actions (imperfective, imperfective)",
+    "Forming pairs: prefix (по-, про-, с-, на-), suffix (-ыва-/-ива-, -а-/-я-), different stems (брать/взять, говорить/сказать)"
+   ]
+  },
+  {
+   "id": "ru:g:prefixed-motion",
+   "level": "A2",
+   "title": "Prefixed verbs of motion",
+   "points": [
+    "при- (arrive), у- (leave), в-/во- (go in), вы- (go out), пере- (cross), по- (set off), под- (approach), от- (move away), до- (reach), за- (drop in), про- (pass), об-/обо- (go round)",
+    "With prefixes, -идти/-ходить and -ехать/-езжать form aspect pairs: приходить/прийти, уезжать/уехать",
+    "Prepositions that go with each prefix: в/из, на/с, к/от, до, через, мимо",
+    "Past tense: пришёл/пришла, ушёл, вошёл, вышел; future приду, уйду",
+    "пойти/поехать: 'set off, go' (Пойдём!)"
+   ]
+  },
+  {
+   "id": "ru:g:reflexive-verbs",
+   "level": "A2",
+   "title": "Verbs with -ся",
+   "points": [
+    "Forms: -ся after a consonant, -сь after a vowel (учусь, учишься, учился, училась)",
+    "Reflexive meaning (одеваться, мыться), reciprocal (встречаться, познакомиться), and verbs that only exist with -ся (нравиться, смеяться, бояться, надеяться)",
+    "Pairs with and without -ся: начинать/начинаться, открывать/открываться, возвращать/возвращаться",
+    "Government of common -ся verbs: заниматься чем, интересоваться чем, бояться чего, встречаться с кем"
+   ]
+  },
+  {
+   "id": "ru:g:comparison",
+   "level": "A2",
+   "title": "Comparing: comparative and superlative",
+   "points": [
+    "Comparative -ее (интереснее, быстрее) and irregular forms (больше, меньше, лучше, хуже, старше, младше, дороже, дешевле, выше, ниже, ближе, дальше, проще)",
+    "Than: чем (Он старше, чем я) or the genitive (Он старше меня)",
+    "Comparative as adverb and predicate; гораздо/намного + comparative",
+    "Superlative: самый + adjective (самый большой город); лучший, худший",
+    "Как можно + comparative; всё + comparative (всё лучше)"
+   ]
+  },
+  {
+   "id": "ru:g:short-adjectives",
+   "level": "A2",
+   "title": "Short adjectives and impersonal sentences",
+   "points": [
+    "Short forms as predicates: рад, должен, готов, занят, свободен, болен, нужен, прав, согласен; agreement -а, -о, -ы",
+    "Long vs short: Он больной (a sick person) vs Он болен (is ill now); Платье короткое vs Платье мне коротко (too short for me)",
+    "Impersonal state words with the dative: мне холодно, ему скучно, нам весело, тебе трудно",
+    "Past and future of impersonal sentences: было/будет (мне было холодно, надо было)"
+   ]
+  },
+  {
+   "id": "ru:g:kotoryj",
+   "level": "A2",
+   "title": "Relative clauses with который",
+   "points": [
+    "который agrees with the noun in gender and number, takes its case from its own clause",
+    "Nominative and accusative: Человек, который живёт здесь / Книга, которую я читаю",
+    "Other cases and with prepositions: Друг, которому я звоню; Город, в котором я живу; Люди, с которыми я работаю",
+    "Commas around the clause; кто/что after тот, все, всё (Тот, кто…; Всё, что…)"
+   ]
+  },
+  {
+   "id": "ru:g:time-expressions",
+   "level": "A2",
+   "title": "Time expressions: через, назад, на, за, с…до",
+   "points": [
+    "через + accusative (in, after) and тому назад/назад (ago)",
+    "на + accusative: planned duration after the action (Я приехал на неделю) vs accusative of duration (Я жил там неделю)",
+    "за + accusative: time needed to finish (Он прочитал книгу за два дня)",
+    "с … до + genitive, по + dative plural for regular times (по понедельникам), каждый + accusative",
+    "до/после + genitive, перед + instrumental, во время + genitive"
+   ]
+  },
+  {
+   "id": "ru:g:conditional-chtoby",
+   "level": "A2",
+   "title": "Would, if and in order to: бы and чтобы",
+   "points": [
+    "Real conditions: если + future (Если будет время, я приду)",
+    "Unreal conditions: если бы + past, past + бы (Если бы у меня было время, я бы пришёл)",
+    "Polite wishes: Я бы хотел…, Вы не могли бы…?",
+    "чтобы + infinitive (same subject) and чтобы + past (different subject): Я пришёл, чтобы помочь / Я хочу, чтобы ты пришёл"
+   ]
+  },
+  {
+   "id": "ru:g:indefinite-negative",
+   "level": "B1",
+   "title": "Someone, anyone, no one: -то, -нибудь and ни-",
+   "points": [
+    "-то (a specific but unknown one: кто-то звонил) vs -нибудь (any, in questions, requests, future: Кто-нибудь звонил?)",
+    "кто-то, что-то, где-то, когда-то, какой-то; кто-нибудь, что-нибудь, когда-нибудь",
+    "Negative pronouns with double negation: никто не, ничего не, нигде не, никогда не, ни с кем не (the preposition goes in between)",
+    "не- with stress: некого, нечего, негде, некогда + infinitive (Мне некогда. Нечего делать.)"
+   ]
+  },
+  {
+   "id": "ru:g:multidirectional",
+   "level": "B1",
+   "title": "Carrying, taking and leading: нести, везти, вести",
+   "points": [
+    "нести/носить (carry on foot), везти/возить (transport), вести/водить (lead, take someone)",
+    "Present and past forms (несу, нёс, несла; везу, вёз; веду, вёл, вела)",
+    "Prefixed forms: принести, привезти, привести, унести, отвезти, отвести",
+    "Common figurative uses: вести машину, водить машину, носить одежду/очки, вести себя, идёт дождь, время идёт"
+   ]
+  },
+  {
+   "id": "ru:g:participles-active",
+   "level": "B1",
+   "title": "Active participles: -щий and -вший",
+   "points": [
+    "Present active participle from imperfective verbs: -ущий/-ющий, -ащий/-ящий (читающий, говорящий)",
+    "Past active participle: -вший/-ший (читавший, прочитавший, пришедший)",
+    "They decline like adjectives and replace a который clause (человек, читающий газету = человек, который читает газету)",
+    "Mostly written language: recognise them and turn them into который clauses"
+   ]
+  },
+  {
+   "id": "ru:g:participles-passive",
+   "level": "B1",
+   "title": "Passive participles and the passive",
+   "points": [
+    "Past passive participle from perfective verbs: -нный, -енный, -тый (написанный, купленный, открытый)",
+    "Short forms as predicates: закрыт, открыт, написан, сделан; with был/будет (Магазин был закрыт)",
+    "Passive with -ся from imperfective verbs (Дом строится) and with short participles from perfective (Дом построен)",
+    "The agent in the instrumental (написан Пушкиным); everyday alternative: 3rd person plural without subject (Здесь продают билеты)"
+   ]
+  },
+  {
+   "id": "ru:g:gerunds",
+   "level": "B1",
+   "title": "Verbal adverbs (gerunds): -я and -в",
+   "points": [
+    "Imperfective gerund -я/-а from the present stem (читая, говоря, занимаясь): simultaneous action",
+    "Perfective gerund -в/-вшись (прочитав, вернувшись): action completed before the main one",
+    "Same subject as the main verb; replacing когда/после того как/потому что clauses",
+    "Fixed expressions: не говоря уже о, судя по, несмотря на"
+   ]
+  },
+  {
+   "id": "ru:g:reported-speech",
+   "level": "B1",
+   "title": "Reported speech and indirect questions",
+   "points": [
+    "Statements: сказал, что + the original tense (no backshift: Он сказал, что живёт в Москве)",
+    "Yes/no questions with ли: Он спросил, знаю ли я его",
+    "Questions with question words: Она спросила, где я работаю",
+    "Requests and commands: попросил, чтобы я позвонил / попросил меня позвонить",
+    "Pronoun changes from direct to reported speech"
+   ]
+  },
+  {
+   "id": "ru:g:complex-sentences",
+   "level": "B1",
+   "title": "Complex sentences: cause, concession, time and condition",
+   "points": [
+    "Cause: потому что, так как, поэтому, из-за + genitive, благодаря + dative",
+    "Concession: хотя, несмотря на то что, несмотря на + accusative",
+    "Time: пока, пока не, до того как, перед тем как, после того как, как только",
+    "Purpose and result: чтобы, так что; comparison: чем…, тем…",
+    "Correlative constructions: то, что / о том, что / к тому, что (Я думаю о том, что…)"
+   ]
+  },
+  {
+   "id": "ru:g:numerals-declension",
+   "level": "B1",
+   "title": "Numbers in sentences",
+   "points": [
+    "Agreement with один, два, пять in all cases for recognition (с двумя друзьями, в пяти минутах)",
+    "Ordinal numbers declined like adjectives: в первом классе, на втором этаже, к пятому мая",
+    "Dates and years: родился в 1990 году, третьего мая; age in the past (ему было 30 лет)",
+    "Collective numbers двое, трое with people and pairs (двое детей); оба/обе",
+    "Approximate quantities: около + genitive, примерно, человек десять (inversion)"
+   ]
+  }
+ ]
+}

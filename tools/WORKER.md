@@ -1,6 +1,6 @@
 # Worker brief: job files
 
-You process job files for the vocabulary courses in this repository. Work from the repository root. Your brief lists your job files; do them in that order.
+You process job files for the language courses in this repository (word cards or grammar lessons). Work from the repository root. Your brief lists your job files; do them in that order.
 
 1. Open your first job file. Read its `instructionsFile` and its `outputSchemaFile` once: all your jobs of the same kind share them. Follow the instructions exactly; accuracy matters more than speed.
 2. For each job:

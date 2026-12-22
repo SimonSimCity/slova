@@ -5,6 +5,8 @@
 // Input:  content/sources/ (npm run fetch:sources)
 // Output: content/build/<course>/lexicon.json  the drafts, ranked
 //         content/build/<course>/dict.tsv      every written form Wiktionary knows (Russian: with stress), for the checker
+//         content/build/<course>/lemmas.tsv    written form → kept lemmas it can belong to
+//         content/build/<course>/sentences.tsv every Tatoeba sentence with an English translation (id, text, English)
 // Also kept: content/courses/<course>/core.txt, core words from the official lists, whatever their frequency.
 
 import fs from "node:fs";
@@ -157,10 +159,12 @@ async function build(course: CourseId) {
     if (!toEng.has(a)) toEng.set(a, b);
   }
   const lemmaSentences = new Map<string, { id: number; text: string; words: number }[]>();
+  const allPairs: { id: number; text: string }[] = []; // for sentences.tsv: lesson writers search them by grammar pattern
   for await (const line of lines(path.join(tat, `${code}_sentences.tsv`))) {
     const [id, , text] = line.split("\t");
     if (!toEng.has(Number(id))) continue;
     const words = wordsOf(text);
+    if (words.length >= 2 && words.length <= 25) allPairs.push({ id: Number(id), text });
     if (words.length < 3 || words.length > 14) continue;
     const hit = new Set(words.flatMap((w) => [...(formmap.get(key(course, w)) ?? [])].filter((l) => topSet.has(l))));
     for (const l of hit) {
@@ -178,6 +182,7 @@ async function build(course: CourseId) {
     picked.set(l, choice);
     for (const s of choice) engNeeded.add(toEng.get(s.id)!);
   }
+  for (const s of allPairs) engNeeded.add(toEng.get(s.id)!);
   const eng = new Map<number, string>();
   for await (const line of lines(path.join(tat, "eng_sentences.tsv"))) {
     const [id, , text] = line.split("\t");
@@ -204,6 +209,12 @@ async function build(course: CourseId) {
   const dir = buildDir(course);
   writeJson(path.join(dir, "lexicon.json"), { builtAt: new Date().toISOString(), formsRead: freq.size, lemmas: drafts });
   fs.writeFileSync(path.join(dir, "dict.tsv"), [...dict].map(([k, v]) => `${k}\t${[...v].join("|")}`).join("\n") + "\n");
+  // Which kept lemmas a written form can belong to, and every Tatoeba sentence with its English translation:
+  // the grammar step uses them to find example sentences made of words the learner knows.
+  const lemmaLines = [...formmap].map(([form, ls]) => [form, [...ls].filter((l) => topSet.has(l))] as const).filter(([, ls]) => ls.length);
+  fs.writeFileSync(path.join(dir, "lemmas.tsv"), lemmaLines.map(([form, ls]) => `${form}\t${ls.join(";")}`).join("\n") + "\n");
+  const pairs = allPairs.filter((s) => eng.has(toEng.get(s.id)!)).map((s) => `${s.id}\t${s.text.replaceAll("\t", " ")}\t${eng.get(toEng.get(s.id)!)!.replaceAll("\t", " ")}`);
+  fs.writeFileSync(path.join(dir, "sentences.tsv"), pairs.join("\n") + "\n");
   const pct = (f: (d: Draft) => boolean) => `${((drafts.filter(f).length / drafts.length) * 100).toFixed(0)}%`;
   const inflecting = (d: Draft) => d.pos === "noun" || d.pos === "verb" || d.pos === "adj";
   console.log(
