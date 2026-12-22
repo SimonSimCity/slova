@@ -1,0 +1,393 @@
+{
+ "source": "Topics and situations of the TRKI standards for the elementary, basic and first levels (everyday, social-cultural and official-business spheres); text types modelled on the reading tasks of the TRKI exams.",
+ "texts": [
+  {
+   "id": "ru:t:a1-meeting",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "people",
+   "title": "Getting to know each other",
+   "brief": "Two people meet at a Russian course in Moscow: names, where they are from, where they live, what they do for a living.",
+   "grammar": [
+    "ru:g:pronouns-possessives",
+    "ru:g:present-tense",
+    "ru:g:prepositional"
+   ]
+  },
+  {
+   "id": "ru:t:a1-family",
+   "level": "A1",
+   "kind": "story",
+   "topic": "family",
+   "title": "My family",
+   "brief": "A young woman describes her family: parents, a brother, what each does, where they live, what they like.",
+   "grammar": [
+    "ru:g:gender-plural",
+    "ru:g:pronouns-possessives",
+    "ru:g:genitive-basic"
+   ]
+  },
+  {
+   "id": "ru:t:a1-market",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "shopping",
+   "title": "At the market",
+   "brief": "Buying fruit and vegetables at a market stall: asking for things, prices, quantities, paying.",
+   "grammar": [
+    "ru:g:accusative",
+    "ru:g:time-numbers",
+    "ru:g:modals-sentences"
+   ]
+  },
+  {
+   "id": "ru:t:a1-note",
+   "level": "A1",
+   "kind": "message",
+   "topic": "everyday",
+   "title": "A note on the fridge",
+   "brief": "A mother leaves a note for her son: what to buy, what to cook, when she will be back, who will call.",
+   "grammar": [
+    "ru:g:imperative",
+    "ru:g:past-future"
+   ]
+  },
+  {
+   "id": "ru:t:a1-my-day",
+   "level": "A1",
+   "kind": "story",
+   "topic": "time",
+   "title": "An ordinary day",
+   "brief": "A man describes his working day from morning to evening, with times: breakfast, the metro, work, dinner, evening.",
+   "grammar": [
+    "ru:g:present-tense",
+    "ru:g:time-numbers",
+    "ru:g:motion-basic"
+   ]
+  },
+  {
+   "id": "ru:t:a1-cafe",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "food",
+   "title": "In a café",
+   "brief": "Two friends order lunch in a café: soup, salad, tea or coffee, the bill.",
+   "grammar": [
+    "ru:g:accusative",
+    "ru:g:instrumental-basic",
+    "ru:g:modals-sentences"
+   ]
+  },
+  {
+   "id": "ru:t:a1-opening-hours",
+   "level": "A1",
+   "kind": "notice",
+   "topic": "city",
+   "title": "Opening hours",
+   "brief": "A notice at the entrance of a small library: opening days and hours, a day off, the phone number, a request to return books on time.",
+   "grammar": [
+    "ru:g:time-numbers",
+    "ru:g:imperative"
+   ]
+  },
+  {
+   "id": "ru:t:a1-flat",
+   "level": "A1",
+   "kind": "story",
+   "topic": "home",
+   "title": "My flat",
+   "brief": "A student describes her small flat in Kazan: the rooms, what stands where, what she likes and what is missing.",
+   "grammar": [
+    "ru:g:prepositional",
+    "ru:g:adjectives",
+    "ru:g:genitive-basic"
+   ]
+  },
+  {
+   "id": "ru:t:a1-way",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "travel",
+   "title": "How do I get to the museum?",
+   "brief": "A tourist asks a passer-by how to get to a museum: on foot or by bus, which stop, how long.",
+   "grammar": [
+    "ru:g:motion-basic",
+    "ru:g:prepositional",
+    "ru:g:instrumental-basic"
+   ]
+  },
+  {
+   "id": "ru:t:a1-weekend",
+   "level": "A1",
+   "kind": "story",
+   "topic": "leisure",
+   "title": "Last weekend",
+   "brief": "A man tells what he and his wife did last weekend: Saturday at home and in the park, Sunday at friends'.",
+   "grammar": [
+    "ru:g:past-future",
+    "ru:g:aspect-basic",
+    "ru:g:dative-basic"
+   ]
+  },
+  {
+   "id": "ru:t:a2-doctor",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "body",
+   "title": "At the doctor's",
+   "brief": "A patient at a clinic: since when he has felt ill, the symptoms, what the doctor advises and prescribes.",
+   "grammar": [
+    "ru:g:personal-pronoun-cases",
+    "ru:g:aspect-more",
+    "ru:g:imperative"
+   ]
+  },
+  {
+   "id": "ru:t:a2-hotel-email",
+   "level": "A2",
+   "kind": "email",
+   "topic": "travel",
+   "title": "Booking a room",
+   "brief": "An email to a small hotel in St Petersburg: dates, a room for two, breakfast, how to get there from the station, a question about the price.",
+   "grammar": [
+    "ru:g:time-expressions",
+    "ru:g:conditional-chtoby",
+    "ru:g:plural-cases"
+   ]
+  },
+  {
+   "id": "ru:t:a2-trip",
+   "level": "A2",
+   "kind": "story",
+   "topic": "travel",
+   "title": "A trip to Suzdal",
+   "brief": "A couple tells about a weekend trip from Moscow to Suzdal: the bus, the old town, churches, a museum of wooden houses, dinner.",
+   "grammar": [
+    "ru:g:prefixed-motion",
+    "ru:g:adjective-declension",
+    "ru:g:aspect-more"
+   ]
+  },
+  {
+   "id": "ru:t:a2-renting",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "home",
+   "title": "Renting a flat",
+   "brief": "A young man views a flat with the owner: the rooms, furniture, the rent, the neighbours, when he can move in.",
+   "grammar": [
+    "ru:g:comparison",
+    "ru:g:kotoryj",
+    "ru:g:genitive-plural"
+   ]
+  },
+  {
+   "id": "ru:t:a2-seasons",
+   "level": "A2",
+   "kind": "article",
+   "topic": "nature",
+   "title": "Weather in Russia",
+   "brief": "A short magazine piece about the seasons in Russia: long cold winter, short hot summer, what people do in each season.",
+   "grammar": [
+    "ru:g:comparison",
+    "ru:g:time-expressions",
+    "ru:g:reflexive-verbs"
+   ]
+  },
+  {
+   "id": "ru:t:a2-clothes",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "clothing",
+   "title": "Exchanging a jacket",
+   "brief": "A customer brings back a jacket that is too small: the size, the receipt, trying on another colour.",
+   "grammar": [
+    "ru:g:short-adjectives",
+    "ru:g:animate-accusative",
+    "ru:g:personal-pronoun-cases"
+   ]
+  },
+  {
+   "id": "ru:t:a2-invitation",
+   "level": "A2",
+   "kind": "message",
+   "topic": "culture",
+   "title": "Birthday invitation",
+   "brief": "A message inviting friends to a birthday party at a dacha: date, time, how to get there, what to bring.",
+   "grammar": [
+    "ru:g:time-expressions",
+    "ru:g:dative-basic",
+    "ru:g:prefixed-motion"
+   ]
+  },
+  {
+   "id": "ru:t:a2-new-job",
+   "level": "A2",
+   "kind": "story",
+   "topic": "work",
+   "title": "My first day at work",
+   "brief": "A young woman describes her first day at a new job in an office: colleagues, her tasks, the boss, how she felt.",
+   "grammar": [
+    "ru:g:reflexive-verbs",
+    "ru:g:aspect-more",
+    "ru:g:kotoryj"
+   ]
+  },
+  {
+   "id": "ru:t:a2-pool-rules",
+   "level": "A2",
+   "kind": "notice",
+   "topic": "leisure",
+   "title": "Swimming pool rules",
+   "brief": "The rules of a city swimming pool: what to bring, a medical certificate, what is not allowed, opening hours, prices for children and adults.",
+   "grammar": [
+    "ru:g:modals-sentences",
+    "ru:g:genitive-plural",
+    "ru:g:conditional-chtoby"
+   ]
+  },
+  {
+   "id": "ru:t:a2-train",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "travel",
+   "title": "At the station",
+   "brief": "At a ticket office: buying a ticket to Nizhny Novgorod, the train is late, changing the ticket to a later train.",
+   "grammar": [
+    "ru:g:time-expressions",
+    "ru:g:prefixed-motion",
+    "ru:g:plural-cases"
+   ]
+  },
+  {
+   "id": "ru:t:b1-maslenitsa",
+   "level": "B1",
+   "kind": "article",
+   "topic": "culture",
+   "title": "Maslenitsa",
+   "brief": "An article on Maslenitsa: when it is celebrated, blini, how people celebrate today in towns and villages.",
+   "grammar": [
+    "ru:g:participles-active",
+    "ru:g:participles-passive",
+    "ru:g:complex-sentences"
+   ]
+  },
+  {
+   "id": "ru:t:b1-interview",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "work",
+   "title": "A job interview",
+   "brief": "An interview for a job as a manager in a travel company: experience, languages, why she wants the job, salary and hours.",
+   "grammar": [
+    "ru:g:indefinite-negative",
+    "ru:g:aspect-more",
+    "ru:g:conditional-chtoby"
+   ]
+  },
+  {
+   "id": "ru:t:b1-complaint",
+   "level": "B1",
+   "kind": "email",
+   "topic": "officialdom",
+   "title": "A complaint",
+   "brief": "An email to an online shop: a washing machine was delivered late and damaged; what happened, what the customer wants.",
+   "grammar": [
+    "ru:g:participles-passive",
+    "ru:g:complex-sentences",
+    "ru:g:numerals-declension"
+   ]
+  },
+  {
+   "id": "ru:t:b1-city-village",
+   "level": "B1",
+   "kind": "article",
+   "topic": "society",
+   "title": "City or countryside?",
+   "brief": "A short opinion piece: more and more families from big cities move to the countryside; advantages and disadvantages, two short opinions.",
+   "grammar": [
+    "ru:g:comparison",
+    "ru:g:gerunds",
+    "ru:g:reported-speech"
+   ]
+  },
+  {
+   "id": "ru:t:b1-childhood",
+   "level": "B1",
+   "kind": "story",
+   "topic": "feelings",
+   "title": "A summer at grandmother's",
+   "brief": "A man remembers the summers of his childhood in his grandmother's village: the river, the garden, friends, what he understood later.",
+   "grammar": [
+    "ru:g:aspect-more",
+    "ru:g:multidirectional",
+    "ru:g:gerunds"
+   ]
+  },
+  {
+   "id": "ru:t:b1-bank",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "officialdom",
+   "title": "At the bank",
+   "brief": "A foreign student opens a bank account: documents, a card, the mobile app, a problem with the passport registration.",
+   "grammar": [
+    "ru:g:participles-passive",
+    "ru:g:indefinite-negative",
+    "ru:g:conditional-chtoby"
+   ]
+  },
+  {
+   "id": "ru:t:b1-health",
+   "level": "B1",
+   "kind": "article",
+   "topic": "body",
+   "title": "Healthy sleep",
+   "brief": "A popular-science article about sleep: how much adults need, what disturbs sleep, a few pieces of advice.",
+   "grammar": [
+    "ru:g:participles-active",
+    "ru:g:complex-sentences",
+    "ru:g:numerals-declension"
+   ]
+  },
+  {
+   "id": "ru:t:b1-letter",
+   "level": "B1",
+   "kind": "email",
+   "topic": "family",
+   "title": "A letter from Novosibirsk",
+   "brief": "A woman who moved to Novosibirsk for work writes to a friend: the new city, the job, the cold, what she misses, an invitation.",
+   "grammar": [
+    "ru:g:multidirectional",
+    "ru:g:reported-speech",
+    "ru:g:gerunds"
+   ]
+  },
+  {
+   "id": "ru:t:b1-baikal",
+   "level": "B1",
+   "kind": "article",
+   "topic": "nature",
+   "title": "Lake Baikal",
+   "brief": "An article for travellers about Lake Baikal: its size and age, the clear water, how to get there, the best season, how to protect nature.",
+   "grammar": [
+    "ru:g:participles-active",
+    "ru:g:numerals-declension",
+    "ru:g:comparison"
+   ]
+  },
+  {
+   "id": "ru:t:b1-film",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "culture",
+   "title": "Talking about a film",
+   "brief": "Two friends discuss a Russian film they saw: the story, the actors, what one liked and the other did not, what a critic wrote.",
+   "grammar": [
+    "ru:g:reported-speech",
+    "ru:g:indefinite-negative",
+    "ru:g:complex-sentences"
+   ]
+  }
+ ]
+}

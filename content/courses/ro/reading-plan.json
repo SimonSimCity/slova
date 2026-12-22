@@ -1,0 +1,392 @@
+{
+ "source": "Communication domains and situations (personal, public, educational, occupational) of Descrierea minimală a limbii române, levels A1-B1, UBB Cluj 2016; text types modelled on the reading tasks of the Romanian language certificates.",
+ "texts": [
+  {
+   "id": "ro:t:a1-meeting",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "people",
+   "title": "Getting to know each other",
+   "brief": "Two people meet at a Romanian course in Bucharest: names, where they are from, where they live, what they do.",
+   "grammar": [
+    "ro:g:a-fi-a-avea",
+    "ro:g:present-tense",
+    "ro:g:questions-negation"
+   ]
+  },
+  {
+   "id": "ro:t:a1-family",
+   "level": "A1",
+   "kind": "story",
+   "topic": "family",
+   "title": "My family",
+   "brief": "A young woman describes her family: parents, a brother, what each does, where they live, what they like.",
+   "grammar": [
+    "ro:g:possessives",
+    "ro:g:definite-article",
+    "ro:g:adjectives"
+   ]
+  },
+  {
+   "id": "ro:t:a1-market",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "shopping",
+   "title": "At the market",
+   "brief": "Buying fruit and vegetables at a market stall (piață): asking for things, prices, quantities in kilos, paying.",
+   "grammar": [
+    "ro:g:gender-plural",
+    "ro:g:present-tense",
+    "ro:g:dative-feelings"
+   ]
+  },
+  {
+   "id": "ro:t:a1-note",
+   "level": "A1",
+   "kind": "message",
+   "topic": "everyday",
+   "title": "A note on the fridge",
+   "brief": "A mother leaves a note for her children: what to buy, what to eat, when she will be back.",
+   "grammar": [
+    "ro:g:imperative-plural",
+    "ro:g:future-subjunctive"
+   ]
+  },
+  {
+   "id": "ro:t:a1-my-day",
+   "level": "A1",
+   "kind": "story",
+   "topic": "time",
+   "title": "An ordinary day",
+   "brief": "A man describes his working day from morning to evening, with times: breakfast, the bus, work, dinner, evening.",
+   "grammar": [
+    "ro:g:reflexive-present",
+    "ro:g:present-tense",
+    "ro:g:prepositions-place"
+   ]
+  },
+  {
+   "id": "ro:t:a1-cafe",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "food",
+   "title": "In a café",
+   "brief": "Two friends order lunch in a café: soup (ciorbă), a salad, coffee or tea, the bill.",
+   "grammar": [
+    "ro:g:dative-feelings",
+    "ro:g:future-subjunctive",
+    "ro:g:definite-article"
+   ]
+  },
+  {
+   "id": "ro:t:a1-opening-hours",
+   "level": "A1",
+   "kind": "notice",
+   "topic": "city",
+   "title": "Opening hours",
+   "brief": "A notice at the entrance of a pharmacy: opening days and hours, Sunday closed, the phone number, the nearest pharmacy open at night.",
+   "grammar": [
+    "ro:g:prepositions-place",
+    "ro:g:a-fi-a-avea"
+   ]
+  },
+  {
+   "id": "ro:t:a1-flat",
+   "level": "A1",
+   "kind": "story",
+   "topic": "home",
+   "title": "My flat",
+   "brief": "A student describes her small flat in Cluj: the rooms, what is where, what she likes and what is missing.",
+   "grammar": [
+    "ro:g:prepositions-place",
+    "ro:g:adjectives",
+    "ro:g:gender-plural"
+   ]
+  },
+  {
+   "id": "ro:t:a1-way",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "travel",
+   "title": "How do I get to the museum?",
+   "brief": "A tourist in Iași asks a passer-by how to get to a museum: on foot or by tram, which stop, how long.",
+   "grammar": [
+    "ro:g:imperative-plural",
+    "ro:g:prepositions-place",
+    "ro:g:questions-negation"
+   ]
+  },
+  {
+   "id": "ro:t:a1-weekend",
+   "level": "A1",
+   "kind": "story",
+   "topic": "leisure",
+   "title": "Last weekend",
+   "brief": "A man tells what he and his wife did last weekend: Saturday at home and in the park, Sunday at friends'.",
+   "grammar": [
+    "ro:g:perfect-compus",
+    "ro:g:reflexive-present"
+   ]
+  },
+  {
+   "id": "ro:t:a2-doctor",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "body",
+   "title": "At the doctor's",
+   "brief": "A patient at the family doctor's: since when she has felt ill, the symptoms, what the doctor advises and prescribes.",
+   "grammar": [
+    "ro:g:dative-pronouns",
+    "ro:g:subjunctive-third",
+    "ro:g:accusative-pronouns"
+   ]
+  },
+  {
+   "id": "ro:t:a2-hotel-email",
+   "level": "A2",
+   "kind": "email",
+   "topic": "travel",
+   "title": "Booking a room",
+   "brief": "An email to a guesthouse (pensiune) in Brașov: dates, a room for two, breakfast, parking, a question about the price.",
+   "grammar": [
+    "ro:g:numbers-time",
+    "ro:g:subjunctive-third",
+    "ro:g:genitive-dative"
+   ]
+  },
+  {
+   "id": "ro:t:a2-trip",
+   "level": "A2",
+   "kind": "story",
+   "topic": "travel",
+   "title": "A trip to Sibiu",
+   "brief": "A couple tells about a weekend trip to Sibiu: the train, the old town, the squares, a museum, food at a restaurant.",
+   "grammar": [
+    "ro:g:perfect-compus",
+    "ro:g:genitival-article",
+    "ro:g:demonstratives"
+   ]
+  },
+  {
+   "id": "ro:t:a2-renting",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "home",
+   "title": "Renting a flat",
+   "brief": "A young man views a flat with the owner: the rooms, furniture, the rent, the neighbours, when he can move in.",
+   "grammar": [
+    "ro:g:adjective-comparison",
+    "ro:g:relative-clauses",
+    "ro:g:demonstratives"
+   ]
+  },
+  {
+   "id": "ro:t:a2-seasons",
+   "level": "A2",
+   "kind": "article",
+   "topic": "nature",
+   "title": "Weather in Romania",
+   "brief": "A short magazine piece about the four seasons in Romania: hot summers, cold winters in the mountains, what people do in each season.",
+   "grammar": [
+    "ro:g:adjective-comparison",
+    "ro:g:numbers-time",
+    "ro:g:place-cause-links"
+   ]
+  },
+  {
+   "id": "ro:t:a2-clothes",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "clothing",
+   "title": "Exchanging a jacket",
+   "brief": "A customer brings back a jacket that is too small: the size, the receipt, trying on another colour.",
+   "grammar": [
+    "ro:g:accusative-pronouns",
+    "ro:g:demonstratives",
+    "ro:g:dative-pronouns"
+   ]
+  },
+  {
+   "id": "ro:t:a2-invitation",
+   "level": "A2",
+   "kind": "message",
+   "topic": "culture",
+   "title": "Birthday invitation",
+   "brief": "A message inviting friends to a birthday party at a house in the countryside: date, time, how to get there, what to bring.",
+   "grammar": [
+    "ro:g:numbers-time",
+    "ro:g:subjunctive-third",
+    "ro:g:place-cause-links"
+   ]
+  },
+  {
+   "id": "ro:t:a2-new-job",
+   "level": "A2",
+   "kind": "story",
+   "topic": "work",
+   "title": "My first day at work",
+   "brief": "A young woman describes her first day at a new job in an office: colleagues, her tasks, the boss, how she felt.",
+   "grammar": [
+    "ro:g:perfect-compus",
+    "ro:g:relative-clauses",
+    "ro:g:genitive-dative"
+   ]
+  },
+  {
+   "id": "ro:t:a2-pool-rules",
+   "level": "A2",
+   "kind": "notice",
+   "topic": "leisure",
+   "title": "Swimming pool rules",
+   "brief": "The rules of a city swimming pool: what to bring, a medical certificate, what is not allowed, opening hours, prices for children and adults.",
+   "grammar": [
+    "ro:g:subjunctive-third",
+    "ro:g:numbers-time",
+    "ro:g:genitival-article"
+   ]
+  },
+  {
+   "id": "ro:t:a2-train",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "travel",
+   "title": "At the station",
+   "brief": "At a ticket office in Bucharest: buying a ticket to Constanța, the train is late, changing the ticket to a later train.",
+   "grammar": [
+    "ro:g:numbers-time",
+    "ro:g:place-cause-links",
+    "ro:g:accusative-pronouns"
+   ]
+  },
+  {
+   "id": "ro:t:b1-martisor",
+   "level": "B1",
+   "kind": "article",
+   "topic": "culture",
+   "title": "Mărțișor",
+   "brief": "An article on the Mărțișor custom on 1 March: the red and white string, who gives it to whom, where the custom comes from, how it is kept today.",
+   "grammar": [
+    "ro:g:passive-participle",
+    "ro:g:cel-relatives",
+    "ro:g:imperfect"
+   ]
+  },
+  {
+   "id": "ro:t:b1-interview",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "work",
+   "title": "A job interview",
+   "brief": "An interview for a job at a travel agency: experience, languages, why she wants the job, salary and hours.",
+   "grammar": [
+    "ro:g:conditional",
+    "ro:g:indefinites",
+    "ro:g:complex-sentences"
+   ]
+  },
+  {
+   "id": "ro:t:b1-complaint",
+   "level": "B1",
+   "kind": "email",
+   "topic": "officialdom",
+   "title": "A complaint",
+   "brief": "An email to an online shop: a washing machine was delivered late and damaged; what happened, what the customer wants.",
+   "grammar": [
+    "ro:g:passive-participle",
+    "ro:g:conditional",
+    "ro:g:complex-sentences"
+   ]
+  },
+  {
+   "id": "ro:t:b1-city-village",
+   "level": "B1",
+   "kind": "article",
+   "topic": "society",
+   "title": "City or countryside?",
+   "brief": "A short opinion piece: more and more families leave the big cities for the countryside; advantages and disadvantages, two short opinions.",
+   "grammar": [
+    "ro:g:gerund-supine",
+    "ro:g:complex-sentences",
+    "ro:g:adjective-comparison"
+   ]
+  },
+  {
+   "id": "ro:t:b1-childhood",
+   "level": "B1",
+   "kind": "story",
+   "topic": "feelings",
+   "title": "A summer at grandmother's",
+   "brief": "A man remembers the summers of his childhood in his grandparents' village: the river, the garden, friends, what he understood later.",
+   "grammar": [
+    "ro:g:imperfect",
+    "ro:g:reflexive-dative",
+    "ro:g:gerund-supine"
+   ]
+  },
+  {
+   "id": "ro:t:b1-bank",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "officialdom",
+   "title": "At the bank",
+   "brief": "A foreign student opens a bank account: documents, a card, the mobile app, a problem with a missing paper.",
+   "grammar": [
+    "ro:g:conditional",
+    "ro:g:imperative-singular",
+    "ro:g:indefinites"
+   ]
+  },
+  {
+   "id": "ro:t:b1-health",
+   "level": "B1",
+   "kind": "article",
+   "topic": "body",
+   "title": "Healthy sleep",
+   "brief": "A popular-science article about sleep: how much adults need, what disturbs sleep, a few pieces of advice.",
+   "grammar": [
+    "ro:g:gerund-supine",
+    "ro:g:cel-relatives",
+    "ro:g:complex-sentences"
+   ]
+  },
+  {
+   "id": "ro:t:b1-letter",
+   "level": "B1",
+   "kind": "email",
+   "topic": "family",
+   "title": "A letter from Chișinău",
+   "brief": "A woman who moved to Chișinău for work writes to a friend in Romania: the new city, the job, what she misses, an invitation.",
+   "grammar": [
+    "ro:g:imperfect",
+    "ro:g:vocative",
+    "ro:g:reflexive-dative"
+   ]
+  },
+  {
+   "id": "ro:t:b1-delta",
+   "level": "B1",
+   "kind": "article",
+   "topic": "nature",
+   "title": "The Danube Delta",
+   "brief": "An article for travellers about the Danube Delta: where it is, birds and fish, how to get there by boat, the best season, protecting nature.",
+   "grammar": [
+    "ro:g:passive-participle",
+    "ro:g:cel-relatives",
+    "ro:g:gerund-supine"
+   ]
+  },
+  {
+   "id": "ro:t:b1-film",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "culture",
+   "title": "Talking about a film",
+   "brief": "Two friends discuss a Romanian film they saw: the story, the actors, what one liked and the other did not, what a critic wrote.",
+   "grammar": [
+    "ro:g:conditional",
+    "ro:g:indefinites",
+    "ro:g:complex-sentences"
+   ]
+  }
+ ]
+}

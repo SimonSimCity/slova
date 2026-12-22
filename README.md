@@ -4,7 +4,7 @@
 
 A vocabulary trainer in the style of Nordlys: one app, two courses (Russian and Romanian), both taught in English, levels A1 to B1, 2,500 words per course.
 
-This repo currently holds the **content pipeline**: word cards and grammar lessons. The app comes next.
+This repo currently holds the **content pipeline**: word cards, grammar lessons, reading texts and mock tests. The app comes next.
 
 ## How the content is made
 
@@ -61,6 +61,20 @@ npm run jobs -- word ru книга                            # a word card's le
 
 `build:lexicon` also writes `content/build/<course>/sentences.tsv` (every Tatoeba sentence with an English translation) and `lemmas.tsv` (which lemmas a written form belongs to), so the search can rank sentences by the vocabulary they need. The checker applies the word-card rules to every target-language word in a lesson (stress and spelling against Wiktionary, Tatoeba sentences copied exactly) and checks the structure, that each exercise has one gap and a valid answer, that a one-word answer is a form of its hint, that drills match at least 15 word cards, and which words are above the lesson's level.
 
+## Reading texts and tests
+
+`content/courses/<course>/reading-plan.json` lists 30 reading texts per course, 10 per level: dialogues, stories, messages, emails, notices and short articles on the everyday situations of the official level descriptions (TRKI topics; the communication domains of the *Descrierea minimală*), each with the grammar lessons it practises. There is no open source of graded texts for these languages, so subagents write them, with a sentence-by-sentence English translation, a glossary and 3-5 comprehension questions (`texts.json`). The checker requires every word above the text's level or outside the course to be glossed and keeps the glossary short, so a text is readable with the cards learned so far; when a text is merged, each written form is linked to the word cards it can belong to, so the app can open the card on a tap.
+
+`tests.json` holds one mock test per level, built like the official exams (TRKI subtests; the skills of the Romanian certificates): 20 vocabulary and grammar items linked to the lesson they test, 5 short reading texts, 10 listening items (read aloud by the app's text-to-speech) and writing and speaking tasks with a model answer and a checklist for self-assessment.
+
+In Claude Code, run `/reading-session`; the building blocks:
+
+```
+npm run jobs -- session --texts [--count=10] [--per-agent=3] [--only=ru:t:a1-meeting]
+npm run jobs -- session --tests [--per-agent=2] [--only=ru:test:a1:listening]
+npm run jobs -- vocab ru A1 'Я рабо́таю в бухгалте́рии.'   # words above a level or not in the course
+```
+
 ## What the checker verifies
 
 - The answer matches the schema and covers exactly the requested lemmas, in order.
@@ -75,6 +89,7 @@ npm run jobs -- word ru книга                            # a word card's le
 - [content/courses.ts](content/courses.ts): per-course settings, data sources and the rules given to the workers.
 - `content/courses/<course>/words.json`: the course vocabulary, plus the lemmas that were reviewed and dropped.
 - `content/courses/<course>/grammar-syllabus.json` and `grammar.json`: the grammar syllabus and the written lessons.
+- `content/courses/<course>/reading-plan.json`, `texts.json` and `tests.json`: the reading plan, the reading texts and the mock tests.
 - [tools/](tools/): the pipeline. `content/sources/`, `content/build/` and `jobs/` are generated and not in git.
 
 ## Sources and licences
@@ -87,6 +102,6 @@ For personal use.
 
 ## Next steps
 
-1. Reading texts and tests.
+1. Vocabulary gaps found while writing texts and tests: numbers 11-19 and the tens from 30, ordinals, Romanian *nimic*, *român/românește* and the language names, feminine job nouns (*colegă*, *продавщи́ца*), and everyday words that subtitle frequency put above A1 (*библиоте́ка*, *теа́тр*, *muzeu*, *cafenea*).
 2. The app.
-3. Russian locative forms in -у́ (*в лесу́*) on the noun cards, so drills can cover them.
+3. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.

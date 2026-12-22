@@ -1,0 +1,3323 @@
+{
+ "schemaVersion": 1,
+ "course": "ro",
+ "model": "Skills tested by the Romanian language certificates (A1-B1): reading, listening, writing and speaking, plus a vocabulary and grammar part.",
+ "tests": [
+  {
+   "id": "ro:test:a1",
+   "course": "ro",
+   "level": "A1",
+   "grammar": [
+    {
+     "text": "Pe masă sunt două ___.",
+     "en": "There are two glasses on the table.",
+     "options": [
+      "pahar",
+      "paharul",
+      "pahare",
+      "paharuri"
+     ],
+     "answer": 2,
+     "explain": "Pahar is neuter and takes the plural ending -e (pahare), not -uri.",
+     "lesson": "ro:g:gender-plural"
+    },
+    {
+     "text": "Am ___ frați și o soră.",
+     "en": "I have two brothers and a sister.",
+     "options": [
+      "doi",
+      "două",
+      "doua"
+     ],
+     "answer": 0,
+     "explain": "Frați is masculine, so the number is doi; două goes with feminine and neuter nouns.",
+     "lesson": "ro:g:gender-plural"
+    },
+    {
+     "text": "Noi ___ din Cluj, dar acum locuim în Iași.",
+     "en": "We are from Cluj, but now we live in Iași.",
+     "options": [
+      "sunt",
+      "suntem",
+      "sunteți",
+      "este"
+     ],
+     "answer": 1,
+     "explain": "With noi the verb a fi is suntem.",
+     "lesson": "ro:g:a-fi-a-avea"
+    },
+    {
+     "text": "___ mei sunt la școală până la ora două.",
+     "en": "My children are at school until two o'clock.",
+     "options": [
+      "Copii",
+      "Copiii",
+      "Copilul"
+     ],
+     "answer": 1,
+     "explain": "Before the possessive mei the noun needs the definite article: copii + -i gives copiii, with three i's.",
+     "lesson": "ro:g:definite-article"
+    },
+    {
+     "text": "Ioana ___ la un magazin din oraș.",
+     "en": "Ioana works at a shop in town.",
+     "options": [
+      "lucrez",
+      "lucrează",
+      "lucră",
+      "lucrăm"
+     ],
+     "answer": 1,
+     "explain": "A lucra takes -ez in the present, so the 3rd person singular is lucrează.",
+     "lesson": "ro:g:present-tense"
+    },
+    {
+     "text": "În orașul nostru sunt multe restaurante ___.",
+     "en": "There are many nice restaurants in our town.",
+     "options": [
+      "frumos",
+      "frumoși",
+      "frumoase",
+      "frumoasă"
+     ],
+     "answer": 2,
+     "explain": "Restaurant is neuter, and neuter plurals take the feminine plural adjective: frumoase.",
+     "lesson": "ro:g:adjectives"
+    },
+    {
+     "text": "Casa ___ are trei camere.",
+     "en": "Our house has three rooms.",
+     "options": [
+      "nostru",
+      "noastră",
+      "noștri",
+      "noastre"
+     ],
+     "answer": 1,
+     "explain": "Casa is feminine singular, so 'our' is noastră.",
+     "lesson": "ro:g:possessives"
+    },
+    {
+     "text": "Părinții mei ___ cumpărat o mașină nouă.",
+     "en": "My parents have bought a new car.",
+     "options": [
+      "am",
+      "a",
+      "au",
+      "ați"
+     ],
+     "answer": 2,
+     "explain": "The subject is 3rd person plural, so the auxiliary of the perfect compus is au.",
+     "lesson": "ro:g:perfect-compus"
+    },
+    {
+     "text": "Mâine ___ merg la doctor.",
+     "en": "Tomorrow I'm going to go to the doctor.",
+     "options": [
+      "o să",
+      "voi",
+      "am",
+      "va"
+     ],
+     "answer": 0,
+     "explain": "The spoken future is o să + the present form (o să merg); voi would need the infinitive (voi merge).",
+     "lesson": "ro:g:future-subjunctive"
+    },
+    {
+     "text": "Maria, ___ place cafeaua cu lapte?",
+     "en": "Maria, do you like coffee with milk?",
+     "options": [
+      "te",
+      "îți",
+      "tu"
+     ],
+     "answer": 1,
+     "explain": "A plăcea takes the person who likes in the dative: îți place.",
+     "lesson": "ro:g:dative-feelings"
+    },
+    {
+     "text": "De luni până vineri ___ trezesc la ora șase.",
+     "en": "From Monday to Friday I wake up at six o'clock.",
+     "options": [
+      "mă",
+      "se",
+      "te",
+      "ne"
+     ],
+     "answer": 0,
+     "explain": "Trezesc is 1st person singular, so the reflexive pronoun is mă.",
+     "lesson": "ro:g:reflexive-present"
+    },
+    {
+     "text": "Bunica este în ___.",
+     "en": "Grandma is in the kitchen.",
+     "options": [
+      "bucătărie",
+      "bucătăria",
+      "o bucătărie"
+     ],
+     "answer": 0,
+     "explain": "After a preposition like în the noun usually drops the definite article when it has no modifier: în bucătărie.",
+     "lesson": "ro:g:prepositions-place"
+    },
+    {
+     "text": "___ costă biletul? – Zece lei.",
+     "en": "How much does the ticket cost? – Ten lei.",
+     "options": [
+      "Cât",
+      "Cine",
+      "Unde",
+      "Când"
+     ],
+     "answer": 0,
+     "explain": "The answer is a price, so the question word is cât (how much).",
+     "lesson": "ro:g:questions-negation"
+    },
+    {
+     "text": "Vă rog, ___ ușa când plecați!",
+     "en": "Please close the door when you leave!",
+     "options": [
+      "închideți",
+      "închidem",
+      "închid"
+     ],
+     "answer": 0,
+     "explain": "The polite or plural imperative has the same form as the present 2nd person plural: închideți.",
+     "lesson": "ro:g:imperative-plural"
+    },
+    {
+     "text": "În august mergem ___ mare, la Constanța.",
+     "en": "In August we're going to the seaside, to Constanța.",
+     "options": [
+      "la",
+      "pe",
+      "spre"
+     ],
+     "answer": 0,
+     "explain": "'To the seaside' is the fixed phrase la mare.",
+     "lesson": null
+    },
+    {
+     "text": "Pot să plătesc ___ cardul?",
+     "en": "Can I pay by card?",
+     "options": [
+      "cu",
+      "pe",
+      "din"
+     ],
+     "answer": 0,
+     "explain": "You pay 'with' a card in Romanian: a plăti cu cardul.",
+     "lesson": null
+    },
+    {
+     "text": "O cafea ___ opt lei.",
+     "en": "A coffee costs eight lei.",
+     "options": [
+      "costă",
+      "plătește",
+      "cumpără"
+     ],
+     "answer": 0,
+     "explain": "A price is given with a costa (to cost).",
+     "lesson": null
+    },
+    {
+     "text": "Azi este luni și mâine este ___.",
+     "en": "Today is Monday, and tomorrow is Tuesday.",
+     "options": [
+      "duminică",
+      "marți",
+      "miercuri"
+     ],
+     "answer": 1,
+     "explain": "The day after luni (Monday) is marți (Tuesday).",
+     "lesson": null
+    },
+    {
+     "text": "Nu putem intra, magazinul este ___.",
+     "en": "We can't go in, the shop is closed.",
+     "options": [
+      "închis",
+      "deschis",
+      "mare"
+     ],
+     "answer": 0,
+     "explain": "A shop that is not open is închis (closed).",
+     "lesson": null
+    },
+    {
+     "text": "Trenul pleacă ___ ora opt.",
+     "en": "The train leaves at eight o'clock.",
+     "options": [
+      "la",
+      "în",
+      "pe"
+     ],
+     "answer": 0,
+     "explain": "Clock times take la: la ora opt.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "ro:a1:r01",
+     "kind": "message",
+     "title": "Întârzii puțin",
+     "paragraphs": [
+      {
+       "text": "Bună, Mihai! Sunt încă la birou și nu pot să plec acum. Ajung la cinema la șapte și jumătate, nu la șapte.",
+       "en": "Hi, Mihai! I'm still at the office and I can't leave now. I'll get to the cinema at half past seven, not at seven."
+      },
+      {
+       "text": "Poți să cumperi tu biletele? Eu plătesc cina după film. Ne vedem acolo!",
+       "en": "Can you buy the tickets? I'll pay for dinner after the film. See you there!"
+      },
+      {
+       "text": "Andreea",
+       "en": "Andreea"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Unde este Andreea acum?",
+       "en": "Where is Andreea now?",
+       "options": [
+        "La cinema",
+        "La birou",
+        "Acasă"
+       ],
+       "answer": 1,
+       "explain": "She writes: \"Sunt încă la birou\" – I'm still at the office."
+      },
+      {
+       "question": "La ce oră ajunge Andreea la cinema?",
+       "en": "What time does Andreea get to the cinema?",
+       "options": [
+        "La șapte",
+        "La șase și jumătate",
+        "La șapte și jumătate"
+       ],
+       "answer": 2,
+       "explain": "She arrives \"la șapte și jumătate, nu la șapte\" – at half past seven, not at seven."
+      },
+      {
+       "question": "Ce plătește Andreea?",
+       "en": "What does Andreea pay for?",
+       "options": [
+        "Cina",
+        "Biletele",
+        "Taxiul"
+       ],
+       "answer": 0,
+       "explain": "Mihai buys the tickets; Andreea pays for dinner after the film."
+      }
+     ]
+    },
+    {
+     "id": "ro:a1:r02",
+     "kind": "notice",
+     "title": "La piscină",
+     "paragraphs": [
+      {
+       "text": "Bine ați venit la piscină! Suntem deschiși de luni până vineri, de la ora 7 la ora 21, și sâmbătă, de la ora 8 la ora 20. Duminică suntem închiși.",
+       "en": "Welcome to the swimming pool! We are open from Monday to Friday, from 7 am to 9 pm, and on Saturday, from 8 am to 8 pm. On Sunday we are closed."
+      },
+      {
+       "text": "Un bilet costă 25 de lei. Copiii până la 10 ani nu plătesc.",
+       "en": "A ticket costs 25 lei. Children up to 10 years old don't pay."
+      },
+      {
+       "text": "Vă rugăm, nu mâncați și nu beți lângă piscină!",
+       "en": "Please do not eat or drink next to the pool!"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "piscină",
+       "lemma": "piscină",
+       "en": "swimming pool"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Când nu puteți să mergeți la piscină?",
+       "en": "When can't you go to the pool?",
+       "options": [
+        "Sâmbătă",
+        "Duminică",
+        "Luni"
+       ],
+       "answer": 1,
+       "explain": "The notice says: \"Duminică suntem închiși\" – on Sunday we are closed."
+      },
+      {
+       "question": "Până la ce oră puteți să stați la piscină sâmbătă?",
+       "en": "Until what time is the pool open on Saturday?",
+       "options": [
+        "Până la ora 21",
+        "Până la ora 8",
+        "Până la ora 20"
+       ],
+       "answer": 2,
+       "explain": "On Saturday it is open from 8 to 20; 21 is the closing time from Monday to Friday."
+      },
+      {
+       "question": "Cine nu plătește biletul?",
+       "en": "Who doesn't pay for a ticket?",
+       "options": [
+        "Un copil de 8 ani",
+        "Un copil de 12 ani",
+        "Un bărbat de 40 de ani"
+       ],
+       "answer": 0,
+       "explain": "Children up to 10 years old don't pay, so a child of 8 goes in free."
+      }
+     ]
+    },
+    {
+     "id": "ro:a1:r03",
+     "kind": "email",
+     "title": "Ziua mea",
+     "paragraphs": [
+      {
+       "text": "Bună, Cristina!",
+       "en": "Hi, Cristina!"
+      },
+      {
+       "text": "Sâmbătă, 14 mai, este ziua mea. Fac 30 de ani! Vreau să fac o petrecere la mine acasă, pe strada Eminescu, la ora opt seara.",
+       "en": "Saturday, 14 May, is my birthday. I'm turning 30! I want to have a party at my place, on Eminescu Street, at eight in the evening."
+      },
+      {
+       "text": "Nu trebuie să aduci un cadou, dar poți să aduci suc sau fructe. Te rog să îmi scrii până joi dacă vii.",
+       "en": "You don't have to bring a present, but you can bring juice or fruit. Please write to me by Thursday whether you're coming."
+      },
+      {
+       "text": "Pa! Ioana",
+       "en": "Bye! Ioana"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "De ce face Ioana o petrecere?",
+       "en": "Why is Ioana having a party?",
+       "options": [
+        "Are o casă nouă.",
+        "Este ziua ei.",
+        "Are o mașină nouă."
+       ],
+       "answer": 1,
+       "explain": "She writes \"este ziua mea. Fac 30 de ani\" – it's her birthday."
+      },
+      {
+       "question": "Unde este petrecerea?",
+       "en": "Where is the party?",
+       "options": [
+        "La un restaurant",
+        "La Cristina acasă",
+        "La Ioana acasă"
+       ],
+       "answer": 2,
+       "explain": "\"La mine acasă\" in Ioana's email means at Ioana's place."
+      },
+      {
+       "question": "Ce așteaptă Ioana până joi?",
+       "en": "What is Ioana waiting for by Thursday?",
+       "options": [
+        "Un mesaj de la Cristina",
+        "Un cadou de la Cristina",
+        "Fructe de la Cristina"
+       ],
+       "answer": 0,
+       "explain": "She asks Cristina to write by Thursday whether she is coming; the present is not needed."
+      }
+     ]
+    },
+    {
+     "id": "ro:a1:r04",
+     "kind": "notice",
+     "title": "Vând bicicletă",
+     "paragraphs": [
+      {
+       "text": "Vând o bicicletă albastră pentru copii de 8-12 ani. Are doar un an și este ca nouă. Prețul este 300 de lei.",
+       "en": "Selling a blue bicycle for children aged 8 to 12. It is only a year old and is like new. The price is 300 lei."
+      },
+      {
+       "text": "Telefon: 0744 123 456. Sunați seara, după ora 18. Dimineața lucrez și nu răspund la telefon.",
+       "en": "Phone: 0744 123 456. Call in the evening, after 6 pm. In the morning I work and don't answer the phone."
+      },
+      {
+       "text": "Dan",
+       "en": "Dan"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "bicicletă",
+       "lemma": "bicicletă",
+       "en": "bicycle"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Pentru cine este?",
+       "en": "Who is it for?",
+       "options": [
+        "Pentru o fată de 15 ani",
+        "Pentru un băiat de 10 ani",
+        "Pentru un bărbat de 40 de ani"
+       ],
+       "answer": 1,
+       "explain": "The bicycle is for children aged 8 to 12, so it suits a 10-year-old boy."
+      },
+      {
+       "question": "Cât costă?",
+       "en": "How much does it cost?",
+       "options": [
+        "300 de lei",
+        "100 de lei",
+        "12 lei"
+       ],
+       "answer": 0,
+       "explain": "\"Prețul este 300 de lei\" – the price is 300 lei."
+      },
+      {
+       "question": "Când puteți să sunați?",
+       "en": "When can you call?",
+       "options": [
+        "Dimineața, la ora 8",
+        "La ora 12",
+        "Seara, la ora 19"
+       ],
+       "answer": 2,
+       "explain": "Dan says to call in the evening after 18:00; in the morning he works."
+      }
+     ]
+    },
+    {
+     "id": "ro:a1:r05",
+     "kind": "story",
+     "title": "Ana învață spaniolă",
+     "paragraphs": [
+      {
+       "text": "Ana are 40 de ani și lucrează la un hotel. În iulie, ea și soțul ei merg în Spania, așa că Ana învață spaniolă.",
+       "en": "Ana is 40 and works at a hotel. In July she and her husband are going to Spain, so Ana is learning Spanish."
+      },
+      {
+       "text": "Merge la un curs în fiecare marți și joi seara. Profesorul este din Madrid și vorbește foarte repede. Ana nu înțelege tot, dar îi place mult.",
+       "en": "She goes to a course every Tuesday and Thursday evening. The teacher is from Madrid and speaks very fast. Ana doesn't understand everything, but she likes it a lot."
+      },
+      {
+       "text": "Acasă ascultă muzică spaniolă și citește cărți pentru copii în spaniolă.",
+       "en": "At home she listens to Spanish music and reads children's books in Spanish."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "spaniolă",
+       "lemma": "spaniol",
+       "en": "Spanish (the language; also an adjective)"
+      },
+      {
+       "form": "curs",
+       "lemma": "curs",
+       "en": "course, class"
+      }
+     ],
+     "questions": [
+      {
+       "question": "De ce învață Ana spaniolă?",
+       "en": "Why is Ana learning Spanish?",
+       "options": [
+        "Lucrează în Spania.",
+        "Merge în Spania în vacanță.",
+        "Soțul ei este din Spania."
+       ],
+       "answer": 1,
+       "explain": "She and her husband are going to Spain in July; she works at a hotel, nothing says in Spain."
+      },
+      {
+       "question": "Când merge Ana la curs?",
+       "en": "When does Ana go to the course?",
+       "options": [
+        "Marți și joi seara",
+        "Luni și miercuri dimineața",
+        "Sâmbătă și duminică"
+       ],
+       "answer": 0,
+       "explain": "The text says \"în fiecare marți și joi seara\" – every Tuesday and Thursday evening."
+      },
+      {
+       "question": "Cum este profesorul?",
+       "en": "What is the teacher like?",
+       "options": [
+        "Este din Spania și vorbește foarte repede.",
+        "Vorbește foarte încet.",
+        "Este din România."
+       ],
+       "answer": 0,
+       "explain": "The teacher is from Madrid and speaks very fast."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ro:a1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Trenul pentru Brașov pleacă azi la ora nouă și jumătate, nu la ora nouă.",
+       "en": "The train to Brașov leaves today at half past nine, not at nine."
+      },
+      {
+       "speaker": "A",
+       "text": "Trenul pentru Cluj pleacă la ora zece.",
+       "en": "The train to Cluj leaves at ten."
+      }
+     ],
+     "question": "La ce oră pleacă azi trenul pentru Brașov?",
+     "en": "What time does the train to Brașov leave today?",
+     "options": [
+      "La ora nouă.",
+      "La ora nouă și jumătate.",
+      "La ora zece."
+     ],
+     "answer": 1,
+     "explain": "Today the train to Brasov leaves at half past nine, not at nine; ten o'clock is the train to Cluj."
+    },
+    {
+     "id": "ro:a1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Este un mesaj pentru doamna Ana Marinescu.",
+       "en": "Good afternoon! This is a message for Mrs Ana Marinescu."
+      },
+      {
+       "speaker": "A",
+       "text": "Sunt Maria, de la doctorul Ionescu. Luni doctorul nu este aici.",
+       "en": "I'm Maria, from Doctor Ionescu's practice. On Monday the doctor is not here."
+      },
+      {
+       "speaker": "A",
+       "text": "Vă rog să veniți marți, tot la ora nouă. Mulțumesc!",
+       "en": "Please come on Tuesday, still at nine o'clock. Thank you!"
+      }
+     ],
+     "question": "Când vine doamna Marinescu la doctor?",
+     "en": "When does Mrs Marinescu come to the doctor?",
+     "options": [
+      "Luni, la ora nouă.",
+      "Marți, la ora nouă.",
+      "Marți, la ora zece."
+     ],
+     "answer": 1,
+     "explain": "The doctor is not there on Monday, so she comes on Tuesday; the time stays the same, nine o'clock."
+    },
+    {
+     "id": "ro:a1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua, caut un pulover pentru iarnă.",
+       "en": "Hello, I'm looking for a jumper for the winter."
+      },
+      {
+       "speaker": "B",
+       "text": "Avem pulovere negre, albe și roșii. Puloverele albe sunt mai ieftine.",
+       "en": "We have black, white and red jumpers. The white jumpers are cheaper."
+      },
+      {
+       "speaker": "A",
+       "text": "Nu-mi plac puloverele negre. Vreau un pulover roșu.",
+       "en": "I don't like the black jumpers. I want a red jumper."
+      }
+     ],
+     "question": "Ce pulover vrea doamna?",
+     "en": "Which jumper does the woman want?",
+     "options": [
+      "Un pulover negru.",
+      "Un pulover alb.",
+      "Un pulover roșu."
+     ],
+     "answer": 2,
+     "explain": "She doesn't like the black ones and asks for a red one; the white ones are only mentioned as cheaper."
+    },
+    {
+     "id": "ro:a1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Vremea în București: astăzi este soare și foarte cald.",
+       "en": "The weather in Bucharest: today it is sunny and very warm."
+      },
+      {
+       "speaker": "A",
+       "text": "Mâine o să plouă și o să fie frig. Duminică o să fie din nou soare.",
+       "en": "Tomorrow it will rain and it will be cold. On Sunday it will be sunny again."
+      }
+     ],
+     "question": "Când o să plouă?",
+     "en": "When will it rain?",
+     "options": [
+      "Astăzi.",
+      "Mâine.",
+      "Duminică."
+     ],
+     "answer": 1,
+     "explain": "It will rain tomorrow; today and Sunday are sunny."
+    },
+    {
+     "id": "ro:a1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună seara! Am o rezervare. Numele meu este Andrei Stan.",
+       "en": "Good evening! I have a reservation. My name is Andrei Stan."
+      },
+      {
+       "speaker": "B",
+       "text": "Bine ați venit! Aveți camera douăzeci și doi, la etajul trei.",
+       "en": "Welcome! You have room twenty-two, on the third floor."
+      },
+      {
+       "speaker": "A",
+       "text": "Și unde este restaurantul?",
+       "en": "And where is the restaurant?"
+      },
+      {
+       "speaker": "B",
+       "text": "La etajul unu.",
+       "en": "On the first floor."
+      }
+     ],
+     "question": "La ce etaj este camera?",
+     "en": "Which floor is the room on?",
+     "options": [
+      "La etajul unu.",
+      "La etajul doi.",
+      "La etajul trei."
+     ],
+     "answer": 2,
+     "explain": "The room is on the third floor; twenty-two is the room number, and the restaurant is on the first floor."
+    },
+    {
+     "id": "ro:a1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Scuze, autobuzul douăzeci și patru merge la gară?",
+       "en": "Sorry, does the number twenty-four bus go to the station?"
+      },
+      {
+       "speaker": "B",
+       "text": "Nu, autobuzul douăzeci și patru merge la aeroport. Pentru gară luați autobuzul șase.",
+       "en": "No, the twenty-four goes to the airport. For the station take the number six bus."
+      },
+      {
+       "speaker": "A",
+       "text": "Mulțumesc frumos!",
+       "en": "Thank you very much!"
+      }
+     ],
+     "question": "Ce autobuz merge la gară?",
+     "en": "Which bus goes to the station?",
+     "options": [
+      "Autobuzul douăzeci și patru.",
+      "Autobuzul șase.",
+      "Autobuzul douăzeci și șase."
+     ],
+     "answer": 1,
+     "explain": "The number six goes to the station; the twenty-four goes to the airport."
+    },
+    {
+     "id": "ro:a1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Magazinul se închide în zece minute.",
+       "en": "The shop closes in ten minutes."
+      },
+      {
+       "speaker": "A",
+       "text": "Vă rugăm să mergeți la casă. Mâine suntem deschiși de la ora opt.",
+       "en": "Please go to the checkout. Tomorrow we are open from eight o'clock."
+      }
+     ],
+     "question": "Când se închide magazinul?",
+     "en": "When does the shop close?",
+     "options": [
+      "În cinci minute.",
+      "În zece minute.",
+      "La ora opt."
+     ],
+     "answer": 1,
+     "explain": "The shop closes in ten minutes; eight o'clock is when it opens tomorrow."
+    },
+    {
+     "id": "ro:a1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Salut, Mihai, sunt Cristina. Azi lucrez până la ora șapte, așa că nu pot să merg la film la ora șapte.",
+       "en": "Hi, Mihai, it's Cristina. Today I work until seven, so I can't go to the film at seven."
+      },
+      {
+       "speaker": "A",
+       "text": "Putem să mergem la ora opt și jumătate? Ne vedem la cinema. Pa!",
+       "en": "Can we go at half past eight? See you at the cinema. Bye!"
+      }
+     ],
+     "question": "La ce oră merge Cristina la film?",
+     "en": "What time does Cristina go to the film?",
+     "options": [
+      "La ora șapte.",
+      "La ora opt.",
+      "La ora opt și jumătate."
+     ],
+     "answer": 2,
+     "explain": "Cristina works until seven, so she suggests half past eight instead of seven."
+    },
+    {
+     "id": "ro:a1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Un bilet pentru Constanța, vă rog.",
+       "en": "A ticket to Constanța, please."
+      },
+      {
+       "speaker": "B",
+       "text": "Pentru azi?",
+       "en": "For today?"
+      },
+      {
+       "speaker": "A",
+       "text": "Nu, pentru mâine dimineață.",
+       "en": "No, for tomorrow morning."
+      },
+      {
+       "speaker": "B",
+       "text": "Bine. Costă o sută zece lei.",
+       "en": "All right. It costs one hundred and ten lei."
+      }
+     ],
+     "question": "Pentru când este biletul?",
+     "en": "When is the ticket for?",
+     "options": [
+      "Pentru azi dimineață.",
+      "Pentru mâine dimineață.",
+      "Pentru mâine seară."
+     ],
+     "answer": 1,
+     "explain": "The clerk asks about today, but the customer says no: tomorrow morning."
+    },
+    {
+     "id": "ro:a1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Vreau o masă pentru patru persoane, sâmbătă seara.",
+       "en": "Hello! I'd like a table for four people, on Saturday evening."
+      },
+      {
+       "speaker": "B",
+       "text": "La ce oră?",
+       "en": "At what time?"
+      },
+      {
+       "speaker": "A",
+       "text": "La ora opt.",
+       "en": "At eight."
+      },
+      {
+       "speaker": "B",
+       "text": "La ora opt nu avem, dar avem o masă la ora nouă.",
+       "en": "At eight we have nothing, but we have a table at nine."
+      },
+      {
+       "speaker": "A",
+       "text": "Bine, la ora nouă.",
+       "en": "Fine, at nine."
+      }
+     ],
+     "question": "Pentru câte persoane este masa?",
+     "en": "How many people is the table for?",
+     "options": [
+      "Pentru două persoane.",
+      "Pentru patru persoane.",
+      "Pentru nouă persoane."
+     ],
+     "answer": 1,
+     "explain": "The table is for four people; nine is the time of the booking, not the number of people."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ro:a1:w01",
+     "title": "Un mesaj pentru Elena",
+     "task": "Sunteți bolnav sau bolnavă și azi nu mergeți la lucru. Scrieți un mesaj pentru Elena, o prietenă de la birou. Scrieți cum vă simțiți, când veniți din nou la birou și ce poate face Elena azi pentru dumneavoastră.",
+     "taskEn": "You are ill and are not going to work today. Write a message to Elena, a friend from the office. Write how you feel, when you are coming back to the office and what Elena can do for you today.",
+     "minWords": 20,
+     "maxWords": 50,
+     "minutes": 10,
+     "sample": "Bună, Elena!\n\nAzi nu vin la birou. Sunt bolnav și nu mă simt bine. Mâine merg la doctor. Vin din nou la birou joi. Azi la ora două vine domnul Popa la birou. Poți să vorbești tu cu el, te rog?\n\nMulțumesc!\nAndrei",
+     "sampleEn": "Hi, Elena!\n\nI'm not coming to the office today. I'm ill and I don't feel well. Tomorrow I'm going to the doctor. I'll be back at the office on Thursday. Today at two Mr Popa is coming to the office. Can you talk to him, please?\n\nThanks!\nAndrei",
+     "checklist": [
+      "Greets Elena and signs with your name",
+      "Says that you are ill and how you feel (*sunt bolnav* / *bolnavă*, *nu mă simt bine*)",
+      "Says when you are coming back to the office (a day of the week)",
+      "Asks Elena for one thing politely (*Poți să ...*, *te rog?*)",
+      "Uses present-tense verbs with the right endings and *nu* directly before the verb (*nu vin*, *nu mă simt*)"
+     ]
+    },
+    {
+     "id": "ro:a1:w02",
+     "title": "Despre mine",
+     "task": "Vreți un prieten din România. Scrieți un mesaj despre dumneavoastră: numele, de unde sunteți, unde locuiți, ce lucrați, ce vă place și de ce vreți un prieten din România.",
+     "taskEn": "You would like a friend from Romania. Write a message about yourself: your name, where you are from, where you live, what you do, what you like and why you want a friend from Romania.",
+     "minWords": 40,
+     "maxWords": 80,
+     "minutes": 15,
+     "sample": "Bună!\n\nNumele meu este Laura și am 34 de ani. Sunt din Irlanda, dar acum locuiesc la Londra. Sunt profesoară la o școală mică. Îmi plac muzica, filmele și mâncarea bună. În vară vreau să merg în România, la Sibiu. Vreau un prieten din România, pentru că vreau să vorbesc mai bine limba. Poți să scrii în limba ta, dar încet, te rog!\n\nLaura",
+     "sampleEn": "Hi!\n\nMy name is Laura and I'm 34. I'm from Ireland, but now I live in London. I'm a teacher at a small school. I like music, films and good food. In the summer I want to go to Romania, to Sibiu. I'd like a friend from Romania because I want to speak the language better. You can write in your language, but slowly, please!\n\nLaura",
+     "checklist": [
+      "Greets the reader and signs with your name",
+      "Gives your name, your age, where you are from and where you live",
+      "Says what you do and what you like (*îmi place* for one thing, *îmi plac* for several)",
+      "Says why you want a friend from Romania (*pentru că ...*)",
+      "Uses *a fi* and *a avea* correctly, including *am ... de ani* for your age",
+      "Links sentences with *și*, *dar* or *pentru că*"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ro:a1:s01",
+     "title": "Orașul meu",
+     "task": "Vorbiți despre orașul dumneavoastră.",
+     "taskEn": "Talk about your town or city.",
+     "seconds": 60,
+     "questions": [
+      {
+       "text": "Unde locuiți?",
+       "en": "Where do you live?"
+      },
+      {
+       "text": "Este un oraș mare sau mic?",
+       "en": "Is it a big or a small town?"
+      },
+      {
+       "text": "Ce este frumos în oraș?",
+       "en": "What is nice in the town?"
+      },
+      {
+       "text": "Ce nu vă place în oraș?",
+       "en": "What don't you like in the town?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Locuiesc în ...",
+       "en": "I live in ..."
+      },
+      {
+       "text": "Orașul meu este ...",
+       "en": "My town is ..."
+      },
+      {
+       "text": "În oraș avem ...",
+       "en": "In the town we have ..."
+      },
+      {
+       "text": "Îmi plac mult ...",
+       "en": "I really like ..."
+      },
+      {
+       "text": "Nu-mi place ...",
+       "en": "I don't like ..."
+      }
+     ],
+     "sample": "Locuiesc în Timișoara. Este un oraș mare și vechi, aproape de Serbia și de Ungaria. Orașul are multe case vechi și frumoase, parcuri, magazine și restaurante. Îmi plac mult parcurile. Seara mă plimb prin oraș cu prietenii și bem o cafea. Nu-mi plac mașinile: sunt prea multe și dimineața autobuzele sunt pline. Dar orașul meu este frumos și oamenii sunt foarte buni.",
+     "sampleEn": "I live in Timișoara. It's a big, old city, close to Serbia and Hungary. The city has lots of old and beautiful houses, parks, shops and restaurants. I really like the parks. In the evening I walk around the city with friends and we have a coffee. I don't like the cars: there are too many, and in the morning the buses are full. But my city is beautiful and the people are very kind.",
+     "checklist": [
+      "Says where you live and what the town is like",
+      "Describes the town with at least three adjectives that agree with the noun (*un oraș mare*, *case frumoase*)",
+      "Says what you like and what you don't like (*îmi place* / *îmi plac*, *nu-mi place*)",
+      "Uses the plural of nouns correctly (*parcuri*, *magazine*, *mașini*)",
+      "Speaks for about a minute"
+     ]
+    },
+    {
+     "id": "ro:a1:s02",
+     "title": "Ce mâncați și ce beți?",
+     "task": "Vorbiți despre mâncare: ce mâncați și ce beți în fiecare zi și ce vă place.",
+     "taskEn": "Talk about food: what you eat and drink every day and what you like.",
+     "seconds": 75,
+     "questions": [
+      {
+       "text": "Ce mâncați dimineața?",
+       "en": "What do you eat in the morning?"
+      },
+      {
+       "text": "Unde mâncați la prânz?",
+       "en": "Where do you eat at lunchtime?"
+      },
+      {
+       "text": "Ce mâncare vă place foarte mult?",
+       "en": "What food do you like very much?"
+      },
+      {
+       "text": "Ce beți: cafea, ceai sau apă?",
+       "en": "What do you drink: coffee, tea or water?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Dimineața mănânc ...",
+       "en": "In the morning I eat ..."
+      },
+      {
+       "text": "La prânz mănânc ...",
+       "en": "At lunchtime I eat ..."
+      },
+      {
+       "text": "Îmi plac mult ...",
+       "en": "I really like ..."
+      },
+      {
+       "text": "Nu beau ...",
+       "en": "I don't drink ..."
+      }
+     ],
+     "sample": "Dimineața nu am mult timp, așa că mănânc pâine cu brânză și beau o cafea. La prânz mănânc la birou, o supă sau pui cu orez. Seara mâncăm acasă cu familia, pentru că este mai ieftin. Îmi plac mult pastele și peștele. Nu-mi place carnea. Beau multă apă și ceai verde. Nu beau bere, dar sâmbăta beau un pahar de vin roșu. Duminica mâncăm la restaurant cu prietenii.",
+     "sampleEn": "In the morning I don't have much time, so I eat bread with cheese and drink a coffee. At lunchtime I eat at the office, a soup or chicken with rice. In the evening we eat at home with the family, because it's cheaper. I really like pasta and fish. I don't like meat. I drink a lot of water and green tea. I don't drink beer, but on Saturdays I have a glass of red wine. On Sundays we eat at a restaurant with friends.",
+     "checklist": [
+      "Says what you eat at different times of day (*dimineața*, *la prânz*, *seara*)",
+      "Says what you like and don't like, with *îmi place* for one thing and *îmi plac* for several",
+      "Uses the irregular verbs correctly (*mănânc*, *mâncăm*, *beau*)",
+      "Uses *mult* in the right form (*mult timp*, *multă apă*)",
+      "Speaks for about a minute"
+     ]
+    },
+    {
+     "id": "ro:a1:s03",
+     "title": "O vacanță",
+     "task": "Vorbiți despre o vacanță: unde ați fost, cu cine și ce ați făcut.",
+     "taskEn": "Talk about a holiday: where you went, who with and what you did.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Unde ați fost și când?",
+       "en": "Where did you go and when?"
+      },
+      {
+       "text": "Cu cine ați fost?",
+       "en": "Who did you go with?"
+      },
+      {
+       "text": "Cum ați mers acolo?",
+       "en": "How did you travel there?"
+      },
+      {
+       "text": "Ce ați văzut și ce ați mâncat?",
+       "en": "What did you see and what did you eat?"
+      },
+      {
+       "text": "Cum a fost vremea?",
+       "en": "What was the weather like?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Anul trecut am fost la ...",
+       "en": "Last year I went to ..."
+      },
+      {
+       "text": "Am mers cu trenul / cu mașina ...",
+       "en": "I went by train / by car ..."
+      },
+      {
+       "text": "Am stat ... zile.",
+       "en": "I stayed for ... days."
+      },
+      {
+       "text": "Am văzut ...",
+       "en": "I saw ..."
+      },
+      {
+       "text": "A fost foarte ...",
+       "en": "It was very ..."
+      }
+     ],
+     "sample": "Anul trecut, în august, am fost la mare, la Constanța, cu soțul meu și cu un prieten. Am mers cu trenul, pentru că este mai ieftin decât avionul. Am stat cinci zile la un hotel mic, aproape de mare. Vremea a fost foarte bună: soare și cald în fiecare zi. Dimineața am stat la mare și seara am mers pe jos prin oraș. Am văzut orașul vechi și multe case frumoase. Seara am mâncat pește la un restaurant. Nu am cumpărat multe lucruri, dar am mâncat multă înghețată. A fost o vacanță foarte frumoasă!",
+     "sampleEn": "Last year, in August, I went to the seaside, to Constanța, with my husband and a friend. We went by train, because it's cheaper than the plane. We stayed five days at a small hotel near the sea. The weather was very good: sunny and warm every day. In the mornings we stayed by the sea and in the evenings we walked around the town. We saw the old town and lots of beautiful houses. In the evenings we ate fish at a restaurant. We didn't buy many things, but we ate a lot of ice cream. It was a really lovely holiday!",
+     "checklist": [
+      "Says where and when you went and who with",
+      "Says how you travelled and how long you stayed",
+      "Uses the perfect compus with the right auxiliary and participle (*am fost*, *am mers*, *am văzut*, *am stat*)",
+      "Puts *nu* before the auxiliary in the negative (*nu am cumpărat*)",
+      "Speaks for about a minute and a half"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ro:test:a2",
+   "course": "ro",
+   "level": "A2",
+   "grammar": [
+    {
+     "text": "Acesta este biroul ___.",
+     "en": "This is the director's office.",
+     "options": [
+      "directorul",
+      "directorului",
+      "director",
+      "directori"
+     ],
+     "answer": 1,
+     "explain": "\"Of the director\" after a noun with the article is the genitive with the enclitic article: *directorului*.",
+     "lesson": "ro:g:genitive-dative"
+    },
+    {
+     "text": "Am trimis un mesaj ___ prietene din Spania.",
+     "en": "I sent a message to a friend from Spain.",
+     "options": [
+      "unui",
+      "o",
+      "unor",
+      "unei"
+     ],
+     "answer": 3,
+     "explain": "\"To a\" before a feminine singular noun is the dative indefinite article *unei*, and the noun takes its genitive-dative form *prietene*.",
+     "lesson": "ro:g:genitive-dative"
+    },
+    {
+     "text": "Andrei este un coleg ___ fratelui meu.",
+     "en": "Andrei is a colleague of my brother's.",
+     "options": [
+      "a",
+      "ai",
+      "al",
+      "ale"
+     ],
+     "answer": 2,
+     "explain": "After an indefinite noun the genitive needs *al/a/ai/ale*, which agrees with the possessed noun: *coleg* is masculine singular, so *al*.",
+     "lesson": "ro:g:genitival-article"
+    },
+    {
+     "text": "Pe Elena ___ cunosc de la serviciu.",
+     "en": "I know Elena from work.",
+     "options": [
+      "o",
+      "îl",
+      "îi",
+      "le"
+     ],
+     "answer": 0,
+     "explain": "A person object with *pe* is doubled by the accusative pronoun, and for a woman that is *o*.",
+     "lesson": "ro:g:accusative-pronouns"
+    },
+    {
+     "text": "Am cumpărat pantofii ieri, dar nu ___ purtat încă.",
+     "en": "I bought the shoes yesterday, but I haven't worn them yet.",
+     "options": [
+      "l-am",
+      "le-am",
+      "i-am",
+      "îi am"
+     ],
+     "answer": 2,
+     "explain": "*Pantofi* is masculine plural, so the object pronoun is *îi*, which becomes *i-* with a hyphen before *am* in the perfect compus.",
+     "lesson": "ro:g:accusative-pronouns"
+    },
+    {
+     "text": "Ce ___ spus lui Mihai despre petrecere?",
+     "en": "What did you tell Mihai about the party?",
+     "options": [
+      "l-ai",
+      "i-ai",
+      "le-ai",
+      "îi ai"
+     ],
+     "answer": 1,
+     "explain": "\"To Mihai\" is a dative, doubled by the dative pronoun *îi*, which becomes *i-* with a hyphen before *ai*.",
+     "lesson": "ro:g:dative-pronouns"
+    },
+    {
+     "text": "Copiilor ___ plăcut foarte mult excursia la munte.",
+     "en": "The children liked the trip to the mountains very much.",
+     "options": [
+      "i-a",
+      "l-a",
+      "lor a",
+      "le-a"
+     ],
+     "answer": 3,
+     "explain": "With *a plăcea* the person who likes is in the dative; *copiilor* is plural, so the short form is *le*, written *le-a* in the perfect compus.",
+     "lesson": "ro:g:dative-pronouns"
+    },
+    {
+     "text": "Eu și sora mea lucrăm la ___ firmă.",
+     "en": "My sister and I work at the same company.",
+     "options": [
+      "același",
+      "aceeași",
+      "aceiași",
+      "aceleași"
+     ],
+     "answer": 1,
+     "explain": "\"The same\" agrees with the noun: *firmă* is feminine singular, so *aceeași*.",
+     "lesson": "ro:g:demonstratives"
+    },
+    {
+     "text": "Șefa vrea ca Radu să ___ proiectul până vineri.",
+     "en": "The boss wants Radu to finish the project by Friday.",
+     "options": [
+      "termină",
+      "termin",
+      "terminat",
+      "termine"
+     ],
+     "answer": 3,
+     "explain": "After *să* the 3rd person of a group I verb ends in -e: *să termine*, not the present *termină*.",
+     "lesson": "ro:g:subjunctive-third"
+    },
+    {
+     "text": "Doctorul spune că Ion trebuie să ___ acasă trei zile.",
+     "en": "The doctor says that Ion has to stay at home for three days.",
+     "options": [
+      "stă",
+      "stea",
+      "stau",
+      "stat"
+     ],
+     "answer": 1,
+     "explain": "*A sta* has an irregular 3rd person subjunctive: *să stea*.",
+     "lesson": "ro:g:subjunctive-third"
+    },
+    {
+     "text": "Este ___ mai bun restaurant din Cluj.",
+     "en": "It is the best restaurant in Cluj.",
+     "options": [
+      "cea",
+      "cei",
+      "cel",
+      "cele"
+     ],
+     "answer": 2,
+     "explain": "The relative superlative is *cel/cea/cei/cele* + *mai* + adjective, agreeing with the noun: *restaurant* is neuter singular, which acts as masculine, so *cel*.",
+     "lesson": "ro:g:adjective-comparison"
+    },
+    {
+     "text": "Ne vedem ___ o oră în fața muzeului.",
+     "en": "See you in an hour in front of the museum.",
+     "options": [
+      "în",
+      "după",
+      "peste",
+      "pe"
+     ],
+     "answer": 2,
+     "explain": "\"In an hour\" counted from now is *peste o oră*; *în o oră* is wrong, and *după o oră* means \"after an hour\".",
+     "lesson": "ro:g:numbers-time"
+    },
+    {
+     "text": "Nu știu ___ costă biletul de tren până la Brașov.",
+     "en": "I don't know how much the train ticket to Brașov costs.",
+     "options": [
+      "care",
+      "cât",
+      "cine",
+      "ce"
+     ],
+     "answer": 1,
+     "explain": "An indirect question about a price keeps the question word of *Cât costă?*, so *Nu știu cât costă*.",
+     "lesson": "ro:g:relative-clauses"
+    },
+    {
+     "text": "Farmacia este chiar ___ poștei.",
+     "en": "The pharmacy is right in front of the post office.",
+     "options": [
+      "lângă",
+      "la",
+      "pe",
+      "în fața"
+     ],
+     "answer": 3,
+     "explain": "*Poștei* is a genitive, and of these only *în fața* is followed by the genitive; *lângă*, *la* and *pe* would need *poștă*.",
+     "lesson": "ro:g:place-cause-links"
+    },
+    {
+     "text": "Mă gândesc tot timpul ___ vacanța de vară.",
+     "en": "I think about the summer holiday all the time.",
+     "options": [
+      "de",
+      "pe",
+      "la",
+      "cu"
+     ],
+     "answer": 2,
+     "explain": "\"To think about\" is *a se gândi la*.",
+     "lesson": null
+    },
+    {
+     "text": "Sunt de acord ___ tine.",
+     "en": "I agree with you.",
+     "options": [
+      "cu",
+      "de",
+      "la",
+      "pe"
+     ],
+     "answer": 0,
+     "explain": "\"To agree with someone\" is *a fi de acord cu*.",
+     "lesson": null
+    },
+    {
+     "text": "Afară este foarte frig și ninge, așa că port ___ și mănuși.",
+     "en": "It is very cold outside and it is snowing, so I am wearing a hat and gloves.",
+     "options": [
+      "sandale",
+      "căciulă",
+      "pantaloni scurți"
+     ],
+     "answer": 1,
+     "explain": "In cold, snowy weather you wear a warm hat, *căciulă*, not sandals or shorts.",
+     "lesson": null
+    },
+    {
+     "text": "Te rog să ___ fereastra, este frig în cameră.",
+     "en": "Please close the window, it's cold in the room.",
+     "options": [
+      "deschizi",
+      "speli",
+      "închizi"
+     ],
+     "answer": 2,
+     "explain": "When the room is cold you close the window: *a închide*, *să închizi*.",
+     "lesson": null
+    },
+    {
+     "text": "Am pierdut autobuzul, așa că am ajuns ___ la serviciu.",
+     "en": "I missed the bus, so I got to work late.",
+     "options": [
+      "târziu",
+      "devreme",
+      "înainte"
+     ],
+     "answer": 0,
+     "explain": "Missing the bus makes you late: *târziu*; *devreme* means \"early\".",
+     "lesson": null
+    },
+    {
+     "text": "Mi-e foarte ___, vreau un pahar cu apă.",
+     "en": "I'm very thirsty, I want a glass of water.",
+     "options": [
+      "foame",
+      "somn",
+      "sete"
+     ],
+     "answer": 2,
+     "explain": "Wanting water means you are thirsty: *mi-e sete*; *foame* is hunger and *somn* is sleepiness.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "ro:a2:r01",
+     "kind": "notice",
+     "title": "Program nou la bibliotecă",
+     "paragraphs": [
+      {
+       "text": "De la 1 martie, biblioteca noastră are un program nou. De luni până vineri suntem deschiși între orele 9 și 19, iar sâmbăta între orele 10 și 14. Duminica biblioteca este închisă.",
+       "en": "From 1 March our library has new opening hours. From Monday to Friday we are open between 9 am and 7 pm, and on Saturdays between 10 am and 2 pm. On Sundays the library is closed."
+      },
+      {
+       "text": "La etajul 2 găsiți o sală nouă pentru copii, cu cărți și jocuri. Sala pentru studenți este acum la etajul 1, în spatele cafenelei.",
+       "en": "On the 2nd floor you will find a new room for children, with books and games. The room for students is now on the 1st floor, behind the café."
+      },
+      {
+       "text": "Puteți lua cărțile acasă pentru trei săptămâni. Dacă vreți să le țineți mai mult, ne puteți suna sau ne puteți scrie un e-mail.",
+       "en": "You can take books home for three weeks. If you want to keep them longer, you can call us or write us an email."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Când este deschisă biblioteca sâmbăta?",
+       "en": "When is the library open on Saturdays?",
+       "options": [
+        "între orele 9 și 19",
+        "nu este deschisă",
+        "între orele 10 și 14"
+       ],
+       "answer": 2,
+       "explain": "The notice says *sâmbăta între orele 10 și 14*; 9 to 19 are the weekday hours, and it is closed on Sundays."
+      },
+      {
+       "question": "Unde este sala pentru studenți?",
+       "en": "Where is the room for students?",
+       "options": [
+        "la etajul 2, lângă sala pentru copii",
+        "la etajul 1, în spatele cafenelei",
+        "în fața bibliotecii"
+       ],
+       "answer": 1,
+       "explain": "*Sala pentru studenți este acum la etajul 1, în spatele cafenelei*; the 2nd floor has the children's room."
+      },
+      {
+       "question": "Ce puteți face dacă vreți să țineți o carte mai mult de trei săptămâni?",
+       "en": "What can you do if you want to keep a book for more than three weeks?",
+       "options": [
+        "să sunați sau să scrieți bibliotecii",
+        "să veniți duminica la bibliotecă",
+        "să citiți cartea în sala pentru studenți"
+       ],
+       "answer": 0,
+       "explain": "The last sentence says you can call or write an email: *ne puteți suna sau ne puteți scrie un e-mail*."
+      }
+     ]
+    },
+    {
+     "id": "ro:a2:r02",
+     "kind": "message",
+     "title": "Florile de pe balcon",
+     "paragraphs": [
+      {
+       "text": "Bună ziua! Sunt Ioana, de la apartamentul 12. Mâine plec la părinții mei la Constanța pentru o săptămână.",
+       "en": "Hello! It's Ioana from flat 12. Tomorrow I'm going to my parents in Constanța for a week."
+      },
+      {
+       "text": "Puteți să dați apă florilor mele de pe balcon? Florile au nevoie de apă de două ori pe săptămână, nu mai des. Cheia o las diseară la soțul dumneavoastră.",
+       "en": "Could you water my flowers on the balcony? The flowers need water twice a week, not more often. I'll leave the key with your husband this evening."
+      },
+      {
+       "text": "Pisica mea vine cu mine, deci nu trebuie să aveți grijă de ea. Dacă vine un pachet pentru mine, îl puteți lua, vă rog? Vă mulțumesc mult! Ioana",
+       "en": "My cat is coming with me, so you don't have to look after her. If a parcel comes for me, could you take it, please? Thank you very much! Ioana"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Ce face Ioana cu pisica?",
+       "en": "What does Ioana do with her cat?",
+       "options": [
+        "O lasă la părinții ei.",
+        "O ia cu ea.",
+        "O lasă în apartament."
+       ],
+       "answer": 1,
+       "explain": "*Pisica mea vine cu mine*: the cat goes with her to Constanța."
+      },
+      {
+       "question": "De câte ori pe săptămână au nevoie florile de apă?",
+       "en": "How many times a week do the flowers need water?",
+       "options": [
+        "o dată",
+        "în fiecare zi",
+        "de două ori"
+       ],
+       "answer": 2,
+       "explain": "The message says *de două ori pe săptămână, nu mai des*."
+      },
+      {
+       "question": "Când lasă Ioana cheia?",
+       "en": "When does Ioana leave the key?",
+       "options": [
+        "mâine dimineață",
+        "diseară",
+        "peste o săptămână"
+       ],
+       "answer": 1,
+       "explain": "*Cheia o las diseară la soțul dumneavoastră*: she leaves it this evening, before she goes away tomorrow."
+      }
+     ]
+    },
+    {
+     "id": "ro:a2:r03",
+     "kind": "email",
+     "title": "Re: Cursul de bucătărie",
+     "paragraphs": [
+      {
+       "text": "Bună ziua! Vă mulțumim pentru mesaj. Cursul de bucătărie românească începe pe 12 aprilie și are opt lecții. Lecțiile sunt joia, de la ora 18 la ora 21, în bucătăria restaurantului nostru de pe strada Lipscani.",
+       "en": "Hello! Thank you for your message. The Romanian cooking course starts on 12 April and has eight lessons. The lessons are on Thursdays, from 6 to 9 pm, in the kitchen of our restaurant on Lipscani Street."
+      },
+      {
+       "text": "Prețul cursului este de 900 de lei. Ingredientele le primiți de la noi. La sfârșitul fiecărei lecții mâncăm împreună ce am gătit.",
+       "en": "The price of the course is 900 lei. You get the ingredients from us. At the end of each lesson we eat together what we have cooked."
+      },
+      {
+       "text": "Mai sunt două locuri libere. Dacă vreți să veniți, trebuie să plătiți până vineri. Vă așteptăm cu drag! Echipa restaurantului Casa Veche",
+       "en": "There are two places left. If you want to come, you have to pay by Friday. We look forward to seeing you! The team of the Casa Veche restaurant"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "românească",
+       "lemma": "românesc",
+       "en": "Romanian"
+      }
+     ],
+     "questions": [
+      {
+       "question": "În ce zi a săptămânii sunt lecțiile?",
+       "en": "On which day of the week are the lessons?",
+       "options": [
+        "marțea",
+        "joia",
+        "sâmbăta"
+       ],
+       "answer": 1,
+       "explain": "*Lecțiile sunt joia*: on Thursdays, in the evening."
+      },
+      {
+       "question": "Ce face grupul la sfârșitul fiecărei lecții?",
+       "en": "What does the group do at the end of each lesson?",
+       "options": [
+        "mănâncă împreună",
+        "merge la piață",
+        "plătește lecția"
+       ],
+       "answer": 0,
+       "explain": "*La sfârșitul fiecărei lecții mâncăm împreună ce am gătit*: they eat what they cooked together."
+      },
+      {
+       "question": "Până când trebuie să plătiți dacă vreți să veniți la curs?",
+       "en": "By when do you have to pay if you want to come to the course?",
+       "options": [
+        "până pe 12 aprilie",
+        "la prima lecție",
+        "până vineri"
+       ],
+       "answer": 2,
+       "explain": "*Trebuie să plătiți până vineri*; 12 April is the day the course starts."
+      }
+     ]
+    },
+    {
+     "id": "ro:a2:r04",
+     "kind": "notice",
+     "title": "Vând bicicletă de oraș",
+     "paragraphs": [
+      {
+       "text": "Vând o bicicletă de oraș. Are doi ani, este albastră și are un coș în față și lumini noi. Este bună pentru o persoană mai înaltă de 1,70 m.",
+       "en": "I'm selling a city bike. It is two years old, it's blue and it has a basket at the front and new lights. It is good for a person taller than 1.70 m."
+      },
+      {
+       "text": "Am cumpărat-o cu 1.500 de lei și o vând cu 700 de lei, pentru că mă mut în Germania și nu o pot lua cu mine.",
+       "en": "I bought it for 1,500 lei and I'm selling it for 700 lei, because I'm moving to Germany and can't take it with me."
+      },
+      {
+       "text": "O puteți vedea în weekend, în fața blocului meu din cartierul Gheorgheni, în Cluj. Mă puteți suna după ora 17 la 0744 123 456. Andrei",
+       "en": "You can see it at the weekend, in front of my block of flats in the Gheorgheni district, in Cluj. You can call me after 5 pm on 0744 123 456. Andrei"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "De ce vinde Andrei bicicleta?",
+       "en": "Why is Andrei selling the bike?",
+       "options": [
+        "Pentru că este veche.",
+        "Pentru că se mută în Germania.",
+        "Pentru că nu-i place culoarea."
+       ],
+       "answer": 1,
+       "explain": "He sells it *pentru că mă mut în Germania și nu o pot lua cu mine*; the bike is only two years old."
+      },
+      {
+       "question": "Cu cât vinde Andrei bicicleta?",
+       "en": "How much is Andrei selling the bike for?",
+       "options": [
+        "cu 1.500 de lei",
+        "cu 700 de lei",
+        "cu 170 de lei"
+       ],
+       "answer": 1,
+       "explain": "*O vând cu 700 de lei*; 1,500 lei is what he paid for it."
+      },
+      {
+       "question": "Când îl puteți suna pe Andrei?",
+       "en": "When can you call Andrei?",
+       "options": [
+        "doar în weekend",
+        "înainte de ora 17",
+        "după ora 17"
+       ],
+       "answer": 2,
+       "explain": "*Mă puteți suna după ora 17*; the weekend is when you can see the bike."
+      }
+     ]
+    },
+    {
+     "id": "ro:a2:r05",
+     "kind": "article",
+     "title": "Târg de sâmbătă în Timișoara",
+     "paragraphs": [
+      {
+       "text": "În fiecare sâmbătă din luna mai, în Piața Victoriei din Timișoara are loc un târg. Oameni din satele din jurul orașului vând aici brânză, miere, pâine de casă, legume și fructe.",
+       "en": "Every Saturday in May, a market takes place in Victory Square in Timișoara. People from the villages around the city sell cheese, honey, home-made bread, vegetables and fruit here."
+      },
+      {
+       "text": "Vânzătorii sunt aici de la ora 8 până la ora 14. Prețurile sunt puțin mai mari decât la supermarket, dar mâncarea este mai proaspătă și mai gustoasă, spun clienții.",
+       "en": "The sellers are here from 8 am to 2 pm. Prices are a little higher than at the supermarket, but the food is fresher and tastier, the customers say."
+      },
+      {
+       "text": "Pentru copii este un loc de joacă în mijlocul pieței, iar la ora 11 este un mic concert.",
+       "en": "For children there is a playground in the middle of the square, and at 11 o'clock there is a small concert."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "târg",
+       "lemma": "târg",
+       "en": "fair, market"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Când are loc acest târg?",
+       "en": "When does this market take place?",
+       "options": [
+        "în fiecare zi din luna mai",
+        "sâmbăta, în luna mai",
+        "duminica, de la ora 8 la ora 14"
+       ],
+       "answer": 1,
+       "explain": "*În fiecare sâmbătă din luna mai*: only on Saturdays in May."
+      },
+      {
+       "question": "Ce spun clienții despre mâncarea de la târg?",
+       "en": "What do the customers say about the food at the market?",
+       "options": [
+        "Este mai ieftină decât la supermarket.",
+        "Este la fel ca la supermarket.",
+        "Este mai proaspătă decât la supermarket."
+       ],
+       "answer": 2,
+       "explain": "The food is *mai proaspătă și mai gustoasă*, but the prices are higher (*mai mari*), so it is not cheaper."
+      },
+      {
+       "question": "Ce este la ora 11?",
+       "en": "What is there at 11 o'clock?",
+       "options": [
+        "un mic concert",
+        "un loc de joacă nou",
+        "o lecție de bucătărie"
+       ],
+       "answer": 0,
+       "explain": "*La ora 11 este un mic concert*; the playground is there all day."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ro:a2:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Atenție, vă rog! Rugăm pasagerii pentru zborul spre Roma să vină la poarta șapte.",
+       "en": "Attention, please! We ask the passengers for the flight to Rome to come to gate seven."
+      },
+      {
+       "speaker": "A",
+       "text": "Avionul nu pleacă la ora zece și un sfert.",
+       "en": "The plane does not leave at a quarter past ten."
+      },
+      {
+       "speaker": "A",
+       "text": "Avionul pleacă la ora unsprezece fără cinci.",
+       "en": "The plane leaves at five to eleven."
+      },
+      {
+       "speaker": "A",
+       "text": "Vă mulțumim și vă cerem scuze!",
+       "en": "Thank you, and we apologise!"
+      }
+     ],
+     "question": "La ce oră pleacă avionul spre Roma?",
+     "en": "At what time does the plane to Rome leave?",
+     "options": [
+      "la zece și un sfert",
+      "la unsprezece fără cinci",
+      "la unsprezece și un sfert"
+     ],
+     "answer": 1,
+     "explain": "The announcement says the plane does not leave at a quarter past ten but at five to eleven."
+    },
+    {
+     "id": "ro:a2:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Vă sun de la magazinul de mobilă Casa Nouă.",
+       "en": "Good afternoon! I'm calling you from the Casa Nouă furniture shop."
+      },
+      {
+       "speaker": "A",
+       "text": "Canapeaua dumneavoastră nu ajunge marți.",
+       "en": "Your sofa is not arriving on Tuesday."
+      },
+      {
+       "speaker": "A",
+       "text": "O aducem joi dimineață, între nouă și unsprezece.",
+       "en": "We'll bring it on Thursday morning, between nine and eleven."
+      },
+      {
+       "speaker": "A",
+       "text": "Dacă nu sunteți acasă joi, ne puteți suna la acest număr.",
+       "en": "If you are not at home on Thursday, you can call us at this number."
+      }
+     ],
+     "question": "Când aduce magazinul canapeaua?",
+     "en": "When does the shop bring the sofa?",
+     "options": [
+      "marți dimineață",
+      "joi dimineață",
+      "joi seara"
+     ],
+     "answer": 1,
+     "explain": "The sofa does not arrive on Tuesday; the shop brings it on Thursday morning between nine and eleven."
+    },
+    {
+     "id": "ro:a2:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Cât costă roșiile?",
+       "en": "Good afternoon! How much are the tomatoes?"
+      },
+      {
+       "speaker": "B",
+       "text": "Roșiile din România costă doisprezece lei kilogramul.",
+       "en": "The Romanian tomatoes cost twelve lei a kilo."
+      },
+      {
+       "speaker": "B",
+       "text": "Roșiile din Turcia sunt mai ieftine, costă opt lei.",
+       "en": "The tomatoes from Turkey are cheaper, they cost eight lei."
+      },
+      {
+       "speaker": "A",
+       "text": "Vreau două kilograme de roșii din România, vă rog.",
+       "en": "I'd like two kilos of Romanian tomatoes, please."
+      },
+      {
+       "speaker": "B",
+       "text": "Poftim!",
+       "en": "Here you are!"
+      }
+     ],
+     "question": "Cât plătește clientul?",
+     "en": "How much does the customer pay?",
+     "options": [
+      "doisprezece lei",
+      "șaisprezece lei",
+      "douăzeci și patru de lei"
+     ],
+     "answer": 2,
+     "explain": "The customer buys two kilos of Romanian tomatoes at twelve lei a kilo, so 24 lei; sixteen lei would be two kilos of the Turkish ones."
+    },
+    {
+     "id": "ro:a2:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Mă scuzați, unde este farmacia?",
+       "en": "Excuse me, where is the pharmacy?"
+      },
+      {
+       "speaker": "B",
+       "text": "Nu este departe. Mergeți drept până la bancă.",
+       "en": "It isn't far. Go straight on to the bank."
+      },
+      {
+       "speaker": "B",
+       "text": "Farmacia nu este lângă poștă, este în spatele băncii.",
+       "en": "The pharmacy isn't next to the post office, it's behind the bank."
+      },
+      {
+       "speaker": "A",
+       "text": "Mulțumesc frumos!",
+       "en": "Thank you very much!"
+      }
+     ],
+     "question": "Unde este farmacia?",
+     "en": "Where is the pharmacy?",
+     "options": [
+      "lângă poștă",
+      "în fața băncii",
+      "în spatele băncii"
+     ],
+     "answer": 2,
+     "explain": "The man says the pharmacy is not next to the post office but behind the bank."
+    },
+    {
+     "id": "ro:a2:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună, Andrei! Sunt Mihaela.",
+       "en": "Hi, Andrei! It's Mihaela."
+      },
+      {
+       "speaker": "A",
+       "text": "Am cumpărat biletele la teatru pentru sâmbătă seara.",
+       "en": "I've bought the theatre tickets for Saturday evening."
+      },
+      {
+       "speaker": "A",
+       "text": "Spectacolul începe la șapte și jumătate.",
+       "en": "The show starts at half past seven."
+      },
+      {
+       "speaker": "A",
+       "text": "Ne întâlnim la șapte fără un sfert, în fața teatrului.",
+       "en": "We'll meet at a quarter to seven, in front of the theatre."
+      },
+      {
+       "speaker": "A",
+       "text": "Te rog să mă suni diseară!",
+       "en": "Please call me tonight!"
+      }
+     ],
+     "question": "La ce oră se întâlnesc Andrei și Mihaela?",
+     "en": "At what time are Andrei and Mihaela meeting?",
+     "options": [
+      "la șapte fără un sfert",
+      "la șapte și un sfert",
+      "la șapte și jumătate"
+     ],
+     "answer": 0,
+     "explain": "They meet at a quarter to seven; half past seven is when the show starts."
+    },
+    {
+     "id": "ro:a2:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ana, a cui este umbrela aceasta?",
+       "en": "Ana, whose umbrella is this?"
+      },
+      {
+       "speaker": "B",
+       "text": "Nu este a mea. Poate este a Mariei.",
+       "en": "It isn't mine. Maybe it's Maria's."
+      },
+      {
+       "speaker": "A",
+       "text": "Nu, Maria are o umbrelă roșie.",
+       "en": "No, Maria has a red umbrella."
+      },
+      {
+       "speaker": "A",
+       "text": "Cred că este a lui Dan. El a fost aici astăzi dimineață.",
+       "en": "I think it's Dan's. He was here this morning."
+      },
+      {
+       "speaker": "B",
+       "text": "Da, ai dreptate, este a lui Dan.",
+       "en": "Yes, you're right, it's Dan's."
+      }
+     ],
+     "question": "A cui este umbrela?",
+     "en": "Whose is the umbrella?",
+     "options": [
+      "a Anei",
+      "a Mariei",
+      "a lui Dan"
+     ],
+     "answer": 2,
+     "explain": "Ana says it isn't hers, Maria's umbrella is red, and both agree it is Dan's."
+    },
+    {
+     "id": "ro:a2:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Atenție, vă rog! Astăzi, sâmbătă, supermarketul nostru se închide la ora optsprezece.",
+       "en": "Attention, please! Today, Saturday, our supermarket closes at six p.m."
+      },
+      {
+       "speaker": "A",
+       "text": "Mâine, duminică, suntem deschiși de la nouă la paisprezece.",
+       "en": "Tomorrow, Sunday, we are open from nine to two p.m."
+      },
+      {
+       "speaker": "A",
+       "text": "Luni programul este normal, de la opt la douăzeci și două.",
+       "en": "On Monday the opening hours are normal, from eight a.m. to ten p.m."
+      },
+      {
+       "speaker": "A",
+       "text": "Vă mulțumim!",
+       "en": "Thank you!"
+      }
+     ],
+     "question": "Până la ce oră este deschis supermarketul duminică?",
+     "en": "Until what time is the supermarket open on Sunday?",
+     "options": [
+      "până la ora optsprezece",
+      "până la ora paisprezece",
+      "până la ora douăzeci și două"
+     ],
+     "answer": 1,
+     "explain": "On Sunday the supermarket is open from nine to fourteen (2 p.m.); eighteen is today's closing time and twenty-two is Monday's."
+    },
+    {
+     "id": "ro:a2:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Vreau să fac un curs de engleză.",
+       "en": "Good afternoon! I'd like to take an English course."
+      },
+      {
+       "speaker": "B",
+       "text": "Avem cursuri lunea și miercurea seara sau sâmbăta dimineața.",
+       "en": "We have classes on Monday and Wednesday evenings or on Saturday mornings."
+      },
+      {
+       "speaker": "A",
+       "text": "Lucrez în fiecare zi până la ora șapte seara.",
+       "en": "I work every day until seven in the evening."
+      },
+      {
+       "speaker": "A",
+       "text": "Sâmbăta este mai bine pentru mine.",
+       "en": "Saturdays are better for me."
+      },
+      {
+       "speaker": "B",
+       "text": "Bine. Cursul de sâmbătă costă patru sute de lei pe lună.",
+       "en": "Fine. The Saturday course costs four hundred lei a month."
+      }
+     ],
+     "question": "În ce zi vrea clientul să meargă la curs?",
+     "en": "On which day does the customer want to go to the course?",
+     "options": [
+      "lunea",
+      "miercurea",
+      "sâmbăta"
+     ],
+     "answer": 2,
+     "explain": "The customer works every evening until seven, so the Saturday course is better."
+    },
+    {
+     "id": "ro:a2:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua! Caut un telefon nou, dar nu foarte scump.",
+       "en": "Good afternoon! I'm looking for a new phone, but not a very expensive one."
+      },
+      {
+       "speaker": "B",
+       "text": "Telefonul negru este cel mai nou, dar costă două mii de lei.",
+       "en": "The black phone is the newest, but it costs two thousand lei."
+      },
+      {
+       "speaker": "B",
+       "text": "Telefonul alb este aproape la fel de bun și costă o mie două sute de lei.",
+       "en": "The white phone is almost as good and costs one thousand two hundred lei."
+      },
+      {
+       "speaker": "A",
+       "text": "Perfect, atunci iau telefonul alb.",
+       "en": "Perfect, then I'll take the white phone."
+      }
+     ],
+     "question": "Cât plătește clientul pentru telefon?",
+     "en": "How much does the customer pay for the phone?",
+     "options": [
+      "o mie de lei",
+      "o mie două sute de lei",
+      "două mii de lei"
+     ],
+     "answer": 1,
+     "explain": "The customer takes the white phone, which costs 1,200 lei; the black one costs 2,000 lei."
+    },
+    {
+     "id": "ro:a2:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Știi când este întâlnirea cu directorul?",
+       "en": "Do you know when the meeting with the director is?"
+      },
+      {
+       "speaker": "B",
+       "text": "Da, pe cincisprezece mai, la ora zece.",
+       "en": "Yes, on the fifteenth of May, at ten o'clock."
+      },
+      {
+       "speaker": "A",
+       "text": "Este în sala de la etajul întâi?",
+       "en": "Is it in the room on the first floor?"
+      },
+      {
+       "speaker": "B",
+       "text": "Nu, nu la etajul întâi. Este la etajul al treilea, lângă biroul directorului.",
+       "en": "No, not on the first floor. It's on the third floor, next to the director's office."
+      }
+     ],
+     "question": "La ce etaj este întâlnirea?",
+     "en": "On which floor is the meeting?",
+     "options": [
+      "la etajul întâi",
+      "la etajul al doilea",
+      "la etajul al treilea"
+     ],
+     "answer": 2,
+     "explain": "The colleague says the meeting is not on the first floor but on the third floor."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ro:a2:w01",
+     "title": "Un e-mail despre weekend",
+     "task": "Ați petrecut weekendul trecut la munte. Scrieți un e-mail unei prietene. Scrieți unde ați fost și cu cine, cum a fost vremea, ce ați făcut și ce v-a plăcut cel mai mult.",
+     "taskEn": "You spent last weekend in the mountains. Write an email to a friend. Write where you went and who with, what the weather was like, what you did and what you liked most.",
+     "minWords": 50,
+     "maxWords": 90,
+     "minutes": 15,
+     "sample": "Bună, Ioana!\n\nWeekendul trecut am fost la Sinaia cu soțul meu și cu copiii. Am stat la un hotel mic, lângă pădure. Sâmbătă vremea a fost foarte frumoasă, așa că am mers pe munte toată ziua. Duminică a plouat, dar am vizitat Castelul Peleș. Copiilor le-a plăcut mult castelul, mai ales camerele regelui. Mie mi-a plăcut cel mai mult liniștea de acolo. Aerul este mult mai curat decât în București! Data viitoare vreau să vii și tu cu noi.\n\nCu drag,\nAna",
+     "sampleEn": "Hi, Ioana!\n\nLast weekend I went to Sinaia with my husband and the children. We stayed at a small hotel near the forest. On Saturday the weather was very nice, so we walked in the mountains all day. On Sunday it rained, but we visited Peleș Castle. The children liked the castle a lot, especially the king's rooms. What I liked most was the quiet there. The air is much cleaner than in Bucharest! Next time I want you to come with us too.\n\nLove,\nAna",
+     "checklist": [
+      "Greets your friend and signs off (Bună, ...! / Cu drag)",
+      "Says where you went and who with",
+      "Describes the weather and at least two things you did",
+      "Says what you or others liked most (mi-a plăcut, le-a plăcut, cel mai mult)",
+      "Uses the perfect compus correctly (am fost, am mers, a plouat)",
+      "Uses at least one comparison (mai curat decât)"
+     ]
+    },
+    {
+     "id": "ro:a2:w02",
+     "title": "Cartierul meu",
+     "task": "Scrieți despre cartierul dumneavoastră. Scrieți unde este, ce magazine, parcuri sau școli sunt aproape și ce vă place și ce nu vă place acolo. Comparați cartierul cu un alt cartier din oraș.",
+     "taskEn": "Write about your neighbourhood. Write where it is, which shops, parks or schools are nearby and what you like and don't like there. Compare the neighbourhood with another neighbourhood in the city.",
+     "minWords": 70,
+     "maxWords": 120,
+     "minutes": 20,
+     "sample": "Locuiesc de trei ani în cartierul Grigorescu, în partea de vest a orașului Cluj. Blocul meu este în fața unui parc mare, lângă o școală și o bibliotecă. În spatele blocului este un supermarket, iar farmacia este la cinci minute pe jos. Cel mai mult îmi place parcul: dimineața alerg acolo de trei ori pe săptămână. Cartierul este liniștit și foarte verde, dar parcarea este o problemă, pentru că sunt prea multe mașini. Grigorescu este mai liniștit decât Mănăștur, dar este și mai scump. Chiria noastră este mai mare decât chiria prietenilor noștri din Mănăștur. Totuși, ne place aici și nu vrem să ne mutăm.",
+     "sampleEn": "I have lived in the Grigorescu neighbourhood, in the western part of the city of Cluj, for three years. My block of flats is opposite a big park, next to a school and a library. Behind the block there is a supermarket, and the pharmacy is five minutes away on foot. I like the park most: in the morning I run there three times a week. The neighbourhood is quiet and very green, but parking is a problem because there are too many cars. Grigorescu is quieter than Mănăștur, but it is also more expensive. Our rent is higher than our friends' rent in Mănăștur. Still, we like it here and we don't want to move.",
+     "checklist": [
+      "Says where the neighbourhood is and how long you have lived there",
+      "Names at least three places nearby and where they are",
+      "Says what you like and what you don't like, with a reason (pentru că)",
+      "Compares it with another neighbourhood (mai ... decât)",
+      "Uses place prepositions with the genitive correctly (în fața unui parc, în spatele blocului)",
+      "Uses genitive endings correctly (orașului, prietenilor noștri)"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ro:a2:s01",
+     "title": "O săptămână obișnuită",
+     "task": "Vorbiți despre o săptămână obișnuită din viața dumneavoastră.",
+     "taskEn": "Talk about an ordinary week in your life.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "La ce oră vă treziți de obicei?",
+       "en": "What time do you usually get up?"
+      },
+      {
+       "text": "Ce faceți dimineața înainte de muncă sau de cursuri?",
+       "en": "What do you do in the morning before work or classes?"
+      },
+      {
+       "text": "Cât de des faceți sport sau mergeți la cumpărături?",
+       "en": "How often do you do sport or go shopping?"
+      },
+      {
+       "text": "Ce faceți de obicei sâmbăta și duminica?",
+       "en": "What do you usually do on Saturdays and Sundays?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "De obicei mă trezesc la ...",
+       "en": "I usually get up at ..."
+      },
+      {
+       "text": "De două ori pe săptămână ...",
+       "en": "Twice a week ..."
+      },
+      {
+       "text": "Lunea și joia ...",
+       "en": "On Mondays and Thursdays ..."
+      },
+      {
+       "text": "În weekend ...",
+       "en": "At the weekend ..."
+      },
+      {
+       "text": "Cel mai mult îmi place ...",
+       "en": "What I like most is ..."
+      }
+     ],
+     "sample": "De obicei mă trezesc la șase și jumătate. Mă spăl, mă îmbrac și beau o cafea cu soția mea. La șapte și un sfert plec la birou cu autobuzul. Lucrez de la opt până la patru și jumătate. Lunea și joia merg la sală după muncă, iar o dată pe săptămână joc fotbal cu colegii. De două ori pe săptămână fac cumpărături la piața din cartier. Seara gătim împreună și ne uităm la un film sau citim. Mă culc de obicei la zece și jumătate. Sâmbăta dimineața dorm mai mult, apoi facem curat în casă. Duminica îi vizităm pe părinții mei. Mama gătește foarte bine, așa că mâncăm întotdeauna la ei. Cel mai mult îmi place duminica.",
+     "sampleEn": "I usually get up at half past six. I wash, get dressed and drink a coffee with my wife. At quarter past seven I leave for the office by bus. I work from eight to half past four. On Mondays and Thursdays I go to the gym after work, and once a week I play football with my colleagues. Twice a week I do the shopping at the market in our neighbourhood. In the evening we cook together and watch a film or read. I usually go to bed at half past ten. On Saturday mornings I sleep longer, then we clean the house. On Sundays we visit my parents. My mum cooks very well, so we always eat at their place. I like Sundays most.",
+     "checklist": [
+      "Says when you get up and go to bed, with clock times (la șapte și un sfert)",
+      "Describes several activities across the week with days (lunea, sâmbăta)",
+      "Uses frequency expressions (de obicei, de două ori pe săptămână, întotdeauna)",
+      "Uses reflexive verbs correctly (mă trezesc, mă culc, ne uităm)",
+      "Speaks for about 90 seconds without long pauses"
+     ]
+    },
+    {
+     "id": "ro:a2:s02",
+     "title": "O persoană din familie",
+     "task": "Vorbiți despre o persoană din familia dumneavoastră sau despre un prieten bun.",
+     "taskEn": "Talk about a person from your family or about a good friend.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Cine este această persoană și câți ani are?",
+       "en": "Who is this person and how old are they?"
+      },
+      {
+       "text": "Cum arată și ce fel de om este?",
+       "en": "What do they look like and what kind of person are they?"
+      },
+      {
+       "text": "Ce îi place să facă în timpul liber?",
+       "en": "What do they like to do in their free time?"
+      },
+      {
+       "text": "Cât de des vă vedeți?",
+       "en": "How often do you see each other?"
+      },
+      {
+       "text": "Ce ați făcut împreună ultima dată?",
+       "en": "What did you do together the last time?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Vreau să vorbesc despre ...",
+       "en": "I want to talk about ..."
+      },
+      {
+       "text": "Este mai înalt decât ...",
+       "en": "He is taller than ..."
+      },
+      {
+       "text": "Îi place foarte mult să ...",
+       "en": "He/She really likes to ..."
+      },
+      {
+       "text": "Ne vedem de ... ori pe an.",
+       "en": "We see each other ... times a year."
+      },
+      {
+       "text": "Ultima dată am ...",
+       "en": "The last time we ..."
+      }
+     ],
+     "sample": "Vreau să vorbesc despre sora mea mai mică, Elena. Are douăzeci și opt de ani și locuiește în Brașov cu soțul ei. Elena are părul lung și ochii verzi. Este cu doi ani mai mică decât mine, dar este mai înaltă decât mine. Este o persoană foarte veselă și deschisă. Lucrează ca asistentă la un spital de copii. Munca ei este grea, dar îi place foarte mult. În timpul liber îi place să meargă cu bicicleta și să citească. Are și un câine, Max, și îl plimbă în fiecare seară. Ne vedem de trei sau patru ori pe an, pentru că eu locuiesc în Iași. Dar vorbim la telefon aproape în fiecare zi. Ultima dată am fost împreună la mare, în august. Ne-am plimbat mult pe plajă și am vorbit ore întregi. Este cea mai bună prietenă a mea.",
+     "sampleEn": "I want to talk about my younger sister, Elena. She is twenty-eight and lives in Brașov with her husband. Elena has long hair and green eyes. She is two years younger than me, but she is taller than me. She is a very cheerful and open person. She works as a nurse at a children's hospital. Her work is hard, but she likes it very much. In her free time she likes to ride her bike and read. She also has a dog, Max, and she walks him every evening. We see each other three or four times a year, because I live in Iași. But we talk on the phone almost every day. The last time, we went to the seaside together, in August. We walked a lot on the beach and talked for hours. She is my best friend.",
+     "checklist": [
+      "Says who the person is, their age and where they live",
+      "Describes their appearance and character with adjectives in the right form (înaltă, veselă)",
+      "Uses comparison (mai înaltă decât, cu doi ani mai mică, cea mai bună)",
+      "Uses the 3rd-person subjunctive after îi place (îi place să citească)",
+      "Says how often you meet and what you did together last time"
+     ]
+    },
+    {
+     "id": "ro:a2:s03",
+     "title": "O zi de naștere",
+     "task": "Vorbiți despre o zi de naștere recentă din familia dumneavoastră.",
+     "taskEn": "Talk about a recent birthday in your family.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "A cui a fost ziua de naștere?",
+       "en": "Whose birthday was it?"
+      },
+      {
+       "text": "Unde ați făcut petrecerea și cine a venit?",
+       "en": "Where did you have the party and who came?"
+      },
+      {
+       "text": "Ce cadou i-ați cumpărat și de ce?",
+       "en": "What present did you buy for him or her, and why?"
+      },
+      {
+       "text": "I-a plăcut cadoul?",
+       "en": "Did he or she like the present?"
+      },
+      {
+       "text": "Ce vreți să faceți de ziua dumneavoastră anul acesta?",
+       "en": "What do you want to do for your birthday this year?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Luna trecută a fost ziua de naștere a ...",
+       "en": "Last month it was ...'s birthday."
+      },
+      {
+       "text": "I-am cumpărat ...",
+       "en": "I bought him/her ..."
+      },
+      {
+       "text": "Cred că i-a plăcut, pentru că ...",
+       "en": "I think he/she liked it, because ..."
+      },
+      {
+       "text": "De ziua mea vreau să ...",
+       "en": "For my birthday I want to ..."
+      }
+     ],
+     "sample": "Luna trecută a fost ziua de naștere a tatălui meu. A făcut 60 de ani, așa că am avut o petrecere mare la noi acasă. Au venit frații lui, verii mei și doi vecini. Mama a gătit toată ziua, iar eu am făcut un tort de ciocolată. Tatălui meu îi place mult muzica, așa că eu și fratele meu i-am cumpărat un bilet la un concert și o carte despre istoria Bucureștiului. Cred că i-au plăcut cadourile, pentru că a citit din carte toată seara! Copiii au cântat „La mulți ani” și tatăl meu a fost foarte fericit. A fost cea mai frumoasă seară din acest an. De ziua mea vreau să merg la mare cu prietenii mei.",
+     "sampleEn": "Last month it was my father's birthday. He turned 60, so we had a big party at our place. His brothers, my cousins and two neighbours came. My mum cooked all day, and I made a chocolate cake. My father loves music, so my brother and I bought him a ticket to a concert and a book about the history of Bucharest. I think he liked the presents, because he read from the book all evening! The children sang \"Happy Birthday\" and my father was very happy. It was the nicest evening of this year. For my birthday I want to go to the seaside with my friends.",
+     "checklist": [
+      "Says whose birthday it was and how you celebrated it (ziua tatălui meu)",
+      "Describes the present and why you chose it",
+      "Uses dative pronouns correctly with the perfect compus (i-am cumpărat, i-a plăcut, i-au plăcut)",
+      "Uses the genitive correctly (a tatălui meu, istoria Bucureștiului)",
+      "Ends with a wish or plan for your own birthday (vreau să ...)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ro:test:b1",
+   "course": "ro",
+   "level": "B1",
+   "grammar": [
+    {
+     "text": "Pe vremea aceea, eu ___ la serviciu cu tramvaiul în fiecare dimineață.",
+     "en": "At that time I used to go to work by tram every morning.",
+     "options": [
+      "mergea",
+      "mergeai",
+      "mergeam",
+      "mergeați"
+     ],
+     "answer": 2,
+     "explain": "A repeated past action takes the imperfect, and with eu the ending is -am: mergeam.",
+     "lesson": "ro:g:imperfect"
+    },
+    {
+     "text": "Ieri seară citeam o carte, când deodată ___ telefonul.",
+     "en": "Last night I was reading a book when suddenly the phone rang.",
+     "options": [
+      "suna",
+      "a sunat",
+      "va suna"
+     ],
+     "answer": 1,
+     "explain": "A single sudden action that interrupts a background action in the imperfect takes the perfect compus.",
+     "lesson": "ro:g:imperfect"
+    },
+    {
+     "text": "Ce ___ face dacă ai avea o lună de concediu?",
+     "en": "What would you do if you had a month of holiday?",
+     "options": [
+      "aș",
+      "ai",
+      "ar",
+      "ați"
+     ],
+     "answer": 1,
+     "explain": "The question is addressed to tu, so the conditional auxiliary is ai, as in ai avea.",
+     "lesson": "ro:g:conditional"
+    },
+    {
+     "text": "Dacă ___ mâine, rămânem acasă.",
+     "en": "If it rains tomorrow, we'll stay at home.",
+     "options": [
+      "ar ploua",
+      "ploua",
+      "a plouat",
+      "plouă"
+     ],
+     "answer": 3,
+     "explain": "A real condition about the future takes dacă with the present tense when the main clause is in the present.",
+     "lesson": "ro:g:conditional"
+    },
+    {
+     "text": "Nu ___ fereastra, e frig afară!",
+     "en": "Don't open the window, it's cold outside!",
+     "options": [
+      "deschizi",
+      "deschide-o",
+      "deschide",
+      "deschis"
+     ],
+     "answer": 2,
+     "explain": "The negative imperative singular is nu followed by the short infinitive: nu deschide.",
+     "lesson": "ro:g:imperative-singular"
+    },
+    {
+     "text": "Ai cumpărat pâine? ___ pe masă, te rog!",
+     "en": "Did you buy bread? Put it on the table, please!",
+     "options": [
+      "O pune",
+      "Pune-o",
+      "Pune-l",
+      "Pune-le"
+     ],
+     "answer": 1,
+     "explain": "After a positive imperative the pronoun follows with a hyphen, and pâine is feminine singular, so it is -o.",
+     "lesson": "ro:g:imperative-singular"
+    },
+    {
+     "text": "Am descoperit o cafenea nouă ___ prin centru.",
+     "en": "I discovered a new café while walking around the centre.",
+     "options": [
+      "plimbând-mă",
+      "plimbându-se",
+      "plimbat",
+      "plimbându-mă"
+     ],
+     "answer": 3,
+     "explain": "The gerund takes -u before a hyphenated pronoun, and the subject is eu, so the reflexive pronoun is mă.",
+     "lesson": "ro:g:gerund-supine"
+    },
+    {
+     "text": "Mai am câteva e-mailuri ___ înainte de plecare.",
+     "en": "I still have a few emails to write before I leave.",
+     "options": [
+      "de scris",
+      "de scrie",
+      "a scris",
+      "scriind"
+     ],
+     "answer": 0,
+     "explain": "Something still to be done is expressed with the supine: de + the participle form, de scris.",
+     "lesson": "ro:g:gerund-supine"
+    },
+    {
+     "text": "Biserica din sat ___ în 1890 de oamenii din zonă.",
+     "en": "The village church was built in 1890 by the people of the area.",
+     "options": [
+      "a fost construit",
+      "au fost construite",
+      "a fost construită",
+      "a construit"
+     ],
+     "answer": 2,
+     "explain": "In the passive the participle agrees with the subject, and biserica is feminine singular: a fost construită.",
+     "lesson": "ro:g:passive-participle"
+    },
+    {
+     "text": "Bună ziua, ___ profesor! Am o întrebare.",
+     "en": "Good afternoon, Professor! I have a question.",
+     "options": [
+      "domnul",
+      "domnule",
+      "domn",
+      "domnului"
+     ],
+     "answer": 1,
+     "explain": "When you address a man with a title, domn takes the vocative ending -ule: domnule profesor.",
+     "lesson": "ro:g:vocative"
+    },
+    {
+     "text": "Nu ___ amintesc unde am pus cheile.",
+     "en": "I don't remember where I put the keys.",
+     "options": [
+      "mă",
+      "mi",
+      "îmi",
+      "își"
+     ],
+     "answer": 2,
+     "explain": "A-și aminti takes the dative reflexive pronoun, and for eu it is îmi.",
+     "lesson": "ro:g:reflexive-dative"
+    },
+    {
+     "text": "Am sunat la ușă de trei ori, dar nu mi-a deschis ___.",
+     "en": "I rang the doorbell three times, but nobody opened the door for me.",
+     "options": [
+      "cineva",
+      "nimic",
+      "oricine",
+      "nimeni"
+     ],
+     "answer": 3,
+     "explain": "Romanian uses a double negative, nu with nimeni, for 'nobody'; nimic means 'nothing'.",
+     "lesson": "ro:g:indefinites"
+    },
+    {
+     "text": "Vecinul meu, ___ fiică este medic, ne-a ajutat mult.",
+     "en": "My neighbour, whose daughter is a doctor, helped us a lot.",
+     "options": [
+      "al cărui",
+      "a cărei",
+      "a cărui",
+      "ale cărui"
+     ],
+     "answer": 2,
+     "explain": "The article a agrees with fiică (feminine singular), and cărui agrees with vecinul (masculine singular).",
+     "lesson": "ro:g:cel-relatives"
+    },
+    {
+     "text": "___ era foarte obosit, Mihai a mai lucrat două ore la raport.",
+     "en": "Although he was very tired, Mihai worked on the report for two more hours.",
+     "options": [
+      "Pentru că",
+      "Deși",
+      "Până",
+      "Ca să"
+     ],
+     "answer": 1,
+     "explain": "The clauses are in contrast, so the concessive conjunction deși 'although' is needed.",
+     "lesson": "ro:g:complex-sentences"
+    },
+    {
+     "text": "Mă gândesc des ___ tine.",
+     "en": "I often think about you.",
+     "options": [
+      "de",
+      "pe",
+      "la",
+      "cu"
+     ],
+     "answer": 2,
+     "explain": "The verb a se gândi takes the preposition la: a se gândi la cineva.",
+     "lesson": null
+    },
+    {
+     "text": "Am nevoie ___ ajutorul tău.",
+     "en": "I need your help.",
+     "options": [
+      "la",
+      "pentru",
+      "cu",
+      "de"
+     ],
+     "answer": 3,
+     "explain": "The phrase a avea nevoie is always followed by de.",
+     "lesson": null
+    },
+    {
+     "text": "Trebuie să ___ o decizie până vineri.",
+     "en": "I have to make a decision by Friday.",
+     "options": [
+      "fac",
+      "iau",
+      "dau",
+      "pun"
+     ],
+     "answer": 1,
+     "explain": "In Romanian you 'take' a decision: a lua o decizie, not a face o decizie.",
+     "lesson": null
+    },
+    {
+     "text": "Fratele meu seamănă foarte mult ___ tatăl nostru.",
+     "en": "My brother looks very much like our father.",
+     "options": [
+      "cu",
+      "de",
+      "la",
+      "pe"
+     ],
+     "answer": 0,
+     "explain": "The verb a semăna 'to resemble' takes the preposition cu.",
+     "lesson": null
+    },
+    {
+     "text": "Nu-mi ___ seama cât e ceasul.",
+     "en": "I can't tell what time it is.",
+     "options": [
+      "fac",
+      "iau",
+      "dau",
+      "țin"
+     ],
+     "answer": 2,
+     "explain": "The fixed phrase for 'to realise, to tell' is a-și da seama.",
+     "lesson": null
+    },
+    {
+     "text": "Am încredere ___ tine.",
+     "en": "I trust you.",
+     "options": [
+      "la",
+      "în",
+      "de",
+      "pe"
+     ],
+     "answer": 1,
+     "explain": "The noun încredere 'trust' takes the preposition în: a avea încredere în cineva.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "ro:b1:r01",
+     "kind": "notice",
+     "title": "Anunț important pentru locatari",
+     "paragraphs": [
+      {
+       "text": "Stimați locatari, vă anunțăm că între 10 și 14 martie vor fi puse țevi noi de apă în tot blocul. Lucrările vor fi făcute de o firmă din oraș și vor începe în fiecare zi la ora opt dimineața.",
+       "en": "Dear residents, we inform you that between 10 and 14 March new water pipes will be put in throughout the block. The work will be done by a company from the town and will start every day at eight in the morning."
+      },
+      {
+       "text": "În aceste zile, apa caldă va fi oprită între orele 9 și 16. Apa rece se va opri doar marți, toată ziua. Vă rugăm să vă păstrați apă în sticle de luni seara.",
+       "en": "On these days, the hot water will be turned off between 9 and 16. The cold water will be turned off only on Tuesday, all day. Please keep some water in bottles from Monday evening."
+      },
+      {
+       "text": "Muncitorii vor trebui să intre în fiecare apartament. Dacă nu sunteți acasă în timpul zilei, lăsați cheia la un vecin în care aveți încredere. Cei care au întrebări îl pot suna pe domnul Popescu, de la apartamentul 12, la numărul de la intrare.",
+       "en": "The workers will have to enter every flat. If you are not at home during the day, leave the key with a neighbour you trust. Those who have questions can call Mr Popescu from flat 12, at the number shown at the entrance."
+      },
+      {
+       "text": "Vă mulțumim pentru înțelegere!",
+       "en": "Thank you for your understanding!"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "locatari",
+       "lemma": "locatar",
+       "en": "residents (of a block of flats)"
+      },
+      {
+       "form": "țevi",
+       "lemma": "țeavă",
+       "en": "pipes"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Când nu va fi deloc apă în bloc?",
+       "en": "When will there be no water at all in the block?",
+       "options": [
+        "Luni seara",
+        "Marți, toată ziua",
+        "În fiecare zi între orele 9 și 16"
+       ],
+       "answer": 1,
+       "explain": "Only the hot water is off from 9 to 16; the cold water is also off on Tuesday all day, so on Tuesday there is no water at all."
+      },
+      {
+       "question": "Ce trebuie să facă cei care nu sunt acasă în timpul zilei?",
+       "en": "What must those who are not at home during the day do?",
+       "options": [
+        "Să-l sune pe domnul Popescu în fiecare dimineață",
+        "Să lase cheia unui vecin",
+        "Să rămână acasă până la ora 16"
+       ],
+       "answer": 1,
+       "explain": "The notice asks them to leave the key with a neighbour they trust; Mr Popescu is only for questions."
+      }
+     ]
+    },
+    {
+     "id": "ro:b1:r02",
+     "kind": "email",
+     "title": "Petrecerea doamnei Ionescu",
+     "paragraphs": [
+      {
+       "text": "Dragă Andrei,",
+       "en": "Dear Andrei,"
+      },
+      {
+       "text": "După cum știi, doamna Ionescu iese la pensie la sfârșitul lunii, după 30 de ani petrecuți în firma noastră. Ne-am gândit să-i facem o mică petrecere vineri, pe 28, după program.",
+       "en": "As you know, Mrs Ionescu is retiring at the end of the month, after 30 years spent in our company. We thought we would throw her a small party on Friday the 28th, after work."
+      },
+      {
+       "text": "Am vorbit deja cu șeful, care ne-a dat voie să folosim sala de ședințe. Elena se ocupă de tort, iar eu cumpăr florile. Ar fi frumos să-i dăm și un cadou din partea tuturor. Știu că își dorește de mult un aparat de cafea, așa că m-am gândit la asta.",
+       "en": "I have already talked to the boss, who allowed us to use the meeting room. Elena is taking care of the cake, and I am buying the flowers. It would be nice to give her a present from all of us as well. I know she has wanted a coffee machine for a long time, so I thought of that."
+      },
+      {
+       "text": "Tu ai putea să strângi banii de la colegi? Fiecare ar da cât poate, dar cred că 50 de lei de persoană ar fi destul. Te rog să nu-i spui doamnei Ionescu despre petrecere, pentru că vrem să fie o surpriză!",
+       "en": "Could you collect the money from our colleagues? Everyone would give what they can, but I think 50 lei per person would be enough. Please don't tell Mrs Ionescu about the party, because we want it to be a surprise!"
+      },
+      {
+       "text": "Mulțumesc mult,\nCristina",
+       "en": "Thanks a lot,\nCristina"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "pensie",
+       "lemma": "pensie",
+       "en": "pension; to go into retirement"
+      }
+     ],
+     "questions": [
+      {
+       "question": "De ce organizează colegii o petrecere?",
+       "en": "Why are the colleagues organising a party?",
+       "options": [
+        "Doamna Ionescu are ziua de naștere.",
+        "Doamna Ionescu iese la pensie.",
+        "Doamna Ionescu pleacă la altă firmă."
+       ],
+       "answer": 1,
+       "explain": "She is retiring at the end of the month after 30 years in the company."
+      },
+      {
+       "question": "Ce îi cere Cristina lui Andrei?",
+       "en": "What does Cristina ask Andrei to do?",
+       "options": [
+        "Să cumpere tortul",
+        "Să strângă bani de la colegi",
+        "Să vorbească cu șeful"
+       ],
+       "answer": 1,
+       "explain": "She asks him to collect the money from the colleagues; Elena buys the cake and Cristina has already talked to the boss."
+      },
+      {
+       "question": "Ce cadou vor colegii să-i facă doamnei Ionescu?",
+       "en": "What present do the colleagues want to give Mrs Ionescu?",
+       "options": [
+        "Un aparat de cafea",
+        "Un tort",
+        "O carte"
+       ],
+       "answer": 0,
+       "explain": "The present from everyone is a coffee machine; the cake and the flowers are for the party."
+      }
+     ]
+    },
+    {
+     "id": "ro:b1:r03",
+     "kind": "article",
+     "title": "Nu arunca, repară!",
+     "paragraphs": [
+      {
+       "text": "De un an, în fiecare sâmbătă, la biblioteca din cartierul Gheorgheni din Cluj se deschide o „cafenea a reparațiilor”. Oricine poate veni cu un obiect stricat: un radio, un fier de călcat, o lampă sau o haină ruptă.",
+       "en": "For a year, every Saturday, a \"repair café\" has opened at the library in the Gheorgheni neighbourhood of Cluj. Anyone can come with a broken object: a radio, an iron, a lamp or a torn coat."
+      },
+      {
+       "text": "Obiectele sunt reparate gratuit de voluntari, cei mai mulți fiind pensionari care au lucrat ani de zile în fabrici sau în ateliere. În timp ce lucrează, ei le explică oamenilor ce s-a stricat și cum ar putea repara singuri data viitoare.",
+       "en": "The objects are repaired free of charge by volunteers, most of them being pensioners who worked for years in factories or workshops. While they work, they explain to people what broke and how they could repair it themselves next time."
+      },
+      {
+       "text": "„Înainte, oamenii reparau acasă aproape orice. Acum aruncăm lucrurile, deși multe ar mai putea fi folosite ani de zile”, spune Vasile Mureșan, unul dintre voluntari. Până acum au fost reparate peste șase sute de obiecte. Organizatorii caută și alți voluntari, mai ales tineri care se pricep la calculatoare și telefoane.",
+       "en": "\"In the past, people repaired almost anything at home. Now we throw things away, although many could still be used for years,\" says Vasile Mureșan, one of the volunteers. So far more than six hundred objects have been repaired. The organisers are also looking for other volunteers, especially young people who are good with computers and phones."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "reparațiilor",
+       "lemma": "reparație",
+       "en": "repairs (repair café)"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Cine repară obiectele?",
+       "en": "Who repairs the objects?",
+       "options": [
+        "Angajații bibliotecii",
+        "Voluntari, cei mai mulți pensionari",
+        "Studenți din Cluj"
+       ],
+       "answer": 1,
+       "explain": "The objects are repaired by volunteers, most of them pensioners who used to work in factories or workshops."
+      },
+      {
+       "question": "Ce fac voluntarii în timp ce lucrează?",
+       "en": "What do the volunteers do while they work?",
+       "options": [
+        "Le explică oamenilor cum să repare singuri",
+        "Le cer oamenilor bani",
+        "Le vând oamenilor obiecte noi"
+       ],
+       "answer": 0,
+       "explain": "They explain what broke and how people could repair it themselves; the repairs are free."
+      },
+      {
+       "question": "Ce fel de voluntari caută acum organizatorii?",
+       "en": "What kind of volunteers are the organisers looking for now?",
+       "options": [
+        "Pensionari care au lucrat în fabrici",
+        "Oameni care știu să repare haine",
+        "Tineri care se pricep la calculatoare"
+       ],
+       "answer": 2,
+       "explain": "They are looking especially for young people who are good with computers and phones."
+      }
+     ]
+    },
+    {
+     "id": "ro:b1:r04",
+     "kind": "story",
+     "title": "Primul meu loc de muncă",
+     "paragraphs": [
+      {
+       "text": "Mă numesc Irina și sunt profesoară. Aveam 19 ani când am început să lucrez într-o librărie mică din centrul Iașiului. Mă trezeam în fiecare zi la șase, pentru că librăria se deschidea la opt, iar drumul cu tramvaiul dura aproape o oră.",
+       "en": "My name is Irina and I am a teacher. I was 19 when I started working in a small bookshop in the centre of Iași. I used to get up at six every day, because the bookshop opened at eight and the journey by tram took almost an hour."
+      },
+      {
+       "text": "Șeful meu, domnul Grigore, era un om strict, dar corect. Îmi spunea mereu: „Ascultă-l pe client până la capăt și abia apoi recomandă-i ceva!” La început îmi era greu să țin minte unde stătea fiecare carte, dar după câteva luni găseam orice carte în câteva secunde.",
+       "en": "My boss, Mr Grigore, was a strict but fair man. He always used to tell me: \"Listen to the customer until the end and only then recommend something to him!\" At first it was hard for me to remember where each book was, but after a few months I could find any book in a few seconds."
+      },
+      {
+       "text": "Am lucrat acolo doi ani, până când am plecat la facultate. Și acum, când intru într-o librărie, îmi amintesc de mirosul cărților noi și de sfaturile domnului Grigore.",
+       "en": "I worked there for two years, until I left for university. Even now, when I walk into a bookshop, I remember the smell of new books and Mr Grigore's advice."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "librărie",
+       "lemma": "librărie",
+       "en": "bookshop (false friend: not a library)"
+      },
+      {
+       "form": "librăria",
+       "lemma": "librărie",
+       "en": "the bookshop"
+      }
+     ],
+     "questions": [
+      {
+       "question": "De ce se trezea Irina atât de devreme?",
+       "en": "Why did Irina get up so early?",
+       "options": [
+        "Pentru că librăria se deschidea la șase",
+        "Pentru că drumul până la librărie dura mult",
+        "Pentru că mergea întâi la facultate"
+       ],
+       "answer": 1,
+       "explain": "The bookshop opened at eight, but the tram journey took almost an hour."
+      },
+      {
+       "question": "Ce îi spunea mereu domnul Grigore?",
+       "en": "What did Mr Grigore always tell her?",
+       "options": [
+        "Să citească multe cărți",
+        "Să asculte clientul înainte să-i recomande ceva",
+        "Să vină mai devreme la muncă"
+       ],
+       "answer": 1,
+       "explain": "He told her to listen to the customer until the end and only then recommend something."
+      },
+      {
+       "question": "De ce a plecat Irina de la librărie?",
+       "en": "Why did Irina leave the bookshop?",
+       "options": [
+        "A început facultatea.",
+        "Nu se înțelegea cu șeful.",
+        "Librăria s-a închis."
+       ],
+       "answer": 0,
+       "explain": "She worked there for two years, until she left for university."
+      }
+     ]
+    },
+    {
+     "id": "ro:b1:r05",
+     "kind": "notice",
+     "title": "Excursie de o zi la Sighișoara",
+     "paragraphs": [
+      {
+       "text": "Ați vrea să vizitați unul dintre cele mai frumoase orașe vechi din Europa? Agenția Drum Bun vă invită sâmbătă, 17 mai, într-o excursie de o zi la Sighișoara.",
+       "en": "Would you like to visit one of the most beautiful old towns in Europe? The Drum Bun agency invites you on a day trip to Sighișoara on Saturday, 17 May."
+      },
+      {
+       "text": "Plecăm la ora șapte din fața gării din Brașov. Drumul durează aproximativ două ore. Prețul de 180 de lei include transportul cu microbuzul și ghidul. Prânzul nu este inclus, dar ghidul vă va recomanda câteva restaurante bune. Copiii sub zece ani plătesc jumătate din preț.",
+       "en": "We leave at seven o'clock from in front of the railway station in Brașov. The journey takes about two hours. The price of 180 lei includes transport by minibus and the guide. Lunch is not included, but the guide will recommend a few good restaurants. Children under ten pay half the price."
+      },
+      {
+       "text": "Ne întoarcem la Brașov în jurul orei opt seara. Avem doar 20 de locuri, așa că rezervați din timp! Cei care se înscriu până pe 30 aprilie primesc o reducere de zece la sută. Pentru rezervări, sunați-ne la numărul 0268 412 300.",
+       "en": "We return to Brașov at around eight in the evening. We only have 20 seats, so book in good time! Those who sign up by 30 April get a ten per cent discount. For bookings, call us on 0268 412 300."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "reducere",
+       "lemma": "reducere",
+       "en": "discount"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Ce nu este inclus în preț?",
+       "en": "What is not included in the price?",
+       "options": [
+        "Transportul",
+        "Ghidul",
+        "Prânzul"
+       ],
+       "answer": 2,
+       "explain": "Lunch is not included; transport and the guide are."
+      },
+      {
+       "question": "Cât plătește un copil de opt ani?",
+       "en": "How much does an eight-year-old child pay?",
+       "options": [
+        "180 de lei",
+        "90 de lei",
+        "162 de lei"
+       ],
+       "answer": 1,
+       "explain": "Children under ten pay half the price: half of 180 lei is 90 lei."
+      },
+      {
+       "question": "Cum se poate obține o reducere?",
+       "en": "How can one get a discount?",
+       "options": [
+        "Dacă te înscrii până la sfârșitul lui aprilie",
+        "Dacă vii cu copiii",
+        "Dacă plătești în microbuz"
+       ],
+       "answer": 0,
+       "explain": "Those who sign up by 30 April get a ten per cent discount."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ro:b1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Atenție, vă rog! Trenul InterRegio de la Cluj spre București, care trebuia să plece la ora 14:20, are o întârziere de aproximativ 40 de minute.",
+       "en": "Attention, please! The InterRegio train from Cluj to Bucharest, which was due to leave at 14:20, is delayed by about 40 minutes."
+      },
+      {
+       "speaker": "A",
+       "text": "Trenul va pleca de la linia 3, nu de la linia 5. Ne cerem scuze pentru întârziere.",
+       "en": "The train will leave from platform 3, not from platform 5. We apologise for the delay."
+      }
+     ],
+     "question": "La ce oră va pleca trenul, aproximativ?",
+     "en": "At about what time will the train leave?",
+     "options": [
+      "La 14:20",
+      "La 15:00",
+      "La 14:40"
+     ],
+     "answer": 1,
+     "explain": "It was due at 14:20 and is about 40 minutes late, so it leaves at about 15:00."
+    },
+    {
+     "id": "ro:b1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua, doamnă Popa, vă sunăm de la clinica Dent Plus.",
+       "en": "Good afternoon, Mrs Popa, we are calling you from the Dent Plus clinic."
+      },
+      {
+       "speaker": "A",
+       "text": "Programarea dumneavoastră de joi, de la ora zece, trebuie mutată, pentru că doctorul Marin este bolnav.",
+       "en": "Your appointment on Thursday at ten has to be moved, because Doctor Marin is ill."
+      },
+      {
+       "speaker": "A",
+       "text": "V-am putea oferi vineri la zece sau luni la trei. Vă rugăm să ne sunați înapoi până mâine la prânz.",
+       "en": "We could offer you Friday at ten or Monday at three. Please call us back by tomorrow at noon."
+      }
+     ],
+     "question": "De ce trebuie mutată programarea?",
+     "en": "Why does the appointment have to be moved?",
+     "options": [
+      "Doctorul este bolnav.",
+      "Clinica este închisă joi.",
+      "Doamna Popa nu poate veni joi."
+     ],
+     "answer": 0,
+     "explain": "The message says the appointment must be moved because Doctor Marin is ill."
+    },
+    {
+     "id": "ro:b1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună ziua, am cumpărat puloverul acesta sâmbătă, dar îmi este prea mic. Pot să-l schimb?",
+       "en": "Good afternoon, I bought this jumper on Saturday, but it is too small for me. Can I exchange it?"
+      },
+      {
+       "speaker": "B",
+       "text": "Aveți bonul? Vreți banii înapoi sau preferați o mărime mai mare?",
+       "en": "Do you have the receipt? Do you want your money back or would you prefer a bigger size?"
+      },
+      {
+       "speaker": "A",
+       "text": "Aș lua o mărime mai mare, dacă o aveți tot în verde.",
+       "en": "I would take a bigger size, if you have it in green too."
+      },
+      {
+       "speaker": "B",
+       "text": "Din păcate, în verde nu mai avem. Avem doar în gri sau în albastru.",
+       "en": "Unfortunately, we don't have it in green any more. We only have it in grey or blue."
+      },
+      {
+       "speaker": "A",
+       "text": "Atunci dați-mi banii înapoi, vă rog.",
+       "en": "Then give me my money back, please."
+      }
+     ],
+     "question": "Ce se întâmplă până la urmă?",
+     "en": "What happens in the end?",
+     "options": [
+      "Primește un pulover gri.",
+      "Primește un pulover verde, mai mare.",
+      "Primește banii înapoi."
+     ],
+     "answer": 2,
+     "explain": "There is no bigger size in green, so the customer asks for the money back."
+    },
+    {
+     "id": "ro:b1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Iată vremea pentru mâine. Dimineața va fi ceață în sudul țării, mai ales în București.",
+       "en": "Here is the weather for tomorrow. In the morning there will be fog in the south of the country, especially in Bucharest."
+      },
+      {
+       "speaker": "A",
+       "text": "După-amiază va fi mai cald, iar temperaturile vor ajunge la 22 de grade.",
+       "en": "In the afternoon it will get warmer, and temperatures will reach 22 degrees."
+      },
+      {
+       "speaker": "A",
+       "text": "Seara va ploua în vestul țării, la Timișoara și la Arad, în timp ce în est va fi soare.",
+       "en": "In the evening it will rain in the west of the country, in Timișoara and Arad, while in the east it will be sunny."
+      }
+     ],
+     "question": "Unde va ploua mâine seara?",
+     "en": "Where will it rain tomorrow evening?",
+     "options": [
+      "În sudul țării",
+      "În vestul țării",
+      "În estul țării"
+     ],
+     "answer": 1,
+     "explain": "Rain is expected in the evening in the west (Timișoara and Arad); the south has fog in the morning and the east has sun."
+    },
+    {
+     "id": "ro:b1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ioana, știi cumva în ce sală este ședința de la ora trei?",
+       "en": "Ioana, do you happen to know which room the three o'clock meeting is in?"
+      },
+      {
+       "speaker": "B",
+       "text": "Trebuia să fie în sala mare, dar a fost mutată la etajul doi, în sala 204.",
+       "en": "It was supposed to be in the big room, but it has been moved to the second floor, to room 204."
+      },
+      {
+       "speaker": "A",
+       "text": "Și începe tot la trei?",
+       "en": "And does it still start at three?"
+      },
+      {
+       "speaker": "B",
+       "text": "Nu, la trei și jumătate, pentru că directorul întârzie.",
+       "en": "No, at half past three, because the director is late."
+      }
+     ],
+     "question": "La ce oră începe ședința?",
+     "en": "What time does the meeting start?",
+     "options": [
+      "La ora trei",
+      "La trei și jumătate",
+      "La ora două"
+     ],
+     "answer": 1,
+     "explain": "It was planned for three, but it starts at half past three because the director is late."
+    },
+    {
+     "id": "ro:b1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bună seara, aș dori să rezerv o masă pentru sâmbătă seara.",
+       "en": "Good evening, I would like to book a table for Saturday evening."
+      },
+      {
+       "speaker": "B",
+       "text": "Desigur. Pentru câte persoane?",
+       "en": "Of course. For how many people?"
+      },
+      {
+       "speaker": "A",
+       "text": "Pentru șase. De fapt, s-ar putea să fim opt, dacă vin și părinții soției mele.",
+       "en": "For six. Actually, there might be eight of us, if my wife's parents come too."
+      },
+      {
+       "speaker": "B",
+       "text": "Atunci vă rezerv o masă pentru opt persoane, ca să fie sigur. La ce oră?",
+       "en": "Then I will book you a table for eight people, to be safe. At what time?"
+      },
+      {
+       "speaker": "A",
+       "text": "La ora șapte, vă rog.",
+       "en": "At seven o'clock, please."
+      }
+     ],
+     "question": "Pentru câte persoane este rezervată masa?",
+     "en": "For how many people is the table booked?",
+     "options": [
+      "Pentru șase",
+      "Pentru opt",
+      "Pentru șapte"
+     ],
+     "answer": 1,
+     "explain": "The man first says six, but the waiter books a table for eight to be safe; seven is the time."
+    },
+    {
+     "id": "ro:b1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Pasagerii zborului spre Londra, cu plecare la ora 18:45, sunt rugați să se prezinte la poarta 12.",
+       "en": "Passengers on the flight to London, departing at 18:45, are asked to go to gate 12."
+      },
+      {
+       "speaker": "A",
+       "text": "Atenție, poarta a fost schimbată! Zborul nu mai pleacă de la poarta 7.",
+       "en": "Attention, the gate has been changed! The flight no longer leaves from gate 7."
+      },
+      {
+       "speaker": "A",
+       "text": "Îmbarcarea începe la ora 18:15.",
+       "en": "Boarding starts at 18:15."
+      }
+     ],
+     "question": "La ce poartă trebuie să meargă pasagerii?",
+     "en": "Which gate must the passengers go to?",
+     "options": [
+      "La poarta 7",
+      "La poarta 12",
+      "La poarta 15"
+     ],
+     "answer": 1,
+     "explain": "The gate has been changed from 7 to 12; 15 is only part of the boarding time (18:15)."
+    },
+    {
+     "id": "ro:b1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Salut, Radu, sunt eu, Dan. Îmi amintesc că îți căutai o bicicletă.",
+       "en": "Hi, Radu, it's me, Dan. I remember that you were looking for a bicycle."
+      },
+      {
+       "speaker": "A",
+       "text": "Un coleg de-al meu își vinde bicicleta, care e aproape nouă. Cere 800 de lei, dar cred că ți-ar da-o și cu 700.",
+       "en": "A colleague of mine is selling his bicycle, which is almost new. He is asking 800 lei, but I think he would give it to you for 700 too."
+      },
+      {
+       "speaker": "A",
+       "text": "Sună-mă dacă te interesează!",
+       "en": "Call me if you are interested!"
+      }
+     ],
+     "question": "Câți lei cere colegul lui Dan pe bicicletă?",
+     "en": "How many lei is Dan's colleague asking for the bicycle?",
+     "options": [
+      "700 de lei",
+      "800 de lei",
+      "900 de lei"
+     ],
+     "answer": 1,
+     "explain": "He asks 800 lei; 700 is only what Dan thinks he might accept."
+    },
+    {
+     "id": "ro:b1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Cât de des trebuie să iau pastilele acestea?",
+       "en": "How often do I have to take these tablets?"
+      },
+      {
+       "speaker": "B",
+       "text": "Luați câte una de trei ori pe zi, după masă. Nu le luați niciodată pe stomacul gol.",
+       "en": "Take one three times a day, after meals. Never take them on an empty stomach."
+      },
+      {
+       "speaker": "A",
+       "text": "Și cât timp?",
+       "en": "And for how long?"
+      },
+      {
+       "speaker": "B",
+       "text": "Cinci zile. Dacă după trei zile nu vă simțiți mai bine, mergeți din nou la medic.",
+       "en": "Five days. If you don't feel better after three days, go to the doctor again."
+      }
+     ],
+     "question": "Cât timp trebuie luate pastilele?",
+     "en": "For how long must the tablets be taken?",
+     "options": [
+      "Trei zile",
+      "Cinci zile",
+      "O săptămână"
+     ],
+     "answer": 1,
+     "explain": "The tablets are taken for five days; three is the number of times a day and the days after which to see the doctor again."
+    },
+    {
+     "id": "ro:b1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ce-ai zice să mergem duminică la munte?",
+       "en": "What would you say to going to the mountains on Sunday?"
+      },
+      {
+       "speaker": "B",
+       "text": "Aș merge cu plăcere, dar i-am promis surorii mele că o ajut să se mute.",
+       "en": "I would love to go, but I promised my sister that I would help her move."
+      },
+      {
+       "speaker": "A",
+       "text": "Și sâmbătă ești liber?",
+       "en": "And are you free on Saturday?"
+      },
+      {
+       "speaker": "B",
+       "text": "Da, sâmbătă n-am nicio treabă. Hai sâmbătă, dacă nu plouă!",
+       "en": "Yes, on Saturday I have nothing to do. Let's go on Saturday, if it doesn't rain!"
+      }
+     ],
+     "question": "Când vor merge probabil la munte?",
+     "en": "When will they probably go to the mountains?",
+     "options": [
+      "Sâmbătă",
+      "Duminică",
+      "Weekendul viitor"
+     ],
+     "answer": 0,
+     "explain": "On Sunday he is helping his sister move, so they plan to go on Saturday if it does not rain."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ro:b1:w01",
+     "title": "O cerere de informații",
+     "task": "Organizați o excursie de trei zile la Sibiu pentru colegii dumneavoastră de la serviciu. Scrieți un e-mail oficial unui hotel din oraș. Prezentați-vă, spuneți când veniți și de câte camere aveți nevoie, întrebați despre preț și despre masă și rugați hotelul să vă recomande o excursie de o zi în zonă.",
+     "taskEn": "You are organising a three-day trip to Sibiu for your colleagues from work. Write a formal email to a hotel in the city. Introduce yourself, say when you are coming and how many rooms you need, ask about the price and about meals, and ask the hotel to recommend a day trip in the area.",
+     "minWords": 100,
+     "maxWords": 160,
+     "minutes": 25,
+     "sample": "Stimată doamnă, stimate domn,\n\nMă numesc Andrei Popescu și lucrez la o firmă de calculatoare din Cluj. Vă scriu deoarece organizez o excursie la Sibiu pentru colegii mei, între 14 și 16 mai. Suntem douăsprezece persoane, așa că am avea nevoie de șase camere duble.\n\nAș dori să știu cât costă o cameră pe noapte și dacă micul dejun este inclus în preț. De asemenea, v-aș ruga să-mi spuneți dacă ați putea pregăti o cină pentru tot grupul în prima seară.\n\nColegii mei ar vrea să vadă și satele din zonă. Ne-ați putea recomanda o excursie de o zi pe care o pot face și cei care nu merg mult pe jos?\n\nDacă prețul este potrivit, aș face rezervarea până la sfârșitul săptămânii.\n\nVă mulțumesc și aștept răspunsul dumneavoastră.\n\nCu stimă,\nAndrei Popescu",
+     "sampleEn": "Dear Sir or Madam,\n\nMy name is Andrei Popescu and I work at a computer company in Cluj. I am writing to you because I am organising a trip to Sibiu for my colleagues, from 14 to 16 May. We are twelve people, so we would need six double rooms.\n\nI would like to know how much a room costs per night and whether breakfast is included in the price. I would also ask you to tell me whether you could prepare a dinner for the whole group on the first evening.\n\nMy colleagues would also like to see the villages in the area. Could you recommend a day trip that those who do not walk much can also do?\n\nIf the price is right, I would make the booking by the end of the week.\n\nThank you, and I look forward to your reply.\n\nYours faithfully,\nAndrei Popescu",
+     "checklist": [
+      "Uses a formal greeting and closing (Stimată doamnă, stimate domn / Cu stimă) and the polite form (dumneavoastră, ați putea)",
+      "Says who you are, why you are writing, the dates and how many rooms you need",
+      "Asks about the price and the meals (micul dejun, cina)",
+      "Asks for a recommendation for a day trip",
+      "Uses the conditional for polite requests (aș dori, v-aș ruga, ați putea)",
+      "Uses a relative clause correctly (o excursie pe care o pot face)"
+     ]
+    },
+    {
+     "id": "ro:b1:w02",
+     "title": "Munca de acasă: da sau nu?",
+     "task": "Tot mai multe firme le permit angajaților să lucreze de acasă. Scrieți un articol pentru revista orașului dumneavoastră. Spuneți care sunt avantajele și problemele muncii de acasă, ce credeți dumneavoastră și de ce. Dați un exemplu din experiența dumneavoastră sau a unei persoane cunoscute.",
+     "taskEn": "More and more companies let their employees work from home. Write an article for your city's magazine. Say what the advantages and the problems of working from home are, what you think and why. Give an example from your own experience or from that of someone you know.",
+     "minWords": 120,
+     "maxWords": 180,
+     "minutes": 30,
+     "sample": "În ultimii ani, tot mai mulți oameni lucrează de acasă cel puțin o zi pe săptămână. Eu cred că acest lucru are mai multe avantaje decât probleme.\n\nÎn primul rând, cine lucrează de acasă nu pierde timp în trafic. Când lucram la birou, petreceam aproape două ore pe zi în autobuz. Acum folosesc acest timp ca să fac sport sau ca să stau cu copiii. În al doilea rând, mulți oameni lucrează mai bine acasă, pentru că nu sunt deranjați de colegi la fiecare zece minute.\n\nTotuși, munca de acasă nu este potrivită pentru oricine. Deși e mai simplu așa, unii se simt singuri și le lipsesc discuțiile cu colegii. Alții nu reușesc să se oprească seara și lucrează până târziu.\n\nDe aceea, părerea mea este că cea mai bună soluție ar fi un program cu două sau trei zile la birou și restul acasă. Astfel, fiecare și-ar putea organiza timpul cum vrea.",
+     "sampleEn": "In recent years, more and more people work from home at least one day a week. I think this has more advantages than problems.\n\nFirst of all, whoever works from home does not lose time in traffic. When I worked at the office, I spent almost two hours a day on the bus. Now I use this time to do sport or to be with the children. Secondly, many people work better at home, because they are not disturbed by colleagues every ten minutes.\n\nHowever, working from home is not right for everyone. Although it is easier that way, some feel lonely and miss the conversations with their colleagues. Others cannot stop in the evening and work until late.\n\nThat is why my opinion is that the best solution would be a schedule with two or three days at the office and the rest at home. That way, everyone could organise their time as they want.",
+     "checklist": [
+      "Gives your opinion clearly at the start and at the end (Eu cred că, părerea mea este că)",
+      "Gives at least two advantages and two problems, in separate paragraphs",
+      "Gives an example from your own or someone else's experience, with the imperfect (lucram, petreceam)",
+      "Links ideas with words like în primul rând, totuși, deși, de aceea",
+      "Uses the conditional for a proposal (ar fi, și-ar putea organiza)"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ro:b1:s01",
+     "title": "Locul în care ați crescut",
+     "task": "Vorbiți despre locul în care ați crescut: cum era atunci și cum este acum.",
+     "taskEn": "Talk about the place where you grew up: what it was like then and what it is like now.",
+     "seconds": 150,
+     "questions": [
+      {
+       "text": "Unde locuiați când erați copil?",
+       "en": "Where did you live when you were a child?"
+      },
+      {
+       "text": "Cum arăta cartierul sau satul pe atunci?",
+       "en": "What did the neighbourhood or the village look like back then?"
+      },
+      {
+       "text": "Ce făceați în timpul liber cu prietenii?",
+       "en": "What did you do in your free time with your friends?"
+      },
+      {
+       "text": "Ce s-a schimbat de atunci?",
+       "en": "What has changed since then?"
+      },
+      {
+       "text": "Vă place mai mult cum era atunci sau cum este acum? De ce?",
+       "en": "Do you prefer how it was then or how it is now? Why?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Când eram mic, locuiam ...",
+       "en": "When I was little, I lived ..."
+      },
+      {
+       "text": "Pe atunci nu existau ...",
+       "en": "Back then there were no ..."
+      },
+      {
+       "text": "În fiecare după-amiază ne jucam ...",
+       "en": "Every afternoon we played ..."
+      },
+      {
+       "text": "De atunci s-au schimbat multe: ...",
+       "en": "A lot has changed since then: ..."
+      },
+      {
+       "text": "Deși acum ..., mi-e dor de ...",
+       "en": "Although now ..., I miss ..."
+      }
+     ],
+     "sample": "Când eram mică, locuiam cu părinții mei într-un bloc din Craiova, aproape de centru. Cartierul era liniștit și foarte verde. În spatele blocului era un teren mare, unde ne jucam în fiecare după-amiază. Pe atunci nu existau telefoane mobile, așa că mama ne striga de la fereastră când era gata cina. Vara mergeam des cu bicicleta în parc, iar iarna, când ningea mult, făceam oameni de zăpadă cu vecinii. De atunci s-au schimbat multe. Terenul nostru a fost vândut, iar acum acolo este un supermarket. Pe străzi sunt mult mai multe mașini și s-au construit multe blocuri noi. Pe de altă parte, orașul este mai curat, iar transportul public este mult mai bun decât era atunci. Deși îmi place orașul de azi, mi-e dor de liniștea de atunci și de prietenii cu care mă jucam afară până seara târziu. Cred că noi, copiii de atunci, eram mai liberi decât copiii de acum.",
+     "sampleEn": "When I was little, I lived with my parents in a block of flats in Craiova, close to the centre. The neighbourhood was quiet and very green. Behind the block there was a big field where we played every afternoon. Back then there were no mobile phones, so my mum called us from the window when dinner was ready. In summer we often went to the park by bike, and in winter, when it snowed a lot, we made snowmen with the neighbours. A lot has changed since then. Our field was sold, and now there is a supermarket there. There are many more cars in the streets and a lot of new blocks of flats have been built. On the other hand, the city is cleaner, and public transport is much better than it was then. Although I like the city of today, I miss the quiet of those days and the friends I played with outside until late in the evening. I think that we, the children of that time, were freer than children today.",
+     "checklist": [
+      "Describes the place as it was, with the imperfect (era, locuiam, ne jucam, mergeam)",
+      "Uses the perfect compus or the passive for changes (s-au schimbat, a fost vândut)",
+      "Compares then and now (mai curat, mai bun decât era atunci)",
+      "Gives a personal opinion with a reason, for example with deși",
+      "Speaks for about two and a half minutes without long pauses"
+     ]
+    },
+    {
+     "id": "ro:b1:s02",
+     "title": "Un an liber",
+     "task": "Imaginați-vă că ați avea un an întreg liber și bani suficienți. Vorbiți despre ce ați face.",
+     "taskEn": "Imagine that you had a whole year off and enough money. Talk about what you would do.",
+     "seconds": 150,
+     "questions": [
+      {
+       "text": "Unde ați merge și cu cine?",
+       "en": "Where would you go and with whom?"
+      },
+      {
+       "text": "Ce ați vrea să învățați în acest an?",
+       "en": "What would you like to learn this year?"
+      },
+      {
+       "text": "Ați lucra undeva ca voluntar?",
+       "en": "Would you work somewhere as a volunteer?"
+      },
+      {
+       "text": "Ce ar fi greu pentru dumneavoastră?",
+       "en": "What would be hard for you?"
+      },
+      {
+       "text": "Ce ați face după acest an?",
+       "en": "What would you do after this year?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Dacă aș avea un an liber, aș ...",
+       "en": "If I had a year off, I would ..."
+      },
+      {
+       "text": "Mi-ar plăcea foarte mult să ...",
+       "en": "I would really like to ..."
+      },
+      {
+       "text": "Mai întâi aș ..., apoi ...",
+       "en": "First I would ..., then ..."
+      },
+      {
+       "text": "Singurul lucru greu ar fi ...",
+       "en": "The only hard thing would be ..."
+      },
+      {
+       "text": "După aceea m-aș întoarce ...",
+       "en": "After that I would go back ..."
+      }
+     ],
+     "sample": "Dacă aș avea un an liber, mai întâi aș călători prin America de Sud cu soțul meu. Mi-ar plăcea foarte mult să văd munții din Peru și să învăț spaniola acolo, vorbind în fiecare zi cu oamenii. Am lua cu noi doar două genți și am dormi în locuri ieftine. După trei luni ne-am întoarce în Europa. Aș vrea să lucrez câteva luni ca voluntar la o fermă din Italia, ca să învăț cum se face brânza. Apoi aș urma un curs de fotografie, pentru că fac poze de mult timp, dar nu știu să le fac bine. Singurul lucru greu ar fi să stau atât de mult departe de familie. Mama s-ar îngrijora și m-ar suna în fiecare seară! După acest an m-aș întoarce la serviciu, dar cred că aș fi un om mai calm și mai fericit. Poate mi-aș schimba chiar meseria și aș lucra ca fotograf.",
+     "sampleEn": "If I had a year off, first I would travel around South America with my husband. I would really like to see the mountains in Peru and to learn Spanish there, speaking with people every day. We would take only two bags with us and we would sleep in cheap places. After three months we would come back to Europe. I would like to work for a few months as a volunteer on a farm in Italy, to learn how cheese is made. Then I would take a photography course, because I have been taking pictures for a long time, but I don't know how to take them well. The only hard thing would be to stay so far away from my family for so long. My mum would worry and would call me every evening! After this year I would go back to work, but I think I would be a calmer and happier person. Maybe I would even change my job and work as a photographer.",
+     "checklist": [
+      "Says where you would go, with whom and what you would do there",
+      "Uses the conditional correctly in all persons you need (aș merge, am lua, ar fi)",
+      "Uses the conditional with pronouns (m-aș întoarce, m-ar suna, mi-ar plăcea)",
+      "Gives reasons (ca să, pentru că) and mentions one difficulty",
+      "Speaks for about two and a half minutes without long pauses"
+     ]
+    },
+    {
+     "id": "ro:b1:s03",
+     "title": "Un mesaj pentru un prieten",
+     "task": "Plecați două săptămâni în concediu, iar un prieten stă în acest timp în apartamentul dumneavoastră. Lăsați-i un mesaj pe telefon și explicați-i ce are de făcut.",
+     "taskEn": "You are going on holiday for two weeks, and a friend is staying in your flat during this time. Leave him a message on his phone and explain what he has to do.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Unde găsește cheia și cum intră în bloc?",
+       "en": "Where does he find the key and how does he get into the building?"
+      },
+      {
+       "text": "Ce are de făcut în fiecare zi?",
+       "en": "What does he have to do every day?"
+      },
+      {
+       "text": "La ce trebuie să fie atent?",
+       "en": "What does he have to be careful about?"
+      },
+      {
+       "text": "Ce poate să facă sau să vadă în oraș?",
+       "en": "What can he do or see in the city?"
+      },
+      {
+       "text": "Pe cine poate să sune dacă are o problemă?",
+       "en": "Who can he call if he has a problem?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Cheia o găsești la ...",
+       "en": "You'll find the key at ..."
+      },
+      {
+       "text": "În fiecare dimineață dă-i ...",
+       "en": "Every morning give him/her ..."
+      },
+      {
+       "text": "Nu uita să ...",
+       "en": "Don't forget to ..."
+      },
+      {
+       "text": "Ai grijă să nu ...",
+       "en": "Be careful not to ..."
+      },
+      {
+       "text": "Dacă ai vreo problemă, sună-mă sau ...",
+       "en": "If you have any problem, call me or ..."
+      }
+     ],
+     "sample": "Salut, Radu! Îți mulțumesc încă o dată că stai la mine. Cheia o găsești la doamna Ionescu, care stă la etajul doi. Ia-o de la ea sâmbătă după-amiază, pentru că dimineața nu e acasă. Ușa de la intrare se deschide cu codul 1508. Pisica mea, Mimi, mănâncă de două ori pe zi. Dă-i de mâncare dimineața și seara, dar nu-i da prea mult, că nu e sănătos. Florile din sufragerie au nevoie de apă o dată pe săptămână, joia. Nu uita să închizi fereastra de la bucătărie când pleci, altfel intră pisica vecinilor. Ai grijă să nu lași lumina aprinsă pe balcon. În frigider sunt câteva lucruri de mâncat, ia-le fără grijă. În oraș ai multe de văzut, mai ales muzeul de artă și parcul de lângă râu. Dacă ai vreo problemă, sună-mă sau scrie-i un mesaj surorii mele, Ioana. Distracție plăcută!",
+     "sampleEn": "Hi, Radu! Thanks once again for staying at my place. You'll find the key at Mrs Ionescu's, who lives on the second floor. Get it from her on Saturday afternoon, because in the morning she isn't at home. The front door opens with the code 1508. My cat, Mimi, eats twice a day. Feed her in the morning and in the evening, but don't give her too much, because it isn't healthy. The flowers in the living room need water once a week, on Thursdays. Don't forget to close the kitchen window when you go out, or the neighbours' cat comes in. Be careful not to leave the light on on the balcony. There are a few things to eat in the fridge, take them without worrying. There's a lot to see in the city, especially the art museum and the park by the river. If you have any problem, call me or send a message to my sister, Ioana. Have fun!",
+     "checklist": [
+      "Explains where to find the key and how to get in",
+      "Gives at least three clear instructions about the flat",
+      "Uses the singular imperative, also negative (dă-i, ia-o, nu-i da, nu uita)",
+      "Puts pronouns after the positive imperative with a hyphen (ia-le, sună-mă, scrie-i)",
+      "Uses the supine for things to do or see (ai multe de văzut, lucruri de mâncat)"
+     ]
+    }
+   ]
+  }
+ ]
+}

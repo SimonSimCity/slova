@@ -275,3 +275,142 @@ export type GrammarFile = { schemaVersion: 1; course: CourseId; syllabusSource: 
 /** content/courses/<course>/grammar-syllabus.json: what each lesson covers, from the official level descriptions. */
 export type SyllabusLesson = { id: string; level: Level; title: string; points: string[] };
 export type Syllabus = { source: string; lessons: SyllabusLesson[] };
+
+// ---------- Reading texts (content/courses/<course>/texts.json) ----------
+// Short graded texts written for the course: a dialogue, a story, a message, a notice. The app shows them sentence by
+// sentence with the English translation on demand; a tap on a word opens its card (links) or its glossary entry.
+
+export const TEXT_KINDS = ["dialogue", "story", "message", "email", "notice", "article"] as const;
+export const TextKind = z.enum(TEXT_KINDS);
+
+export const TextSentence = z.object({
+  speaker: z.string().nullable().describe("Dialogues: the speaker's name or role in the target language; null otherwise"),
+  text: z.string().describe("One sentence in the target language (Russian: with stress marks)"),
+  en: z.string().describe("Natural English translation of this sentence"),
+  para: z.boolean().describe("true if a new paragraph (or, in a message, a new block such as the greeting) starts with this sentence"),
+});
+
+/** A word of the text that is above the text's level or not in the course: explained in place. */
+export const GlossEntry = z.object({
+  form: z.string().describe("The word exactly as it appears in the text (without stress marks is fine)"),
+  lemma: z.string().describe("Dictionary form (Russian: with stress mark; Romanian verbs with 'a')"),
+  en: z.string().describe("English meaning in this text"),
+});
+
+/** Comprehension question in the target language; the app shuffles the options. */
+export const TextQuestion = z.object({
+  question: z.string().describe("Question in the target language"),
+  en: z.string().describe("English translation of the question"),
+  options: z.array(z.string()).describe("3 options in the target language; exactly one is right according to the text"),
+  answer: z.number().int().describe("Index of the right option"),
+  explain: z.string().describe("English, one sentence: where the text says so"),
+});
+
+export function readingText(course: CourseId) {
+  return z.object({
+    id: z.string().regex(/^(ru|ro):t:[a-z0-9-]+$/),
+    course: z.literal(course),
+    level: Level,
+    order: z.number().int().describe("Position in the reading plan"),
+    kind: TextKind,
+    topic: Tag,
+    title: z.string().describe("Title in the target language"),
+    titleEn: z.string(),
+    grammar: z.array(z.string()).describe("Grammar lessons the text practises (ids)"),
+    names: z.array(z.string()).describe("Names of people and places used in the text, as written there"),
+    sentences: z.array(TextSentence),
+    glossary: z.array(GlossEntry),
+    questions: z.array(TextQuestion),
+    /** Added when the text is merged: written form (lower case, no stress, ё as е) → ids of the word cards it can belong to. */
+    links: z.record(z.string(), z.array(z.string())),
+  });
+}
+export type ReadingText = z.infer<ReturnType<typeof readingText>>;
+export type TextsFile = { schemaVersion: 1; course: CourseId; planSource: string; texts: ReadingText[] };
+
+/** content/courses/<course>/reading-plan.json: what each text is about. */
+export type PlannedText = { id: string; level: Level; kind: (typeof TEXT_KINDS)[number]; topic: keyof typeof TAGS; title: string; brief: string; grammar: string[] };
+export type ReadingPlan = { source: string; texts: PlannedText[] };
+
+// ---------- Mock tests (content/courses/<course>/tests.json) ----------
+// One test per level, built like the official exams (Russian TRKI, Romanian language certificates): vocabulary and
+// grammar, reading, listening (read aloud by the app's text-to-speech), writing and speaking (self-assessed with a
+// checklist and a model answer). Target-language text follows the vocabulary's rules.
+
+const TestChoice = z.object({
+  question: z.string().describe("Question in the target language"),
+  en: z.string().describe("English translation of the question"),
+  options: z.array(z.string()).describe("3 options in the target language"),
+  answer: z.number().int(),
+});
+
+export const GrammarItem = z.object({
+  text: z.string().describe('Sentence with exactly one "___"'),
+  en: z.string().describe("English translation of the full sentence"),
+  options: z.array(z.string()).describe("3-4 options; exactly one fits"),
+  answer: z.number().int(),
+  explain: z.string().describe("English, one sentence: why"),
+  lesson: z.string().nullable().describe("Id of the grammar lesson that teaches this point; null for a vocabulary item"),
+});
+
+export const ReadingItem = z.object({
+  id: z.string(),
+  kind: TextKind,
+  title: z.string().describe("Title in the target language"),
+  paragraphs: z.array(z.object({ text: z.string(), en: z.string() })).describe("The text; each paragraph with its English translation, shown after the test"),
+  glossary: z.array(GlossEntry),
+  questions: z.array(TestChoice.extend({ explain: z.string() })).describe("2-3 questions"),
+});
+
+export const ListeningItem = z.object({
+  id: z.string(),
+  lines: z.array(z.object({ speaker: z.enum(["A", "B"]), text: z.string(), en: z.string() })).describe("What the app reads aloud: an announcement, a message or a short dialogue"),
+  ...TestChoice.shape,
+  explain: z.string(),
+});
+
+const Phrase = z.object({ text: z.string(), en: z.string() });
+
+export const WritingTask = z.object({
+  id: z.string(),
+  title: z.string().describe("Title in the target language"),
+  task: z.string().describe("The task in the target language"),
+  taskEn: z.string(),
+  minWords: z.number().int(),
+  maxWords: z.number().int(),
+  minutes: z.number().int(),
+  sample: z.string().describe("A model answer within the word limits"),
+  sampleEn: z.string(),
+  checklist: z.array(z.string()).describe("4-6 English points the learner checks their text against"),
+});
+
+export const SpeakingTask = z.object({
+  id: z.string(),
+  title: z.string().describe("Title in the target language"),
+  task: z.string(),
+  taskEn: z.string(),
+  seconds: z.number().int(),
+  questions: z.array(Phrase).describe("3-5 guiding questions"),
+  phrases: z.array(Phrase).describe("3-5 useful sentence starters"),
+  sample: z.string().describe("A model answer, spoken style"),
+  sampleEn: z.string(),
+  checklist: z.array(z.string()),
+});
+
+export const TEST_SECTIONS = ["grammar", "reading", "listening", "production"] as const;
+export type TestSection = (typeof TEST_SECTIONS)[number];
+
+export function levelTest(course: CourseId) {
+  return z.object({
+    id: z.string().regex(/^(ru|ro):test:(a1|a2|b1)$/),
+    course: z.literal(course),
+    level: Level,
+    grammar: z.array(GrammarItem),
+    reading: z.array(ReadingItem),
+    listening: z.array(ListeningItem),
+    writing: z.array(WritingTask),
+    speaking: z.array(SpeakingTask),
+  });
+}
+export type LevelTest = z.infer<ReturnType<typeof levelTest>>;
+export type TestsFile = { schemaVersion: 1; course: CourseId; model: string; tests: LevelTest[] };

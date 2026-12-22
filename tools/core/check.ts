@@ -44,6 +44,11 @@ const RO_ARTICLES = ["urilor", "urile", "ului", "ilor", "ile", "lor", "lui", "ul
 function roKnown(dict: Map<string, string[]>, w: string): boolean {
   const has = (s: string) => dict.has(key("ro", s)) || RO_CLITICS.has(s.toLowerCase());
   if (has(w)) return true;
+  // A gerund before a clitic takes -u: gândindu-ne, așteptându-l.
+  if (/(ând|ind)u$/.test(w) && has(w.slice(0, -1))) return true;
+  // Past participles agree like adjectives; Wiktionary often lists only the masculine (mutat → mutată, mutați, mutate).
+  const participle = w.match(/^(.+[ts])(ă|e)$/) ?? w.match(/^(.+)(ți|și)$/);
+  if (participle && has(participle[2] === "ți" ? `${participle[1]}t` : participle[2] === "și" ? `${participle[1]}s` : participle[1])) return true;
   if (w.includes("-")) return w.split("-").every((p) => !p || roKnown(dict, p));
   return RO_ARTICLES.some((a) => w.length > a.length + 2 && w.endsWith(a) && (has(w.slice(0, -a.length)) || has(w.slice(0, -a.length) + "e") || has(w.slice(0, -a.length) + "ă")));
 }
@@ -57,13 +62,17 @@ export function dictionaryIssues(course: CourseId, text: string): { unknown: str
     if (w[0] !== w[0].toLowerCase()) continue; // names, and sentence starts (too many names among them)
     const variants = dict.get(key(course, w));
     if (!variants) {
-      if (!(course === "ro" && roKnown(dict, w))) out.unknown.push(w);
+      // Regular Russian comparatives (холодне́е) are missing from Wiktionary's tables: accept them for known adjectives.
+      const ruComparative = course === "ru" && /ее$/.test(key(course, w)) && ["ый", "ий", "ой"].some((e) => dict.has(key(course, w).slice(0, -2) + e));
+      if (!(course === "ro" && roKnown(dict, w)) && !ruComparative) out.unknown.push(w);
       continue;
     }
     if (course !== "ru") continue;
     const written = cleanRu(w);
     const known = variants.filter(RU_STRESS_KNOWN);
-    if (known.length && RU_STRESS_KNOWN(written) && !known.includes(written)) out.stress.push(`"${w}" (Wiktionary: ${known.join(", ")})`);
+    // A comparative in -е́е can share its letters with a neuter adjective form (свеже́е / све́жее).
+    const comparative = written.endsWith("е́е") && ["ый", "ий"].some((e) => dict.has(key(course, w).slice(0, -2) + e));
+    if (known.length && RU_STRESS_KNOWN(written) && !known.includes(written) && !comparative) out.stress.push(`"${w}" (Wiktionary: ${known.join(", ")})`);
   }
   return out;
 }

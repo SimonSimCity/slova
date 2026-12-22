@@ -21,8 +21,8 @@ import {
   type WordEntry,
 } from "../../content/schema.ts";
 import { buildDir, courseDir, readJson, writeJson } from "../lib.ts";
-import { checkRoSpelling, checkRuStress, foreignLettersInEnglish, mixedScriptWords, normalizeText } from "../text.ts";
-import { dictFor, dictionaryIssues, type Issue } from "./check.ts";
+import { checkRoSpelling, checkRuStress, foreignLettersInEnglish, mixedScriptWords, normalizeText, stripStress } from "../text.ts";
+import { dictFor, dictionaryIssues, formStrings, type Issue } from "./check.ts";
 import { key } from "./wiktionary.ts";
 import { loadWords } from "./words.ts";
 
@@ -55,7 +55,7 @@ export function pendingLessons(course: CourseId): SyllabusLesson[] {
 
 type Sentence = { id: number; text: string; en: string };
 const sentenceCache = new Map<CourseId, Sentence[]>();
-function sentences(course: CourseId): Sentence[] {
+export function sentences(course: CourseId): Sentence[] {
   if (!sentenceCache.has(course)) {
     const file = path.join(buildDir(course), "sentences.tsv");
     if (!fs.existsSync(file)) throw new Error(`Missing ${file}; run npm run build:lexicon`);
@@ -77,6 +77,25 @@ export function lemmasOf(course: CourseId, form: string): string[] {
       const [f, lemmas] = line.split("\t");
       if (lemmas) map.set(f, lemmas.split(";"));
     }
+    // The word cards' own tables, too: lemmas.tsv only has the forms seen in the frequency list (joia, vacanța are not).
+    for (const e of loadWords(course).entries) {
+      const l = `${e.lemma}|${e.pos}`;
+      // Romanian past participles agree like adjectives: format, formată, formați, formate.
+      const extra =
+        e.forms.kind === "ro-verb" && /[ts]$/.test(e.forms.participle)
+          ? roParticipleForms(e.forms.participle)
+          : // Regular Russian comparatives (светле́е) are missing from many cards; the stress is still checked against Wiktionary.
+            e.forms.kind === "ru-adj" && !e.forms.comparative && /[ыи]й$/.test(stripStress(e.forms.long.m))
+            ? [`${stripStress(e.forms.long.m).slice(0, -2)}ее`]
+            : [];
+      for (const f of [...formStrings(e.forms), ...extra]) {
+        const last = f.split(" ").pop()!;
+        const k = key(course, last);
+        if (!/^[\p{L}-]+$/u.test(k)) continue;
+        const have = map.get(k) ?? [];
+        if (!have.includes(l)) map.set(k, [...have, l]);
+      }
+    }
     lemmaCache.set(course, map);
   }
   return lemmaCache.get(course)!.get(key(course, form)) ?? [];
@@ -84,7 +103,7 @@ export function lemmasOf(course: CourseId, form: string): string[] {
 
 const levelCache = new Map<CourseId, Map<string, Level>>();
 /** Level of the easiest course word a written form can belong to; null if it belongs to none. */
-function vocabularyLevel(course: CourseId, form: string): Level | null {
+export function vocabularyLevel(course: CourseId, form: string): Level | null {
   if (!levelCache.has(course)) {
     const byLemma = new Map<string, Level>();
     for (const e of loadWords(course).entries) byLemma.set(`${key(course, e.lemma)}|${e.pos}`, e.level);
@@ -95,7 +114,27 @@ function vocabularyLevel(course: CourseId, form: string): Level | null {
   return levels.sort()[0] ?? null;
 }
 
-const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
+const PREPOSITIONS = new Set(["за", "на", "по", "под", "из", "без", "до", "от"]);
+
+/** The four agreeing forms of a Romanian past participle ending in -t or -s. */
+const roParticipleForms = (p: string) => [p, `${p}ă`, `${p.slice(0, -1)}${p.endsWith("t") ? "ți" : "și"}`, `${p}e`];
+
+/** Short forms of Romanian words before a hyphen: într-un, dintr-o, așteptându-l. */
+const RO_HYPHEN_PARTS: Record<string, string> = { într: "în", dintr: "din", printr: "prin" };
+
+/**
+ * The parts of a written word that have their own word cards. Romanian clitic clusters (l-am, spune-mi, într-un) count
+ * by their parts, a part of one letter being a clitic; a hyphenated word that is a word of its own (e-mail) stays whole.
+ */
+export function wordParts(course: CourseId, w: string): string[] {
+  if (course !== "ro" || !w.includes("-") || lemmasOf(course, w).length) return [w];
+  return w
+    .split("-")
+    .filter((p) => p.length > 1)
+    .map((p) => RO_HYPHEN_PARTS[key(course, p)] ?? (/(ând|ind)u$/.test(p) ? p.slice(0, -1) : p));
+}
+
+export const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
 
 /** Words of a sentence above `level` or not in the course at all (names, i.e. capitalised words inside the sentence, excepted). */
 export function wordsAbove(course: CourseId, text: string, level: Level): string[] {
@@ -103,9 +142,7 @@ export function wordsAbove(course: CourseId, text: string, level: Level): string
   const out: string[] = [];
   wordsOf(text).forEach((w, i) => {
     if (i > 0 && w[0] !== w[0].toLowerCase()) return;
-    // Romanian clitic clusters (l-am, spune-mi) count by their parts; a part of one letter is a clitic.
-    const parts = course === "ro" && w.includes("-") ? w.split("-").filter((p) => p.length > 1) : [w];
-    for (const p of parts) {
+    for (const p of wordParts(course, w)) {
       const l = vocabularyLevel(course, p);
       if (l === null ? !(course === "ro" && p.length <= 2) : LEVELS.indexOf(l) > max) out.push(p);
     }
@@ -210,7 +247,7 @@ export function grammarTask(course: CourseId, lesson: SyllabusLesson) {
 // ---------- answer → lesson ----------
 
 /** Letters only, no accents, lower case: Tatoeba text with added stress marks or fixed diacritics still matches. */
-const loose = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t");
+export const loose = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t");
 
 export function toLesson(course: CourseId, spec: SyllabusLesson, raw: GrammarAnswer): { lesson: GrammarLesson; errors: Issue[] } {
   const a = JSON.parse(normalizeText(course, JSON.stringify(raw))) as GrammarAnswer;
@@ -252,10 +289,49 @@ export function exerciseSentences(x: GrammarLesson["exercises"][number]): string
 }
 
 /** Russian words of a mixed string; endings and stems written with a hyphen (-ом, книг-) are not words. */
-const ruTokens = (s: string) => (s.match(/-?[\p{Script=Cyrillic}́]+(?:-[\p{Script=Cyrillic}́]+)*-?/gu) ?? []).filter((t) => !t.startsWith("-") && !t.endsWith("-"));
+export const ruTokens = (s: string) => (s.match(/-?[\p{Script=Cyrillic}́]+(?:-[\p{Script=Cyrillic}́]+)*-?/gu) ?? []).filter((t) => !t.startsWith("-") && !t.endsWith("-"));
 
 function valueAt(forms: unknown, p: string): unknown {
   return p.split(".").reduce<unknown>((o, k) => (o && typeof o === "object" ? (o as Record<string, unknown>)[k] : undefined), forms);
+}
+
+/**
+ * The language rules for target-language text: full sentences, text mixing English and target-language words (tables,
+ * hints, options) and English translations. Russian: stress marks checked against Wiktionary; Romanian: spelling.
+ */
+export function languageIssues(course: CourseId, t: { sentences: string[]; mixed: string[]; english: string[] }) {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  // Names (Iași, Пу́шкин) and target-language words in italics may appear in English text.
+  const plainEnglish = (e: string) => e.replace(/\*[^*]+\*/g, "").replace(/\p{Lu}[\p{L}\p{M}-]*/gu, "");
+  for (const e of t.english) if (foreignLettersInEnglish(course, plainEnglish(e))) warnings.push(`English translation contains ${course} letters: "${e}"`);
+  for (const x of [...t.sentences, ...t.mixed]) for (const w of mixedScriptWords(x)) errors.push(`Latin letters inside Cyrillic word "${w}"`);
+  if (course === "ru") {
+    const dict = dictFor(course);
+    const unmarkedInDict = (w: string) => dict?.get(key(course, w))?.some((v) => v === w.toLowerCase()) ?? false;
+    const seen = new Set<string>();
+    for (const x of [...t.sentences, ...t.mixed]) {
+      const tokens = ruTokens(x);
+      tokens.forEach((w, i) => {
+        // In set phrases the stress moves onto a preposition and the noun has none: за́ город, на́ руку, по́ полу.
+        const afterStressedPreposition = i > 0 && /^[а-яё]{1,3}́$/i.test(tokens[i - 1]) && PREPOSITIONS.has(stripStress(tokens[i - 1]).toLowerCase());
+        if (seen.has(w) && !afterStressedPreposition) return;
+        seen.add(w);
+        const problem = checkRuStress(w);
+        if (problem === "missing stress mark" && afterStressedPreposition) return;
+        if (problem && !(problem === "missing stress mark" && unmarkedInDict(w))) errors.push(`"${w}": ${problem}`);
+      });
+      for (const s of dictionaryIssues(course, ruTokens(x).join(" ")).stress) errors.push(`stress of ${s}`);
+    }
+    // Russian words in tables, hints and options are checked against Wiktionary too (English text has no Cyrillic).
+    const odd = new Set(t.mixed.flatMap((x) => dictionaryIssues(course, ruTokens(x).join(" ")).unknown));
+    if (odd.size) warnings.push(`words in tables, hints or options not in Wiktionary (typo? wrong form?): ${[...odd].join(", ")}`);
+  } else {
+    for (const x of [...t.sentences, ...t.mixed]) for (const msg of checkRoSpelling(x)) (msg.startsWith("cedilla") ? errors : warnings).push(msg);
+  }
+  const unknown = new Set(t.sentences.flatMap((x) => dictionaryIssues(course, x).unknown));
+  if (unknown.size) warnings.push(`words not in Wiktionary (typo? ${course === "ro" ? "diacritics?" : "ё?"}): ${[...unknown].join(", ")}`);
+  return { errors, warnings };
 }
 
 export function checkLesson(course: CourseId, l: GrammarLesson, others: GrammarLesson[] = []) {
@@ -315,36 +391,10 @@ export function checkLesson(course: CourseId, l: GrammarLesson, others: GrammarL
     ...l.drills.flatMap((d) => [d.prompt, d.frame ?? ""]),
   ];
   const english = [...examples.map((x) => x.en), ...l.exercises.map((x) => x.en)];
-  for (const t of english) if (foreignLettersInEnglish(course, t)) warn(`English translation contains ${course} letters: "${t}"`);
-  for (const t of [...sentencesTarget, ...mixed]) for (const w of mixedScriptWords(t)) err(`Latin letters inside Cyrillic word "${w}"`);
-
-  if (course === "ru") {
-    const dict = dictFor(course);
-    const unmarkedInDict = (w: string) => dict?.get(key(course, w))?.some((v) => v === w.toLowerCase()) ?? false;
-    const seen = new Set<string>();
-    for (const t of [...sentencesTarget, ...mixed]) {
-      for (const w of ruTokens(t)) {
-        if (seen.has(w)) continue;
-        seen.add(w);
-        const problem = checkRuStress(w);
-        if (problem && !(problem === "missing stress mark" && unmarkedInDict(w))) err(`"${w}": ${problem}`);
-      }
-      for (const s of dictionaryIssues(course, ruTokens(t).join(" ")).stress) err(`stress of ${s}`);
-    }
-    // Russian words in tables, hints and options are checked against Wiktionary too (English text has no Cyrillic).
-    const odd = new Set(mixed.flatMap((t) => dictionaryIssues(course, ruTokens(t).join(" ")).unknown));
-    if (odd.size) warn(`words in tables, hints or options not in Wiktionary (typo? wrong form?): ${[...odd].join(", ")}`);
-  } else {
-    for (const t of [...sentencesTarget, ...mixed]) for (const msg of checkRoSpelling(t)) (msg.startsWith("cedilla") ? err : warn)(msg);
-  }
-  // Full sentences against Wiktionary (typos, missing diacritics), and the vocabulary they need.
-  const unknown = new Set<string>();
-  const above = new Set<string>();
-  for (const t of sentencesTarget) {
-    for (const w of dictionaryIssues(course, t).unknown) unknown.add(w);
-    for (const w of wordsAbove(course, t, l.level)) above.add(w);
-  }
-  if (unknown.size) warn(`words not in Wiktionary (typo? ${course === "ro" ? "diacritics?" : "ё?"}): ${[...unknown].join(", ")}`);
+  const lang = languageIssues(course, { sentences: sentencesTarget, mixed, english });
+  lang.errors.forEach(err);
+  lang.warnings.forEach(warn);
+  const above = new Set(sentencesTarget.flatMap((t) => wordsAbove(course, t, l.level)));
   if (above.size > Math.max(3, sentencesTarget.length / 4)) warn(`many words above ${l.level} or outside the course; prefer known words: ${[...above].join(", ")}`);
 
   // Duplicate sentences

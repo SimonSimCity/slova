@@ -1,4 +1,5 @@
-// Checks a vocabulary file (schema, ids, example structure, language-specific spelling rules) and the grammar lessons.
+// Checks a vocabulary file (schema, ids, example structure, language-specific spelling rules), the grammar lessons,
+// the reading texts and the mock tests.
 // Errors make the command fail; warnings are things a human should look at.
 //
 // Usage: npm run validate -- [ru|ro ...] [--file=path/to/words.json] [--verbose]
@@ -9,6 +10,8 @@ import { COURSES } from "../content/courses.ts";
 import { LEVELS, type WordsFile } from "../content/schema.ts";
 import { checkEntries, printIssues } from "./core/check.ts";
 import { checkLesson, loadGrammar, loadSyllabus } from "./core/grammar.ts";
+import { checkTest, loadTests, pendingSections } from "./core/exam.ts";
+import { checkText, loadPlan, loadTexts } from "./core/reading.ts";
 import { courseDir, coursesFromArgs, parseArgs, readJson } from "./lib.ts";
 
 const { flags, rest } = parseArgs();
@@ -47,5 +50,21 @@ for (const course of coursesFromArgs(rest)) {
   console.log(`  grammar: ${grammar.lessons.length}/${syllabus.length} lessons, ${gErrors.length} errors, ${gWarnings.length} warnings`);
   printIssues(gErrors, gWarnings, verbose);
   if (gErrors.length) failed = true;
+
+  const texts = loadTexts(course).texts;
+  const plan = loadPlan(course).texts;
+  const tIssues = texts.map((t) => checkText(course, t));
+  const tErrors = tIssues.flatMap((i) => i.errors);
+  for (const t of texts) if (!plan.some((p) => p.id === t.id)) tErrors.push({ id: t.id, msg: "text is not in reading-plan.json" });
+  console.log(`  texts: ${texts.length}/${plan.length}, ${tErrors.length} errors, ${tIssues.flatMap((i) => i.warnings).length} warnings`);
+  printIssues(tErrors, tIssues.flatMap((i) => i.warnings), verbose);
+  if (tErrors.length) failed = true;
+
+  const tests = loadTests(course).tests;
+  const xIssues = tests.map((t) => checkTest(course, t));
+  const xErrors = xIssues.flatMap((i) => i.errors);
+  console.log(`  tests: ${12 - pendingSections(course).length}/12 sections, ${xErrors.length} errors, ${xIssues.flatMap((i) => i.warnings).length} warnings`);
+  printIssues(xErrors, xIssues.flatMap((i) => i.warnings), verbose);
+  if (xErrors.length) failed = true;
 }
 process.exit(failed ? 1 : 0);

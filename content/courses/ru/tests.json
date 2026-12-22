@@ -1,0 +1,3265 @@
+{
+ "schemaVersion": 1,
+ "course": "ru",
+ "model": "Subtests of the TRKI exams (elementary, basic, first level): vocabulary and grammar, reading, listening, writing, speaking.",
+ "tests": [
+  {
+   "id": "ru:test:a1",
+   "course": "ru",
+   "level": "A1",
+   "grammar": [
+    {
+     "text": "Мои́ ___ живу́т в Каза́ни.",
+     "en": "My friends live in Kazan.",
+     "options": [
+      "друзья́",
+      "друг",
+      "дру́га"
+     ],
+     "answer": 0,
+     "explain": "*Мои́* and *живу́т* are plural, and the plural of *друг* is irregular: *друзья́*.",
+     "lesson": "ru:g:gender-plural"
+    },
+    {
+     "text": "Э́то ___ сестра́, её зову́т Ка́тя.",
+     "en": "This is my sister, her name is Katya.",
+     "options": [
+      "мой",
+      "моя́",
+      "моё",
+      "мои́"
+     ],
+     "answer": 1,
+     "explain": "*Сестра́* is feminine singular, so the possessive is *моя́*.",
+     "lesson": "ru:g:pronouns-possessives"
+    },
+    {
+     "text": "На рабо́те мы ча́сто ___ по-англи́йски.",
+     "en": "At work we often speak English.",
+     "options": [
+      "говори́м",
+      "говори́те",
+      "говоря́т",
+      "говорю́"
+     ],
+     "answer": 0,
+     "explain": "*Говори́ть* is a second-conjugation verb, and the *мы* form ends in *-им*: *говори́м*.",
+     "lesson": "ru:g:present-tense"
+    },
+    {
+     "text": "Вчера́ О́льга ___ до́ма весь день.",
+     "en": "Yesterday Olga was at home all day.",
+     "options": [
+      "был",
+      "была́",
+      "бы́ло",
+      "бы́ли"
+     ],
+     "answer": 1,
+     "explain": "The past tense agrees with the subject in gender; Olga is a woman, so it is *была́*.",
+     "lesson": "ru:g:past-future"
+    },
+    {
+     "text": "Ни́на рабо́тает в ___.",
+     "en": "Nina works at a pharmacy.",
+     "options": [
+      "апте́ке",
+      "апте́ка",
+      "апте́ку"
+     ],
+     "answer": 0,
+     "explain": "*Рабо́тать в* answers the question *где?*, so the noun is in the prepositional case: *апте́ке*.",
+     "lesson": "ru:g:prepositional"
+    },
+    {
+     "text": "Ве́чером па́па чита́ет ___.",
+     "en": "In the evening Dad reads the newspaper.",
+     "options": [
+      "газе́ту",
+      "газе́та",
+      "газе́те"
+     ],
+     "answer": 0,
+     "explain": "*Газе́та* is the direct object of *чита́ет*, so it takes the accusative ending *-у*.",
+     "lesson": "ru:g:accusative"
+    },
+    {
+     "text": "Извини́те, у нас сего́дня нет ___.",
+     "en": "Sorry, we have no milk today.",
+     "options": [
+      "молока́",
+      "молоко́",
+      "молоко́м"
+     ],
+     "answer": 0,
+     "explain": "*Нет* is followed by the genitive: *молоко́* becomes *молока́*.",
+     "lesson": "ru:g:genitive-basic"
+    },
+    {
+     "text": "___ нра́вится э́тот фильм?",
+     "en": "Do you like this film?",
+     "options": [
+      "Тебе́",
+      "Ты",
+      "Тебя́"
+     ],
+     "answer": 0,
+     "explain": "With *нра́виться* the person who likes something is in the dative: *тебе́*.",
+     "lesson": "ru:g:dative-basic"
+    },
+    {
+     "text": "Мой брат рабо́тает ___ в шко́ле.",
+     "en": "My brother works as a teacher at a school.",
+     "options": [
+      "учи́телем",
+      "учи́тель",
+      "учи́теля"
+     ],
+     "answer": 0,
+     "explain": "*Рабо́тать кем* takes the instrumental: *учи́тель* becomes *учи́телем*.",
+     "lesson": "ru:g:instrumental-basic"
+    },
+    {
+     "text": "Сего́дня о́чень ___ пого́да.",
+     "en": "The weather is very nice today.",
+     "options": [
+      "хоро́шая",
+      "хоро́ший",
+      "хоро́шее",
+      "хоро́шие"
+     ],
+     "answer": 0,
+     "explain": "*Пого́да* is feminine singular, so the adjective ends in *-ая*: *хоро́шая*.",
+     "lesson": "ru:g:adjectives"
+    },
+    {
+     "text": "Сейча́с я ___ на рабо́ту на авто́бусе.",
+     "en": "Right now I am going to work by bus.",
+     "options": [
+      "е́ду",
+      "иду́",
+      "е́зжу"
+     ],
+     "answer": 0,
+     "explain": "By bus means by transport (*е́хать*, not *идти́*), and *сейча́с* means one trip in one direction now, so *е́ду*, not *е́зжу*.",
+     "lesson": "ru:g:motion-basic"
+    },
+    {
+     "text": "Ра́ньше я ча́сто ___ ма́ме.",
+     "en": "I used to call my mum often.",
+     "options": [
+      "звони́л",
+      "позвони́л",
+      "позвоню́"
+     ],
+     "answer": 0,
+     "explain": "*Ча́сто* marks a repeated action, which takes the imperfective *звони́ть*, not the perfective *позвони́ть*.",
+     "lesson": "ru:g:aspect-basic"
+    },
+    {
+     "text": "Пожа́луйста, ___ ваш а́дрес.",
+     "en": "Please write your address.",
+     "options": [
+      "напиши́те",
+      "напи́шете",
+      "написа́ть"
+     ],
+     "answer": 0,
+     "explain": "A polite request uses the imperative with *-те*: *напиши́те*; *напи́шете* is the future 'you will write'.",
+     "lesson": "ru:g:imperative"
+    },
+    {
+     "text": "Сейча́с три ___.",
+     "en": "It is three o'clock now.",
+     "options": [
+      "часа́",
+      "часо́в",
+      "час"
+     ],
+     "answer": 0,
+     "explain": "After *два*, *три* and *четы́ре* the noun takes the form *часа́*; *часо́в* comes after five and above.",
+     "lesson": "ru:g:time-numbers"
+    },
+    {
+     "text": "А́нна ___ рабо́тать в суббо́ту.",
+     "en": "Anna has to work on Saturday.",
+     "options": [
+      "должна́",
+      "до́лжен",
+      "должны́"
+     ],
+     "answer": 0,
+     "explain": "*До́лжен* agrees with the subject; for a woman it is *должна́*.",
+     "lesson": "ru:g:modals-sentences"
+    },
+    {
+     "text": "Мы живём ___ второ́м этаже́.",
+     "en": "We live on the second floor.",
+     "options": [
+      "на",
+      "в",
+      "у"
+     ],
+     "answer": 0,
+     "explain": "Floors take *на*: *на второ́м этаже́*.",
+     "lesson": null
+    },
+    {
+     "text": "Ско́лько ___ э́та ку́ртка?",
+     "en": "How much does this jacket cost?",
+     "options": [
+      "сто́ит",
+      "пла́тит",
+      "продаёт"
+     ],
+     "answer": 0,
+     "explain": "'To cost' is *сто́ить*: *Ско́лько сто́ит …?*",
+     "lesson": null
+    },
+    {
+     "text": "Сего́дня идёт ___, поэ́тому мы сиди́м до́ма.",
+     "en": "It is raining today, so we are staying at home.",
+     "options": [
+      "дождь",
+      "со́лнце",
+      "пого́да"
+     ],
+     "answer": 0,
+     "explain": "'It is raining' is *идёт дождь*; the sun and the weather do not 'go' in Russian.",
+     "lesson": null
+    },
+    {
+     "text": "Па́па сейча́с говори́т ___ телефо́ну.",
+     "en": "Dad is talking on the phone now.",
+     "options": [
+      "по",
+      "на",
+      "в"
+     ],
+     "answer": 0,
+     "explain": "'On the phone' is the fixed phrase *по телефо́ну*.",
+     "lesson": null
+    },
+    {
+     "text": "Я не хожу́ в э́тот рестора́н, он о́чень ___.",
+     "en": "I don't go to this restaurant, it is very expensive.",
+     "options": [
+      "дорого́й",
+      "дешёвый",
+      "вку́сный"
+     ],
+     "answer": 0,
+     "explain": "Only *дорого́й* 'expensive' is a reason not to go there; *дешёвый* means 'cheap' and *вку́сный* 'tasty'.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "ru:a1:r01",
+     "kind": "message",
+     "title": "Приглаше́ние",
+     "paragraphs": [
+      {
+       "text": "Приве́т, Све́та! В суббо́ту у меня́ день рожде́ния. Жду тебя́ в шесть часо́в! Бу́дут Ма́ша, Анто́н и мой брат Ди́ма. Мы бу́дем у́жинать, а пото́м смотре́ть фильм.",
+       "en": "Hi, Sveta! On Saturday it's my birthday. I'll expect you at six o'clock! Masha, Anton and my brother Dima will be there. We will have dinner and then watch a film."
+      },
+      {
+       "text": "Мой а́дрес: у́лица Пу́шкина, дом пять, кварти́ра во́семь. Позвони́, е́сли не мо́жешь. Ли́да",
+       "en": "My address: Pushkin Street, house five, flat eight. Call me if you can't come. Lida"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "рожде́ния",
+       "lemma": "рожде́ние",
+       "en": "birth (day of birth = birthday)"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Когда́ у Ли́ды день рожде́ния?",
+       "en": "When is Lida's birthday?",
+       "options": [
+        "в суббо́ту",
+        "в пя́тницу",
+        "в воскресе́нье"
+       ],
+       "answer": 0,
+       "explain": "Lida writes that her birthday is on Saturday."
+      },
+      {
+       "question": "Во ско́лько Ли́да ждёт Све́ту?",
+       "en": "At what time is Lida expecting Sveta?",
+       "options": [
+        "в шесть часо́в",
+        "в пять часо́в",
+        "в во́семь часо́в"
+       ],
+       "answer": 0,
+       "explain": "Lida expects her at six; five and eight are the house and flat numbers in the address."
+      },
+      {
+       "question": "Что они́ бу́дут де́лать по́сле у́жина?",
+       "en": "What will they do after dinner?",
+       "options": [
+        "смотре́ть фильм",
+        "гуля́ть в па́рке",
+        "слу́шать му́зыку"
+       ],
+       "answer": 0,
+       "explain": "After dinner they will watch a film."
+      }
+     ]
+    },
+    {
+     "id": "ru:a1:r02",
+     "kind": "notice",
+     "title": "Уро́к в сре́ду",
+     "paragraphs": [
+      {
+       "text": "Дороги́е студе́нты! В понеде́льник у нас нет уро́ка: ва́ша учи́тельница, А́нна Петро́вна, сейча́с в Москве́.",
+       "en": "Dear students! On Monday we have no lesson: your teacher, Anna Petrovna, is in Moscow at the moment."
+      },
+      {
+       "text": "Уро́к бу́дет в сре́ду в пять часо́в, в кла́ссе но́мер семь, на второ́м этаже́. Пожа́луйста, возьми́те кни́гу и тетра́дь.",
+       "en": "The lesson will be on Wednesday at five o'clock, in classroom number seven, on the second floor. Please bring your book and exercise book."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Почему́ в понеде́льник нет уро́ка?",
+       "en": "Why is there no lesson on Monday?",
+       "options": [
+        "Учи́тельница сейча́с в Москве́.",
+        "Учи́тельница сейча́с до́ма.",
+        "Студе́нты сейча́с в Москве́."
+       ],
+       "answer": 0,
+       "explain": "The notice says the teacher, Anna Petrovna, is in Moscow."
+      },
+      {
+       "question": "Когда́ бу́дет уро́к?",
+       "en": "When will the lesson be?",
+       "options": [
+        "в сре́ду в пять часо́в",
+        "в понеде́льник в пять часо́в",
+        "в сре́ду в семь часо́в"
+       ],
+       "answer": 0,
+       "explain": "The lesson is on Wednesday at five; seven is the classroom number, and Monday is the day with no lesson."
+      },
+      {
+       "question": "На како́м этаже́ бу́дет уро́к?",
+       "en": "On which floor will the lesson be?",
+       "options": [
+        "на второ́м",
+        "на пе́рвом",
+        "на пя́том"
+       ],
+       "answer": 0,
+       "explain": "The classroom is on the second floor."
+      }
+     ]
+    },
+    {
+     "id": "ru:a1:r03",
+     "kind": "email",
+     "title": "Приве́т из Со́чи!",
+     "paragraphs": [
+      {
+       "text": "Здра́вствуй, Ми́ша!",
+       "en": "Hello, Misha!"
+      },
+      {
+       "text": "Я сейча́с в Со́чи. Здесь о́чень тепло́, и ка́ждый день со́лнце. Я живу́ у мо́ря. У́тром я пла́ваю, а днём гуля́ю в па́рке и́ли в це́нтре. Ве́чером мы с Ка́тей у́жинаем в рестора́не.",
+       "en": "I'm in Sochi now. It's very warm here, and it's sunny every day. I'm staying by the sea. In the morning I swim, and in the afternoon I walk in the park or in the centre. In the evening Katya and I have dinner in a restaurant."
+      },
+      {
+       "text": "До́ма я бу́ду в суббо́ту. Пока́! Серге́й",
+       "en": "I'll be home on Saturday. Bye! Sergey"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Кака́я пого́да в Со́чи?",
+       "en": "What is the weather like in Sochi?",
+       "options": [
+        "Тепло́ и со́лнце.",
+        "Хо́лодно и идёт дождь.",
+        "Тепло́, но идёт дождь."
+       ],
+       "answer": 0,
+       "explain": "Sergey writes that it is very warm and sunny every day."
+      },
+      {
+       "question": "Что Серге́й де́лает у́тром?",
+       "en": "What does Sergey do in the morning?",
+       "options": [
+        "пла́вает",
+        "гуля́ет в па́рке",
+        "у́жинает в рестора́не"
+       ],
+       "answer": 0,
+       "explain": "In the morning he swims; he walks in the afternoon and has dinner in the evening."
+      },
+      {
+       "question": "Когда́ Серге́й бу́дет до́ма?",
+       "en": "When will Sergey be home?",
+       "options": [
+        "в суббо́ту",
+        "в пя́тницу",
+        "в воскресе́нье"
+       ],
+       "answer": 0,
+       "explain": "He writes that he will be home on Saturday."
+      }
+     ]
+    },
+    {
+     "id": "ru:a1:r04",
+     "kind": "dialogue",
+     "title": "У врача́",
+     "paragraphs": [
+      {
+       "text": "— До́брый день, Дми́трий! Что у вас боли́т?",
+       "en": "— Good afternoon, Dmitry! What hurts?"
+      },
+      {
+       "text": "— У меня́ боли́т голова́, и я пло́хо сплю.",
+       "en": "— I have a headache, and I sleep badly."
+      },
+      {
+       "text": "— Вы мно́го рабо́таете?",
+       "en": "— Do you work a lot?"
+      },
+      {
+       "text": "— Да, я рабо́таю ка́ждый день, и в суббо́ту то́же.",
+       "en": "— Yes, I work every day, and on Saturday too."
+      },
+      {
+       "text": "— Вам на́до отдыха́ть и мно́го гуля́ть. И не пе́йте ко́фе ве́чером.",
+       "en": "— You need to rest and go for walks a lot. And don't drink coffee in the evening."
+      },
+      {
+       "text": "— Хорошо́, спаси́бо!",
+       "en": "— All right, thank you!"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Что боли́т у Дми́трия?",
+       "en": "What hurts Dmitry?",
+       "options": [
+        "голова́",
+        "рука́",
+        "нога́"
+       ],
+       "answer": 0,
+       "explain": "Dmitry says he has a headache."
+      },
+      {
+       "question": "Когда́ Дми́трий рабо́тает?",
+       "en": "When does Dmitry work?",
+       "options": [
+        "ка́ждый день",
+        "то́лько в суббо́ту",
+        "то́лько ве́чером"
+       ],
+       "answer": 0,
+       "explain": "He works every day, Saturday included."
+      },
+      {
+       "question": "Что говори́т врач?",
+       "en": "What does the doctor say?",
+       "options": [
+        "Ну́жно мно́го гуля́ть.",
+        "Ну́жно мно́го рабо́тать.",
+        "Ну́жно пить ко́фе ве́чером."
+       ],
+       "answer": 0,
+       "explain": "The doctor tells him to rest and walk a lot, and not to drink coffee in the evening."
+      }
+     ]
+    },
+    {
+     "id": "ru:a1:r05",
+     "kind": "notice",
+     "title": "Рабо́та в рестора́не",
+     "paragraphs": [
+      {
+       "text": "Рестора́н «Байка́л» и́щет официа́нта. Рестора́н в це́нтре, на у́лице Ле́нина.",
+       "en": "The restaurant \"Baikal\" is looking for a waiter. The restaurant is in the centre, on Lenin Street."
+      },
+      {
+       "text": "Ну́жно рабо́тать ве́чером: в пя́тницу, в суббо́ту и в воскресе́нье. Вы должны́ хорошо́ знать ру́сский и англи́йский языки́. Вы мо́жете быть студе́нтом.",
+       "en": "You need to work in the evenings: on Friday, Saturday and Sunday. You must know Russian and English well. You can be a student."
+      },
+      {
+       "text": "Звони́те Ни́не по телефо́ну 345-67-89.",
+       "en": "Call Nina on 345-67-89."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "официа́нта",
+       "lemma": "официа́нт",
+       "en": "waiter"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Кого́ и́щет рестора́н?",
+       "en": "Who is the restaurant looking for?",
+       "options": [
+        "официа́нта",
+        "врача́",
+        "учи́теля"
+       ],
+       "answer": 0,
+       "explain": "The advert says the restaurant is looking for a waiter."
+      },
+      {
+       "question": "Когда́ ну́жно рабо́тать?",
+       "en": "When do you need to work?",
+       "options": [
+        "ве́чером в пя́тницу, суббо́ту и воскресе́нье",
+        "у́тром в пя́тницу, суббо́ту и воскресе́нье",
+        "ка́ждый день ве́чером"
+       ],
+       "answer": 0,
+       "explain": "The work is in the evenings on Friday, Saturday and Sunday, not every day."
+      },
+      {
+       "question": "Каки́е языки́ ну́жно знать?",
+       "en": "Which languages do you need to know?",
+       "options": [
+        "ру́сский и англи́йский",
+        "то́лько ру́сский",
+        "то́лько англи́йский"
+       ],
+       "answer": 0,
+       "explain": "You must know both Russian and English."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ru:a1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Здра́вствуйте! Ско́лько сто́ит чай?",
+       "en": "Hello! How much is the tea?"
+      },
+      {
+       "speaker": "B",
+       "text": "Чай — пятьдеся́т рубле́й, а ко́фе — сто рубле́й.",
+       "en": "Tea is fifty roubles, and coffee is a hundred roubles."
+      },
+      {
+       "speaker": "A",
+       "text": "Хорошо́. Оди́н чай, пожа́луйста.",
+       "en": "Fine. One tea, please."
+      }
+     ],
+     "question": "Ско́лько сто́ит чай?",
+     "en": "How much does the tea cost?",
+     "options": [
+      "пятьдеся́т рубле́й",
+      "сто рубле́й",
+      "сто пятьдеся́т рубле́й"
+     ],
+     "answer": 0,
+     "explain": "The tea costs fifty roubles; a hundred roubles is the price of the coffee, and 150 is the two together."
+    },
+    {
+     "id": "ru:a1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Приве́т, Ма́ша! Э́то Ната́ша.",
+       "en": "Hi, Masha! It's Natasha."
+      },
+      {
+       "speaker": "A",
+       "text": "В суббо́ту мы с Ди́мой идём в кино́.",
+       "en": "On Saturday Dima and I are going to the cinema."
+      },
+      {
+       "speaker": "A",
+       "text": "Фильм не в шесть, а в семь часо́в.",
+       "en": "The film is not at six but at seven o'clock."
+      },
+      {
+       "speaker": "A",
+       "text": "Позвони́ мне, пожа́луйста!",
+       "en": "Call me, please!"
+      }
+     ],
+     "question": "Во ско́лько фильм?",
+     "en": "At what time is the film?",
+     "options": [
+      "в шесть часо́в",
+      "в семь часо́в",
+      "в во́семь часо́в"
+     ],
+     "answer": 1,
+     "explain": "Natasha says the film is not at six but at seven o'clock."
+    },
+    {
+     "id": "ru:a1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Сего́дня авто́бус но́мер два́дцать три не идёт на вокза́л.",
+       "en": "Today bus number twenty-three does not go to the station."
+      },
+      {
+       "speaker": "A",
+       "text": "На вокза́л идёт авто́бус но́мер три́дцать два.",
+       "en": "Bus number thirty-two goes to the station."
+      }
+     ],
+     "question": "Како́й авто́бус сего́дня идёт на вокза́л?",
+     "en": "Which bus goes to the station today?",
+     "options": [
+      "но́мер два́дцать три",
+      "но́мер три́дцать два",
+      "но́мер три"
+     ],
+     "answer": 1,
+     "explain": "Bus 32 goes to the station; bus 23 does not go there today."
+    },
+    {
+     "id": "ru:a1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Оле́г, что ты де́лал в суббо́ту и в воскресе́нье?",
+       "en": "Oleg, what did you do on Saturday and Sunday?"
+      },
+      {
+       "speaker": "B",
+       "text": "В суббо́ту я рабо́тал, а в воскресе́нье мы с жено́й бы́ли в па́рке.",
+       "en": "On Saturday I worked, and on Sunday my wife and I were in the park."
+      },
+      {
+       "speaker": "A",
+       "text": "В па́рке? А я ду́мал, вы бы́ли в музе́е.",
+       "en": "In the park? I thought you were at the museum."
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, в музе́е мы бы́ли в ма́е.",
+       "en": "No, we were at the museum in May."
+      }
+     ],
+     "question": "Где Оле́г был в воскресе́нье?",
+     "en": "Where was Oleg on Sunday?",
+     "options": [
+      "на рабо́те",
+      "в па́рке",
+      "в музе́е"
+     ],
+     "answer": 1,
+     "explain": "On Sunday Oleg and his wife were in the park; he worked on Saturday and was at the museum in May."
+    },
+    {
+     "id": "ru:a1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "О́льга, где ты сейча́с живёшь?",
+       "en": "Olga, where do you live now?"
+      },
+      {
+       "speaker": "B",
+       "text": "На у́лице Пу́шкина, дом два́дцать, кварти́ра со́рок шесть.",
+       "en": "On Pushkin Street, house twenty, flat forty-six."
+      },
+      {
+       "speaker": "A",
+       "text": "Дом два́дцать шесть?",
+       "en": "House twenty-six?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, дом два́дцать. А кварти́ра со́рок шесть.",
+       "en": "No, house twenty. And the flat is forty-six."
+      }
+     ],
+     "question": "Како́й но́мер до́ма у О́льги?",
+     "en": "What is Olga's house number?",
+     "options": [
+      "два́дцать",
+      "два́дцать шесть",
+      "со́рок шесть"
+     ],
+     "answer": 0,
+     "explain": "The house is number 20; 26 is the friend's mistake and 46 is the flat."
+    },
+    {
+     "id": "ru:a1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ве́ра, у тебя́ есть де́ти?",
+       "en": "Vera, do you have children?"
+      },
+      {
+       "speaker": "B",
+       "text": "Да, сын и дочь. Сы́на зову́т Ми́ша, а дочь — А́ня.",
+       "en": "Yes, a son and a daughter. My son's name is Misha, and my daughter's is Anya."
+      },
+      {
+       "speaker": "A",
+       "text": "Ско́лько им лет?",
+       "en": "How old are they?"
+      },
+      {
+       "speaker": "B",
+       "text": "Ми́ше пять лет, а А́не три го́да.",
+       "en": "Misha is five, and Anya is three."
+      }
+     ],
+     "question": "Ско́лько лет Ми́ше?",
+     "en": "How old is Misha?",
+     "options": [
+      "три го́да",
+      "пять лет",
+      "шесть лет"
+     ],
+     "answer": 1,
+     "explain": "Misha is five; three is Anya's age."
+    },
+    {
+     "id": "ru:a1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Здра́вствуйте, Серге́й Ива́нович! Э́то А́нна Петро́вна, ваш врач.",
+       "en": "Hello, Sergei Ivanovich! This is Anna Petrovna, your doctor."
+      },
+      {
+       "speaker": "A",
+       "text": "В сре́ду я не рабо́таю.",
+       "en": "I'm not working on Wednesday."
+      },
+      {
+       "speaker": "A",
+       "text": "Я жду вас в четве́рг в де́сять часо́в утра́.",
+       "en": "I'll expect you on Thursday at ten in the morning."
+      }
+     ],
+     "question": "Когда́ Серге́й Ива́нович до́лжен быть у врача́?",
+     "en": "When must Sergei Ivanovich be at the doctor's?",
+     "options": [
+      "в сре́ду в де́сять часо́в утра́",
+      "в четве́рг в де́сять часо́в утра́",
+      "в четве́рг в два часа́ дня"
+     ],
+     "answer": 1,
+     "explain": "The doctor expects him on Thursday at ten in the morning; on Wednesday she is not working."
+    },
+    {
+     "id": "ru:a1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ле́на, я в магази́не. Что нам ну́жно?",
+       "en": "Lena, I'm at the shop. What do we need?"
+      },
+      {
+       "speaker": "B",
+       "text": "Хлеб и молоко́.",
+       "en": "Bread and milk."
+      },
+      {
+       "speaker": "A",
+       "text": "А сыр?",
+       "en": "And cheese?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, сыр у нас есть. И я́йца то́же есть.",
+       "en": "No, we have cheese. And we have eggs too."
+      }
+     ],
+     "question": "Что ну́жно купи́ть?",
+     "en": "What needs to be bought?",
+     "options": [
+      "хлеб и молоко́",
+      "хлеб и сыр",
+      "сыр и я́йца"
+     ],
+     "answer": 0,
+     "explain": "Lena needs bread and milk; they already have cheese and eggs at home."
+    },
+    {
+     "id": "ru:a1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Анто́н, ты е́здил в Петербу́рг на маши́не?",
+       "en": "Anton, did you go to St Petersburg by car?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, у меня́ сейча́с нет маши́ны.",
+       "en": "No, I don't have a car at the moment."
+      },
+      {
+       "speaker": "A",
+       "text": "А как? На авто́бусе?",
+       "en": "How then? By bus?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, на по́езде. Э́то бы́стро.",
+       "en": "No, by train. It's fast."
+      }
+     ],
+     "question": "Как Анто́н е́здил в Петербу́рг?",
+     "en": "How did Anton travel to St Petersburg?",
+     "options": [
+      "на маши́не",
+      "на авто́бусе",
+      "на по́езде"
+     ],
+     "answer": 2,
+     "explain": "Anton went by train; he has no car at the moment, and he says no to the bus."
+    },
+    {
+     "id": "ru:a1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Та́ня, кем рабо́тает твой муж?",
+       "en": "Tanya, what does your husband do?"
+      },
+      {
+       "speaker": "B",
+       "text": "Сейча́с он врач. А ра́ньше он рабо́тал учи́телем.",
+       "en": "Now he is a doctor. Before, he worked as a teacher."
+      },
+      {
+       "speaker": "A",
+       "text": "А ты?",
+       "en": "And you?"
+      },
+      {
+       "speaker": "B",
+       "text": "А я инжене́р.",
+       "en": "And I'm an engineer."
+      }
+     ],
+     "question": "Кем сейча́с рабо́тает муж Та́ни?",
+     "en": "What does Tanya's husband work as now?",
+     "options": [
+      "врачо́м",
+      "учи́телем",
+      "инжене́ром"
+     ],
+     "answer": 0,
+     "explain": "Her husband is now a doctor (instrumental after 'work as'); he used to be a teacher, and Tanya herself is the engineer."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ru:a1:w01",
+     "title": "Отве́т дру́гу",
+     "task": "Ваш друг Анто́н пи́шет: «Пойдём в кино́ в суббо́ту?» Вы не мо́жете. Напиши́те ему́ отве́т: почему́ вы не мо́жете, когда́ у вас есть вре́мя и что вы хоти́те де́лать вме́сте.",
+     "taskEn": "Your friend Anton writes: \"Shall we go to the cinema on Saturday?\" You can't. Write him a reply: why you can't, when you have time and what you want to do together.",
+     "minWords": 20,
+     "maxWords": 50,
+     "minutes": 10,
+     "sample": "Приве́т, Анто́н!\n\nСпаси́бо, но в суббо́ту я не могу́. Мы с му́жем е́дем к ба́бушке. В воскресе́нье у меня́ есть вре́мя. Дава́й пойдём в кино́ в воскресе́нье в шесть часо́в? Напиши́ мне, пожа́луйста!\n\nЛе́на",
+     "sampleEn": "Hi, Anton!\n\nThanks, but I can't on Saturday. My husband and I are going to see my grandmother. On Sunday I have time. Shall we go to the cinema on Sunday at six o'clock? Write to me, please!\n\nLena",
+     "checklist": [
+      "Greets Anton and signs with your name",
+      "Says that you can't come on Saturday and why",
+      "Says when you have time: a day and a clock time",
+      "Suggests what to do together (*Дава́й пойдём ...*)",
+      "Uses *в* + accusative for days and clock times (*в воскресе́нье*, *в шесть часо́в*)"
+     ]
+    },
+    {
+     "id": "ru:a1:w02",
+     "title": "Письмо́ с мо́ря",
+     "task": "Вы сейча́с отдыха́ете на мо́ре. Напиши́те письмо́ подру́ге: где вы и с кем, кака́я там пого́да, что вы де́лаете ка́ждый день и что вы де́лали вчера́.",
+     "taskEn": "You are on holiday at the seaside. Write a letter to a friend: where you are and who with, what the weather is like there, what you do every day and what you did yesterday.",
+     "minWords": 40,
+     "maxWords": 80,
+     "minutes": 20,
+     "sample": "Приве́т, Ка́тя!\n\nЯ сейча́с в Со́чи с му́жем и сы́ном. Здесь о́чень тепло́, и мо́ре тёплое. Ка́ждое у́тро мы пла́ваем, а пото́м за́втракаем в кафе́. Днём мы гуля́ем и́ли чита́ем. Вчера́ мы е́здили в лес на авто́бусе. Там бы́ло о́чень краси́во! Ве́чером мы у́жинали в рестора́не и е́ли ры́бу. Мне здесь о́чень нра́вится. В суббо́ту мы е́дем домо́й.\n\nПока́!\nНата́ша",
+     "sampleEn": "Hi, Katya!\n\nI'm in Sochi now with my husband and son. It's very warm here, and the sea is warm. Every morning we swim, and then we have breakfast in a café. During the day we go for walks or read. Yesterday we went to the forest by bus. It was very beautiful there! In the evening we had dinner in a restaurant and ate fish. I like it here very much. On Saturday we are going home.\n\nBye!\nNatasha",
+     "checklist": [
+      "Greets your friend and signs off (*Приве́т, ...!* / *Пока́!*)",
+      "Says where you are and who with (*с му́жем*, *с подру́гой*)",
+      "Describes the weather",
+      "Says what you do every day and what you did yesterday",
+      "Uses the present and the past tense correctly (*пла́ваем*, *е́здили*, *бы́ло*)",
+      "Uses *в/на* + prepositional for places (*в кафе́*, *в рестора́не*, *на мо́ре*)"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ru:a1:s01",
+     "title": "Мой го́род",
+     "task": "Расскажи́те, где вы живёте и како́й э́то го́род.",
+     "taskEn": "Talk about where you live and what kind of town it is.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Где вы живёте?",
+       "en": "Where do you live?"
+      },
+      {
+       "text": "Како́й э́то го́род: большо́й и́ли ма́ленький, ста́рый и́ли но́вый?",
+       "en": "What kind of town is it: big or small, old or new?"
+      },
+      {
+       "text": "Что есть в це́нтре?",
+       "en": "What is there in the centre?"
+      },
+      {
+       "text": "Куда́ вы лю́бите ходи́ть?",
+       "en": "Where do you like to go?"
+      },
+      {
+       "text": "Что вам нра́вится и что не нра́вится в го́роде?",
+       "en": "What do you like and what don't you like in the town?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Я живу́ в ...",
+       "en": "I live in ..."
+      },
+      {
+       "text": "Э́то ... го́род.",
+       "en": "It is a ... town."
+      },
+      {
+       "text": "В це́нтре есть ...",
+       "en": "In the centre there is/are ..."
+      },
+      {
+       "text": "Я ча́сто хожу́ в ...",
+       "en": "I often go to ..."
+      },
+      {
+       "text": "Мне нра́вится ..., потому́ что ...",
+       "en": "I like ... because ..."
+      }
+     ],
+     "sample": "Я живу́ в Каза́ни. Э́то большо́й, ста́рый и о́чень краси́вый го́род на Во́лге. В це́нтре есть музе́и, па́рки, магази́ны и хоро́шие кафе́. Моя́ кварти́ра не в це́нтре, но ря́дом есть метро́, и на рабо́ту я е́зжу на метро́. Ле́том я ча́сто гуля́ю в па́рке, а зимо́й хожу́ в кино́ и́ли в музе́й. В суббо́ту мы с подру́гой ча́сто сиди́м в кафе́. Мне нра́вится мой го́род, потому́ что здесь интере́сно и лю́ди о́чень до́брые. Но зимо́й здесь о́чень хо́лодно, и э́то я не люблю́.",
+     "sampleEn": "I live in Kazan. It's a big, old and very beautiful city on the Volga. In the centre there are museums, parks, shops and good cafés. My flat is not in the centre, but there is a metro station nearby, and I go to work by metro. In summer I often walk in the park, and in winter I go to the cinema or to a museum. On Saturdays my friend and I often sit in a café. I like my city because it's interesting here and the people are very kind. But in winter it's very cold here, and I don't like that.",
+     "checklist": [
+      "Says where you live and what kind of town it is, with adjectives (*большо́й*, *ста́рый*, *краси́вый*)",
+      "Names at least three places in the town (*В це́нтре есть ...*)",
+      "Says where you like to go and when (*ле́том*, *зимо́й*, *в суббо́ту*)",
+      "Gives an opinion with a reason (*Мне нра́вится ..., потому́ что ...*)",
+      "Uses *в/на* + prepositional for places correctly (*в Каза́ни*, *в па́рке*, *на Во́лге*)"
+     ]
+    },
+    {
+     "id": "ru:a1:s02",
+     "title": "Что вы еди́те?",
+     "task": "Расскажи́те, что вы обы́чно еди́те и пьёте.",
+     "taskEn": "Talk about what you usually eat and drink.",
+     "seconds": 60,
+     "questions": [
+      {
+       "text": "Что вы обы́чно еди́те на за́втрак?",
+       "en": "What do you usually eat for breakfast?"
+      },
+      {
+       "text": "Где и когда́ вы обе́даете?",
+       "en": "Where and when do you have lunch?"
+      },
+      {
+       "text": "Что вы о́чень лю́бите есть и пить?",
+       "en": "What do you really like to eat and drink?"
+      },
+      {
+       "text": "Что вы не еди́те и не пьёте?",
+       "en": "What don't you eat or drink?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "На за́втрак я обы́чно ем ...",
+       "en": "For breakfast I usually eat ..."
+      },
+      {
+       "text": "Обе́даю я ...",
+       "en": "I have lunch ..."
+      },
+      {
+       "text": "Я о́чень люблю́ ...",
+       "en": "I really like ..."
+      },
+      {
+       "text": "Я не ем ... и не пью ...",
+       "en": "I don't eat ... and don't drink ..."
+      }
+     ],
+     "sample": "На за́втрак я обы́чно ем хлеб с сы́ром и яйцо́ и пью ко́фе с молоко́м. Обе́даю я в два часа́ на рабо́те. Я ем суп и́ли сала́т. Ве́чером мы с жено́й у́жинаем до́ма. Я о́чень люблю́ мя́со и карто́шку, а жена́ лю́бит ры́бу. Ещё я люблю́ фру́кты. Я пью мно́го воды́ и ча́я. А пи́во я не пью.",
+     "sampleEn": "For breakfast I usually eat bread with cheese and an egg and drink coffee with milk. I have lunch at two o'clock at work. I eat soup or a salad. In the evening my wife and I have dinner at home. I really like meat and potatoes, and my wife likes fish. I also like fruit. I drink a lot of water and tea. But I don't drink beer.",
+     "checklist": [
+      "Says what you eat and drink for breakfast, lunch and dinner",
+      "Says when and where you have lunch (*в два часа́*, *на рабо́те*)",
+      "Says what you like and don't like (*Я люблю́ ...*, *Я не пью ...*)",
+      "Uses the accusative after *есть*, *пить* and *люби́ть* (*карто́шку*, *ры́бу*)",
+      "Uses the irregular verbs *есть* and *пить* correctly (*ем*, *еди́те*, *пью*)"
+     ]
+    },
+    {
+     "id": "ru:a1:s03",
+     "title": "Моя́ рабо́та",
+     "task": "Расскажи́те, где и кем вы рабо́таете.",
+     "taskEn": "Talk about where you work and what your job is.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Кем вы рабо́таете?",
+       "en": "What is your job?"
+      },
+      {
+       "text": "Где вы рабо́таете?",
+       "en": "Where do you work?"
+      },
+      {
+       "text": "Как вы е́здите на рабо́ту?",
+       "en": "How do you get to work?"
+      },
+      {
+       "text": "Что вы де́лаете на рабо́те?",
+       "en": "What do you do at work?"
+      },
+      {
+       "text": "Вам нра́вится ва́ша рабо́та? Почему́?",
+       "en": "Do you like your job? Why?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Я рабо́таю ...",
+       "en": "I work as ..."
+      },
+      {
+       "text": "Я рабо́таю в ...",
+       "en": "I work in/at ..."
+      },
+      {
+       "text": "На рабо́ту я е́зжу на ...",
+       "en": "I go to work by ..."
+      },
+      {
+       "text": "На рабо́те я ...",
+       "en": "At work I ..."
+      },
+      {
+       "text": "Мне нра́вится моя́ рабо́та, потому́ что ...",
+       "en": "I like my job because ..."
+      }
+     ],
+     "sample": "Я рабо́таю учи́телем. Я рабо́таю в шко́ле в це́нтре го́рода. На рабо́ту я е́зжу на авто́бусе, а когда́ хоро́шая пого́да, хожу́ пешко́м. Пе́рвый уро́к в во́семь часо́в. На уро́ках мы чита́ем, пи́шем и говори́м по-англи́йски. Мои́ ученики́ о́чень хоро́шие. Днём я обе́даю в шко́ле. Мне нра́вится моя́ рабо́та, потому́ что на рабо́те всегда́ интере́сно. Но иногда́ ве́чером я до́лго рабо́таю до́ма, и э́то я не о́чень люблю́.",
+     "sampleEn": "I work as a teacher. I work at a school in the town centre. I go to work by bus, and when the weather is good I walk. The first lesson is at eight o'clock. In the lessons we read, write and speak English. My pupils are very nice. At midday I have lunch at school. I like my job because it is always interesting at work. But sometimes in the evening I work at home for a long time, and I don't like that very much.",
+     "checklist": [
+      "Says what your job is and where you work (*Я рабо́таю учи́телем*, *в шко́ле*)",
+      "Says how you get to work (*на авто́бусе*, *пешко́м*)",
+      "Describes at least two things you do at work",
+      "Gives an opinion with a reason (*потому́ что ...*)",
+      "Uses the instrumental after *рабо́тать* (*врачо́м*, *учи́телем*, *инжене́ром*)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ru:test:a2",
+   "course": "ru",
+   "level": "A2",
+   "grammar": [
+    {
+     "text": "У меня́ в су́мке пять ___.",
+     "en": "I have five apples in my bag.",
+     "options": [
+      "я́блока",
+      "я́блок",
+      "я́блоков",
+      "я́блоки"
+     ],
+     "answer": 1,
+     "explain": "After пять the noun goes into the genitive plural, and я́блоко has the zero ending: я́блок.",
+     "lesson": "ru:g:genitive-plural"
+    },
+    {
+     "text": "Спаси́бо ___ по́мощь!",
+     "en": "Thanks for the help!",
+     "options": [
+      "за",
+      "на",
+      "для",
+      "о"
+     ],
+     "answer": 0,
+     "explain": "You thank someone for something with спаси́бо за + accusative.",
+     "lesson": null
+    },
+    {
+     "text": "По воскресе́ньям я всегда́ звоню́ ___.",
+     "en": "On Sundays I always call my parents.",
+     "options": [
+      "роди́телей",
+      "роди́тели",
+      "роди́телям",
+      "роди́телями"
+     ],
+     "answer": 2,
+     "explain": "Звони́ть takes the dative, and the dative plural ending is -ам/-ям: роди́телям.",
+     "lesson": "ru:g:plural-cases"
+    },
+    {
+     "text": "Вчера́ в па́рке я встре́тил ___.",
+     "en": "Yesterday I met my neighbour in the park.",
+     "options": [
+      "сосе́д",
+      "сосе́да",
+      "сосе́ду",
+      "сосе́дом"
+     ],
+     "answer": 1,
+     "explain": "Встре́тить takes a direct object, and the accusative of an animate masculine noun is the same as its genitive: сосе́да.",
+     "lesson": "ru:g:animate-accusative"
+    },
+    {
+     "text": "Я купи́ла пода́рок ___ сестре́.",
+     "en": "I bought a present for my younger sister.",
+     "options": [
+      "мла́дшая",
+      "мла́дшую",
+      "мла́дшей",
+      "мла́дшего"
+     ],
+     "answer": 2,
+     "explain": "Купи́ть кому́ takes the dative, and the feminine dative adjective ending is -ей, matching сестре́.",
+     "lesson": "ru:g:adjective-declension"
+    },
+    {
+     "text": "Извини́те, вы не ___, где здесь ста́нция метро́?",
+     "en": "Excuse me, do you know where the metro station is around here?",
+     "options": [
+      "зна́ете",
+      "уме́ете",
+      "мо́жете",
+      "понима́ете"
+     ],
+     "answer": 0,
+     "explain": "Знать means to know a fact; уме́ть means 'know how to' and needs an infinitive.",
+     "lesson": null
+    },
+    {
+     "text": "Э́то мой де́душка. Я ча́сто е́зжу к ___ в дере́вню.",
+     "en": "This is my grandfather. I often go to see him in the village.",
+     "options": [
+      "ему́",
+      "нему́",
+      "него́",
+      "его́"
+     ],
+     "answer": 1,
+     "explain": "К takes the dative (ему́), and after a preposition the forms of он add н-: к нему́.",
+     "lesson": "ru:g:personal-pronoun-cases"
+    },
+    {
+     "text": "В про́шлом году́ я начала́ ___ англи́йский язы́к.",
+     "en": "Last year I started learning English.",
+     "options": [
+      "вы́учить",
+      "учу́",
+      "учи́ть",
+      "вы́учила"
+     ],
+     "answer": 2,
+     "explain": "After начина́ть/нача́ть only an imperfective infinitive is possible: начала́ учи́ть.",
+     "lesson": "ru:g:aspect-more"
+    },
+    {
+     "text": "Ле́том мы ___ о́тпуск на мо́ре.",
+     "en": "In summer we spent our holiday at the seaside.",
+     "options": [
+      "сде́лали",
+      "бы́ли",
+      "провели́",
+      "пожи́ли"
+     ],
+     "answer": 2,
+     "explain": "'To spend' time or a holiday is провести́ (вре́мя, о́тпуск, неде́лю), not сде́лать or быть.",
+     "lesson": null
+    },
+    {
+     "text": "Ка́ждый день па́па ___ домо́й в шесть часо́в.",
+     "en": "Every day Dad comes home at six o'clock.",
+     "options": [
+      "придёт",
+      "прихо́дит",
+      "прийти́",
+      "пришёл"
+     ],
+     "answer": 1,
+     "explain": "A repeated action takes the imperfective partner of прийти́: прихо́дит.",
+     "lesson": "ru:g:prefixed-motion"
+    },
+    {
+     "text": "Конце́рт ___ в семь часо́в.",
+     "en": "The concert starts at seven o'clock.",
+     "options": [
+      "начина́ет",
+      "начина́ется",
+      "начина́ть",
+      "начина́ют"
+     ],
+     "answer": 1,
+     "explain": "Without an object 'to start' is начина́ться; начина́ть needs an object (начина́ть рабо́ту).",
+     "lesson": "ru:g:reflexive-verbs"
+    },
+    {
+     "text": "Я пло́хо себя́ ___ и сего́дня не пойду́ на рабо́ту.",
+     "en": "I don't feel well and won't go to work today.",
+     "options": [
+      "ду́маю",
+      "де́лаю",
+      "зна́ю",
+      "чу́вствую"
+     ],
+     "answer": 3,
+     "explain": "How you feel is said with the set phrase чу́вствовать себя́.",
+     "lesson": null
+    },
+    {
+     "text": "Моя́ сестра́ вы́ше ___.",
+     "en": "My sister is taller than me.",
+     "options": [
+      "я",
+      "мне",
+      "меня́",
+      "мной"
+     ],
+     "answer": 2,
+     "explain": "After a comparative without чем, the person compared goes into the genitive: вы́ше меня́.",
+     "lesson": "ru:g:comparison"
+    },
+    {
+     "text": "Ни́на сего́дня не придёт: она́ о́чень ___.",
+     "en": "Nina won't come today: she is very busy.",
+     "options": [
+      "за́нят",
+      "за́нято",
+      "за́няты",
+      "занята́"
+     ],
+     "answer": 3,
+     "explain": "The short adjective agrees with она́, and the feminine form is stressed on the ending: занята́.",
+     "lesson": "ru:g:short-adjectives"
+    },
+    {
+     "text": "Возьми́ зонт, на у́лице идёт ___.",
+     "en": "Take an umbrella, it's raining outside.",
+     "options": [
+      "дождь",
+      "ве́тер",
+      "со́лнце",
+      "пого́да"
+     ],
+     "answer": 0,
+     "explain": "In Russian rain 'goes': идёт дождь (or снег); the wind blows and the sun shines.",
+     "lesson": null
+    },
+    {
+     "text": "Э́то мой друг, ___ я вчера́ звони́л.",
+     "en": "This is my friend whom I called yesterday.",
+     "options": [
+      "кото́рому",
+      "кото́рый",
+      "кото́рого",
+      "кото́рым"
+     ],
+     "answer": 0,
+     "explain": "Кото́рый takes its gender and number from друг but its case from its own clause: звони́ть кому́ → кото́рому.",
+     "lesson": "ru:g:kotoryj"
+    },
+    {
+     "text": "В на́шем но́вом до́ме де́сять ___.",
+     "en": "Our new building has ten floors.",
+     "options": [
+      "этажа́",
+      "этажи́",
+      "этажо́в",
+      "этаже́й"
+     ],
+     "answer": 3,
+     "explain": "After де́сять comes the genitive plural, and masculine nouns ending in ж, ш, ч, щ take -ей, not -ов: этаже́й.",
+     "lesson": "ru:g:genitive-plural"
+    },
+    {
+     "text": "По́езд ушёл пять мину́т ___.",
+     "en": "The train left five minutes ago.",
+     "options": [
+      "до",
+      "че́рез",
+      "по́сле",
+      "наза́д"
+     ],
+     "answer": 3,
+     "explain": "Наза́д 'ago' comes after the time phrase; че́рез means 'in' and points to the future.",
+     "lesson": "ru:g:time-expressions"
+    },
+    {
+     "text": "Мы с дру́гом ча́сто ___ в те́ннис.",
+     "en": "My friend and I often play tennis.",
+     "options": [
+      "де́лаем",
+      "занима́емся",
+      "игра́ем",
+      "хо́дим"
+     ],
+     "answer": 2,
+     "explain": "A game or sport is played with игра́ть в + accusative.",
+     "lesson": null
+    },
+    {
+     "text": "Е́сли бы у меня́ бы́ло вре́мя, я ___ с ва́ми в кино́.",
+     "en": "If I had time, I would go to the cinema with you.",
+     "options": [
+      "пойду́",
+      "пошёл бы",
+      "иду́",
+      "пошёл"
+     ],
+     "answer": 1,
+     "explain": "In an unreal condition both halves use the past tense with бы: е́сли бы ..., я пошёл бы.",
+     "lesson": "ru:g:conditional-chtoby"
+    }
+   ],
+   "reading": [
+    {
+     "id": "ru:a2:r01",
+     "kind": "notice",
+     "title": "Библиоте́ка на Садо́вой у́лице",
+     "paragraphs": [
+      {
+       "text": "Дороги́е друзья́! С пе́рвого ию́ня на́ша библиоте́ка рабо́тает по-но́вому. Со вто́рника по пя́тницу мы откры́ты с 10:00 до 20:00, а по суббо́там — с 10:00 до 16:00. По воскресе́ньям и понеде́льникам библиоте́ка закры́та.",
+       "en": "Dear friends! From the first of June our library has new hours. From Tuesday to Friday we are open from 10:00 to 20:00, and on Saturdays from 10:00 to 16:00. On Sundays and Mondays the library is closed."
+      },
+      {
+       "text": "Ра́ньше кни́ги мо́жно бы́ло брать на две неде́ли, а тепе́рь — на три неде́ли. На второ́м этаже́ тепе́рь есть но́вый зал, в кото́ром мо́жно рабо́тать на компью́терах. Для дете́й у нас есть большо́й зал на пе́рвом этаже́, где мо́жно чита́ть и игра́ть.",
+       "en": "Before, you could borrow books for two weeks, and now for three weeks. On the second floor there is now a new room where you can work on computers. For children we have a big room on the ground floor where they can read and play."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "В како́й день библиоте́ка не рабо́тает?",
+       "en": "On which day is the library not open?",
+       "options": [
+        "в суббо́ту",
+        "в понеде́льник",
+        "в пя́тницу"
+       ],
+       "answer": 1,
+       "explain": "The library is closed on Sundays and Mondays; on Saturday it is open until 16:00 and on Friday until 20:00."
+      },
+      {
+       "question": "На како́е вре́мя тепе́рь мо́жно взять кни́гу?",
+       "en": "For how long can you borrow a book now?",
+       "options": [
+        "на неде́лю",
+        "на две неде́ли",
+        "на три неде́ли"
+       ],
+       "answer": 2,
+       "explain": "Now books can be borrowed for three weeks; two weeks was the old rule."
+      },
+      {
+       "question": "Что нахо́дится на второ́м этаже́?",
+       "en": "What is on the second floor?",
+       "options": [
+        "зал для дете́й",
+        "зал с компью́терами",
+        "кафе́"
+       ],
+       "answer": 1,
+       "explain": "The new room with computers is on the second floor; the children's room is on the ground floor."
+      }
+     ]
+    },
+    {
+     "id": "ru:a2:r02",
+     "kind": "email",
+     "title": "Как прие́хать к нам на да́чу",
+     "paragraphs": [
+      {
+       "text": "Приве́т, Серге́й! Мы с Ле́ной ждём тебя́ в суббо́ту на да́че. Вот как к нам прие́хать.",
+       "en": "Hi, Sergei! Lena and I are expecting you at the dacha on Saturday. Here is how to get to us."
+      },
+      {
+       "text": "На вокза́ле сади́сь на электри́чку в 9:15. Е́хать на́до час. Вы́йди на ста́нции «Берёзки». От ста́нции иди́ пря́мо, пото́м нале́во. Наш дом — тре́тий спра́ва, зелёный, с бе́лыми о́кнами.",
+       "en": "At the station take the 9:15 suburban train. The trip takes an hour. Get off at Beryozki station. From the station go straight on, then turn left. Our house is the third on the right, green, with white windows."
+      },
+      {
+       "text": "Е́сли бу́дет дождь, позвони́ мне, и я тебя́ встре́чу на маши́не. Возьми́ с собо́й тёплую ку́ртку: ве́чером здесь гора́здо холодне́е, чем в го́роде. До суббо́ты! Па́вел",
+       "en": "If it rains, call me and I'll meet you with the car. Bring a warm jacket: in the evening it is much colder here than in the city. See you on Saturday! Pavel"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "да́че",
+       "lemma": "да́ча",
+       "en": "dacha, country house"
+      },
+      {
+       "form": "электри́чку",
+       "lemma": "электри́чка",
+       "en": "suburban train"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Како́й дом у Па́вла и Ле́ны?",
+       "en": "Which house is Pavel and Lena's?",
+       "options": [
+        "тре́тий спра́ва, зелёный",
+        "тре́тий спра́ва, бе́лый",
+        "второ́й спра́ва, зелёный"
+       ],
+       "answer": 0,
+       "explain": "The house is the third on the right and green; only its windows are white."
+      },
+      {
+       "question": "Что сде́лает Па́вел, е́сли бу́дет дождь?",
+       "en": "What will Pavel do if it rains?",
+       "options": [
+        "встре́тит Серге́я на маши́не",
+        "позвони́т Серге́ю",
+        "даст Серге́ю ку́ртку"
+       ],
+       "answer": 0,
+       "explain": "If it rains, Sergei should call Pavel, and Pavel will meet him with the car."
+      },
+      {
+       "question": "Почему́ Серге́ю ну́жно взять ку́ртку?",
+       "en": "Why does Sergei need to bring a jacket?",
+       "options": [
+        "Ве́чером на да́че холодне́е, чем в го́роде.",
+        "В по́езде хо́лодно.",
+        "В суббо́ту бу́дет дождь."
+       ],
+       "answer": 0,
+       "explain": "Pavel writes that in the evening it is much colder at the dacha than in the city; rain is only a possibility."
+      }
+     ]
+    },
+    {
+     "id": "ru:a2:r03",
+     "kind": "message",
+     "title": "Сообще́ние от Ки́ры",
+     "paragraphs": [
+      {
+       "text": "Ната́лья Петро́вна, здра́вствуйте! Э́то Ки́ра с тре́тьего этажа́. Мы с му́жем уезжа́ем в Со́чи на неде́лю, с суббо́ты до сле́дующей суббо́ты. Не могли́ бы вы корми́ть на́шу ко́шку Му́рку?",
+       "en": "Natalya Petrovna, hello! This is Kira from the third floor. My husband and I are going to Sochi for a week, from Saturday to the next Saturday. Could you feed our cat Murka?"
+      },
+      {
+       "text": "Ей ну́жно дава́ть еду́ два ра́за в день: у́тром и ве́чером. Еда́ лежи́т на ку́хне в шкафу́, ря́дом с холоди́льником. Ключ от кварти́ры я вам отда́м за́втра ве́чером.",
+       "en": "She needs to be given food twice a day: in the morning and in the evening. The food is in the kitchen cupboard, next to the fridge. I'll give you the key to the flat tomorrow evening."
+      },
+      {
+       "text": "Е́сли бу́дут вопро́сы, звони́те мне в любо́е вре́мя. Большо́е спаси́бо! Ки́ра",
+       "en": "If you have any questions, call me at any time. Thank you very much! Kira"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "корми́ть",
+       "lemma": "корми́ть",
+       "en": "to feed"
+      }
+     ],
+     "questions": [
+      {
+       "question": "О чём Ки́ра про́сит Ната́лью Петро́вну?",
+       "en": "What does Kira ask Natalya Petrovna to do?",
+       "options": [
+        "корми́ть ко́шку",
+        "пое́хать с ней в Со́чи",
+        "купи́ть еду́ для ко́шки"
+       ],
+       "answer": 0,
+       "explain": "Kira asks Natalya Petrovna to feed her cat; the food is already in the kitchen."
+      },
+      {
+       "question": "Как до́лго Ки́ра бу́дет в Со́чи?",
+       "en": "How long will Kira be in Sochi?",
+       "options": [
+        "два дня",
+        "неде́лю",
+        "две неде́ли"
+       ],
+       "answer": 1,
+       "explain": "Kira goes away for a week, from Saturday to the next Saturday; 'two' refers to feeding the cat twice a day."
+      },
+      {
+       "question": "Когда́ Ната́лья Петро́вна полу́чит ключ?",
+       "en": "When will Natalya Petrovna get the key?",
+       "options": [
+        "сего́дня ве́чером",
+        "за́втра у́тром",
+        "за́втра ве́чером"
+       ],
+       "answer": 2,
+       "explain": "Kira writes that she will give her the key tomorrow evening."
+      }
+     ]
+    },
+    {
+     "id": "ru:a2:r04",
+     "kind": "notice",
+     "title": "Шко́ла иностра́нных языко́в «Гло́бус»",
+     "paragraphs": [
+      {
+       "text": "Хоти́те говори́ть по-англи́йски лу́чше? Приходи́те к нам! В на́ших гру́ппах то́лько шесть студе́нтов, поэ́тому на уро́ке ка́ждый мно́го говори́т. Все на́ши учителя́ жи́ли в А́нглии и́ли в Аме́рике.",
+       "en": "Do you want to speak English better? Come to us! There are only six students in our groups, so everyone speaks a lot in class. All our teachers have lived in England or in America."
+      },
+      {
+       "text": "Заня́тия прохо́дят два ра́за в неде́лю по вечера́м, а для тех, кто рабо́тает ве́чером, — по суббо́там. Пе́рвый уро́к беспла́тный. Е́сли вы запла́тите за курс до конца́ ма́я, вы полу́чите уче́бник в пода́рок. Мы нахо́димся в це́нтре го́рода, ря́дом с метро́.",
+       "en": "Classes take place twice a week in the evenings, and for those who work in the evening, on Saturdays. The first lesson is free. If you pay for the course before the end of May, you get the textbook as a gift. We are in the city centre, next to the metro."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "беспла́тный",
+       "lemma": "беспла́тный",
+       "en": "free (of charge)"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Ско́лько студе́нтов в гру́ппе?",
+       "en": "How many students are there in a group?",
+       "options": [
+        "два",
+        "пять",
+        "шесть"
+       ],
+       "answer": 2,
+       "explain": "The advert says there are only six students in a group; 'two' is the number of classes a week."
+      },
+      {
+       "question": "Когда́ занима́ются лю́ди, кото́рые рабо́тают ве́чером?",
+       "en": "When do people who work in the evening have classes?",
+       "options": [
+        "по суббо́там",
+        "по вечера́м",
+        "по утра́м"
+       ],
+       "answer": 0,
+       "explain": "Classes are in the evenings, but for those who work in the evening they are on Saturdays."
+      },
+      {
+       "question": "Что полу́чит студе́нт, е́сли запла́тит за курс до конца́ ма́я?",
+       "en": "What will a student get if they pay for the course before the end of May?",
+       "options": [
+        "уче́бник",
+        "пе́рвый уро́к",
+        "ме́сто в гру́ппе"
+       ],
+       "answer": 0,
+       "explain": "Paying before the end of May gives you the textbook as a gift; the first lesson is free for everyone."
+      }
+     ]
+    },
+    {
+     "id": "ru:a2:r05",
+     "kind": "article",
+     "title": "Велосипе́д в большо́м го́роде",
+     "paragraphs": [
+      {
+       "text": "Ещё де́сять лет наза́д в Москве́ бы́ло ма́ло люде́й на велосипе́дах. Сейча́с их гора́здо бо́льше. В го́роде тепе́рь есть доро́ги для велосипе́дов, а на ра́зных у́лицах мо́жно взять велосипе́д на час и́ли на це́лый день.",
+       "en": "Only ten years ago there were few people on bicycles in Moscow. Now there are many more. The city now has lanes for bicycles, and on various streets you can rent a bicycle for an hour or for a whole day."
+      },
+      {
+       "text": "Мно́гие лю́ди е́здят на велосипе́де на рабо́ту. «Так быстре́е, чем на авто́бусе, и деше́вле, чем на такси́», — говори́т Андре́й, кото́рый рабо́тает в ба́нке.",
+       "en": "Many people ride a bicycle to work. \"It's faster than by bus and cheaper than by taxi,\" says Andrei, who works at a bank."
+      },
+      {
+       "text": "Но зимо́й люде́й на велосипе́дах ма́ло: на доро́гах лежи́т снег, и е́здить опа́сно. Поэ́тому с ноября́ до апре́ля велосипе́д мо́жно взять то́лько в не́скольких па́рках.",
+       "en": "But in winter few people ride bicycles: there is snow on the roads, and riding is dangerous. So from November to April you can rent a bicycle only in a few parks."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Что измени́лось за де́сять лет?",
+       "en": "What has changed in ten years?",
+       "options": [
+        "Люде́й на велосипе́дах ста́ло бо́льше.",
+        "Велосипе́ды ста́ли деше́вле.",
+        "Такси́ ста́ло деше́вле."
+       ],
+       "answer": 0,
+       "explain": "Ten years ago there were few people on bicycles in Moscow; now there are many more."
+      },
+      {
+       "question": "Почему́ Андре́й е́здит на рабо́ту на велосипе́де?",
+       "en": "Why does Andrei ride to work by bicycle?",
+       "options": [
+        "Так быстре́е и деше́вле.",
+        "У него́ нет маши́ны.",
+        "Э́то поле́зно для здоро́вья."
+       ],
+       "answer": 0,
+       "explain": "Andrei says it is faster than the bus and cheaper than a taxi."
+      },
+      {
+       "question": "Где мо́жно взять велосипе́д зимо́й?",
+       "en": "Where can you rent a bicycle in winter?",
+       "options": [
+        "на любо́й у́лице",
+        "то́лько в не́скольких па́рках",
+        "в ба́нке"
+       ],
+       "answer": 1,
+       "explain": "From November to April bicycles can be rented only in a few parks."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ru:a2:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Внима́ние! Сего́дня в на́шем магази́не все кни́ги для дете́й сто́ят деше́вле.",
+       "en": "Attention! Today all children's books in our shop are cheaper."
+      },
+      {
+       "speaker": "A",
+       "text": "Ра́ньше кни́га сто́ила сто пятьдеся́т рубле́й, а сего́дня — то́лько сто.",
+       "en": "Before, a book cost a hundred and fifty roubles, and today only a hundred."
+      }
+     ],
+     "question": "Ско́лько сего́дня сто́ит кни́га для дете́й?",
+     "en": "How much does a children's book cost today?",
+     "options": [
+      "пятьдеся́т рубле́й",
+      "сто рубле́й",
+      "сто пятьдеся́т рубле́й"
+     ],
+     "answer": 1,
+     "explain": "Today a children's book costs only a hundred roubles; a hundred and fifty was the old price, and fifty is the difference."
+    },
+    {
+     "id": "ru:a2:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ми́ша, приве́т, э́то О́ля.",
+       "en": "Misha, hi, it's Olya."
+      },
+      {
+       "speaker": "A",
+       "text": "За́втра на́ша встре́ча бу́дет не в де́вять часо́в, а в де́сять.",
+       "en": "Tomorrow our meeting will be not at nine but at ten."
+      },
+      {
+       "speaker": "A",
+       "text": "И не в моём кабине́те, а в большо́м за́ле на второ́м этаже́.",
+       "en": "And not in my office but in the big hall on the second floor."
+      },
+      {
+       "speaker": "A",
+       "text": "Не забу́дь взять свой компью́тер!",
+       "en": "Don't forget to bring your computer!"
+      }
+     ],
+     "question": "Во ско́лько за́втра встре́ча?",
+     "en": "At what time is the meeting tomorrow?",
+     "options": [
+      "в во́семь часо́в",
+      "в де́вять часо́в",
+      "в де́сять часо́в"
+     ],
+     "answer": 2,
+     "explain": "Olya says the meeting will be not at nine but at ten."
+    },
+    {
+     "id": "ru:a2:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Здра́вствуйте! Я хочу́ отпра́вить э́то письмо́ в Герма́нию. Как до́лго оно́ идёт?",
+       "en": "Hello! I want to send this letter to Germany. How long does it take?"
+      },
+      {
+       "speaker": "B",
+       "text": "Обы́чно две неде́ли. Но е́сли вы запла́тите бо́льше, письмо́ бу́дет там че́рез пять дней.",
+       "en": "Usually two weeks. But if you pay more, the letter will be there in five days."
+      },
+      {
+       "speaker": "A",
+       "text": "Хорошо́, я заплачу́. Мне ну́жно, что́бы письмо́ бы́ло там как мо́жно быстре́е.",
+       "en": "Fine, I'll pay. I need the letter to be there as quickly as possible."
+      }
+     ],
+     "question": "Когда́ письмо́ бу́дет в Герма́нии?",
+     "en": "When will the letter be in Germany?",
+     "options": [
+      "че́рез пять дней",
+      "че́рез неде́лю",
+      "че́рез две неде́ли"
+     ],
+     "answer": 0,
+     "explain": "The customer pays more, so the letter will arrive in five days instead of the usual two weeks."
+    },
+    {
+     "id": "ru:a2:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Пойдём в суббо́ту в кино́?",
+       "en": "Shall we go to the cinema on Saturday?"
+      },
+      {
+       "speaker": "B",
+       "text": "Дава́й лу́чше в теа́тр. Биле́ты там доро́же, но в теа́тре гора́здо интере́снее.",
+       "en": "Let's go to the theatre instead. The tickets there are more expensive, but the theatre is much more interesting."
+      },
+      {
+       "speaker": "A",
+       "text": "Хорошо́. А по́сле теа́тра мо́жно пойти́ в кафе́.",
+       "en": "All right. And after the theatre we can go to a café."
+      }
+     ],
+     "question": "Куда́ они́ пойду́т в суббо́ту снача́ла?",
+     "en": "Where will they go first on Saturday?",
+     "options": [
+      "в кино́",
+      "в теа́тр",
+      "в кафе́"
+     ],
+     "answer": 1,
+     "explain": "They choose the theatre instead of the cinema and will go to a café only after the theatre."
+    },
+    {
+     "id": "ru:a2:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Извини́те, где здесь по́чта?",
+       "en": "Excuse me, where is the post office here?"
+      },
+      {
+       "speaker": "B",
+       "text": "Иди́те пря́мо. Снача́ла бу́дет апте́ка, пото́м банк, а по́сле ба́нка — по́чта.",
+       "en": "Go straight on. First there is a chemist's, then a bank, and after the bank the post office."
+      },
+      {
+       "speaker": "A",
+       "text": "Спаси́бо! А э́то далеко́?",
+       "en": "Thank you! Is it far?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, пять мину́т пешко́м.",
+       "en": "No, five minutes on foot."
+      }
+     ],
+     "question": "Где по́чта?",
+     "en": "Where is the post office?",
+     "options": [
+      "пе́ред апте́кой",
+      "ме́жду апте́кой и ба́нком",
+      "по́сле ба́нка"
+     ],
+     "answer": 2,
+     "explain": "The order is chemist's, then bank, and the post office comes after the bank."
+    },
+    {
+     "id": "ru:a2:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "До́брый день! Я хочу́ заказа́ть сто́лик на суббо́ту, на семь часо́в.",
+       "en": "Good afternoon! I'd like to book a table for Saturday, for seven o'clock."
+      },
+      {
+       "speaker": "B",
+       "text": "Извини́те, на семь все места́ уже́ за́няты. Есть свобо́дный сто́лик на во́семь.",
+       "en": "Sorry, for seven all the places are already taken. There is a free table for eight."
+      },
+      {
+       "speaker": "A",
+       "text": "Хорошо́, на во́семь. Нас бу́дет четы́ре челове́ка.",
+       "en": "All right, for eight. There will be four of us."
+      }
+     ],
+     "question": "На како́е вре́мя заказа́ли сто́лик?",
+     "en": "For what time was the table booked?",
+     "options": [
+      "на семь часо́в",
+      "на во́семь часо́в",
+      "на четы́ре часа́"
+     ],
+     "answer": 1,
+     "explain": "At seven all tables are taken, so the table is booked for eight; four is the number of people."
+    },
+    {
+     "id": "ru:a2:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Сего́дня в Москве́ хо́лодно, то́лько пять гра́дусов.",
+       "en": "Today it is cold in Moscow, only five degrees."
+      },
+      {
+       "speaker": "A",
+       "text": "За́втра бу́дет тепле́е — де́сять гра́дусов, но ве́чером пойдёт дождь.",
+       "en": "Tomorrow it will be warmer, ten degrees, but in the evening it will rain."
+      },
+      {
+       "speaker": "A",
+       "text": "В сре́ду опя́ть бу́дет холодне́е — то́лько три гра́дуса.",
+       "en": "On Wednesday it will be colder again, only three degrees."
+      }
+     ],
+     "question": "Ско́лько гра́дусов бу́дет за́втра?",
+     "en": "How many degrees will it be tomorrow?",
+     "options": [
+      "три",
+      "пять",
+      "де́сять"
+     ],
+     "answer": 2,
+     "explain": "Tomorrow it will be warmer, ten degrees; five is today and three is Wednesday."
+    },
+    {
+     "id": "ru:a2:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ко́ля, ты ча́сто хо́дишь в бассе́йн?",
+       "en": "Kolya, do you often go to the swimming pool?"
+      },
+      {
+       "speaker": "B",
+       "text": "Ра́ньше ходи́л три ра́за в неде́лю. А тепе́рь у меня́ мно́го рабо́ты, поэ́тому хожу́ то́лько по суббо́там.",
+       "en": "I used to go three times a week. But now I have a lot of work, so I only go on Saturdays."
+      },
+      {
+       "speaker": "A",
+       "text": "А я хожу́ по воскресе́ньям. Пойдём в воскресе́нье вме́сте!",
+       "en": "And I go on Sundays. Let's go together on Sunday!"
+      }
+     ],
+     "question": "Как ча́сто Ко́ля тепе́рь хо́дит в бассе́йн?",
+     "en": "How often does Kolya go to the pool now?",
+     "options": [
+      "три ра́за в неде́лю",
+      "по суббо́там",
+      "по воскресе́ньям"
+     ],
+     "answer": 1,
+     "explain": "Kolya used to go three times a week; now he goes only on Saturdays. Sundays is when the other speaker goes."
+    },
+    {
+     "id": "ru:a2:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Здра́вствуйте, А́нна Серге́евна! Э́то О́льга Ива́новна, учи́тельница Ди́мы.",
+       "en": "Hello, Anna Sergeyevna! This is Olga Ivanovna, Dima's teacher."
+      },
+      {
+       "speaker": "A",
+       "text": "За́втра наш класс идёт в музе́й.",
+       "en": "Tomorrow our class is going to the museum."
+      },
+      {
+       "speaker": "A",
+       "text": "Да́йте, пожа́луйста, Ди́ме с собо́й обе́д и во́ду.",
+       "en": "Please give Dima a lunch and water to take with him."
+      },
+      {
+       "speaker": "A",
+       "text": "Де́ньги на биле́ты не нужны́: шко́ла уже́ заплати́ла.",
+       "en": "Money for the tickets is not needed: the school has already paid."
+      }
+     ],
+     "question": "Что Ди́ма до́лжен взять с собо́й?",
+     "en": "What does Dima have to take with him?",
+     "options": [
+      "обе́д и во́ду",
+      "де́ньги на биле́т",
+      "тёплую ку́ртку"
+     ],
+     "answer": 0,
+     "explain": "The teacher asks for a lunch and water; money for tickets is not needed because the school has paid."
+    },
+    {
+     "id": "ru:a2:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Дава́й встре́тимся в шесть у метро́.",
+       "en": "Let's meet at six by the metro."
+      },
+      {
+       "speaker": "B",
+       "text": "У метро́ всегда́ о́чень мно́го люде́й. Дава́й лу́чше в кафе́ ря́дом с па́рком.",
+       "en": "There are always a lot of people by the metro. Let's meet at the café next to the park instead."
+      },
+      {
+       "speaker": "A",
+       "text": "Хорошо́, в кафе́. До ве́чера!",
+       "en": "All right, at the café. See you tonight!"
+      }
+     ],
+     "question": "Где они́ встре́тятся?",
+     "en": "Where will they meet?",
+     "options": [
+      "у метро́",
+      "в кафе́",
+      "в па́рке"
+     ],
+     "answer": 1,
+     "explain": "The metro is too crowded, so they agree to meet at the café next to the park."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ru:a2:w01",
+     "title": "Пла́ны меня́ются",
+     "task": "Вы договори́лись встре́титься с подру́гой в суббо́ту, но не мо́жете. Напиши́те ей сообще́ние. Напиши́те, почему́ вы не мо́жете встре́титься, предложи́те друго́й день и вре́мя и что вы бу́дете де́лать.",
+     "taskEn": "You agreed to meet a friend on Saturday, but you can't. Write her a message. Say why you can't meet, suggest another day and time and what you will do.",
+     "minWords": 50,
+     "maxWords": 90,
+     "minutes": 15,
+     "sample": "Приве́т, Ка́тя! Извини́, но в суббо́ту я не смогу́ пойти́ с тобо́й в музе́й. В пя́тницу ко мне вдруг приезжа́ют роди́тели из Яросла́вля, и я обеща́ла показа́ть им го́род. Они́ бу́дут у меня́ с пя́тницы до воскресе́нья. Мо́жет быть, встре́тимся в сле́дующий вто́рник? По́сле рабо́ты я свобо́дна. Мы могли́ бы пойти́ в музе́й в шесть часо́в, а пото́м поу́жинать в кафе́. Напиши́, когда́ тебе́ удо́бно. Ещё раз извини́! Пока́, Ве́ра",
+     "sampleEn": "Hi Katya! Sorry, but on Saturday I won't be able to go to the museum with you. My parents are suddenly coming from Yaroslavl on Friday, and I promised to show them the city. They will stay with me from Friday to Sunday. Maybe we could meet next Tuesday? I'm free after work. We could go to the museum at six o'clock and then have dinner in a café. Write when it suits you. Sorry again! Bye, Vera",
+     "checklist": [
+      "You say that you can't meet on Saturday and explain why.",
+      "You suggest another day and time and say what you could do together.",
+      "You ask your friend to reply and say sorry.",
+      "You start and end the message as you would with a friend (*Приве́т*, your name).",
+      "Time expressions are correct: *с* + genitive … *до* + genitive, *в* + accusative for days (*в сле́дующий вто́рник*).",
+      "You make the suggestion with *бы* (*мы могли́ бы…*) or a perfective future (*встре́тимся*)."
+     ]
+    },
+    {
+     "id": "ru:a2:w02",
+     "title": "Кафе́ для дру́га",
+     "task": "Ваш друг ско́ро прие́дет в ваш го́род. Напиши́те ему́ письмо́ о кафе́, кото́рое вам нра́вится. Напиши́те, где оно́ нахо́дится, почему́ оно́ лу́чше други́х, как туда́ попа́сть и когда́ оно́ рабо́тает.",
+     "taskEn": "Your friend will soon come to your city. Write him a letter about a café you like. Write where it is, why it is better than others, how to get there and when it is open.",
+     "minWords": 70,
+     "maxWords": 120,
+     "minutes": 25,
+     "sample": "Приве́т, Анто́н! Как хорошо́, что ты ско́ро прие́дешь в Екатеринбу́рг! Ты спра́шивал, где у нас мо́жно вку́сно пообе́дать. Я хочу́ рассказа́ть тебе́ о кафе́ «Самова́р», кото́рое нахо́дится в це́нтре, недалеко́ от гла́вной пло́щади. Там гото́вят ру́сскую ку́хню: супы́, блины́, пироги́. Э́то кафе́ деше́вле, чем рестора́ны на гла́вной у́лице, а блины́ там са́мые вку́сные в го́роде! Попа́сть туда́ про́сто: сади́сь на тролле́йбус но́мер пять и выходи́ на остано́вке «Теа́тр». Кафе́ рабо́тает с девяти́ утра́ до десяти́ ве́чера. Лу́чше приходи́ ве́чером, когда́ там игра́ет жива́я му́зыка. Но стол на́до заказа́ть по телефо́ну, потому́ что ве́чером там мно́го люде́й. Прия́тного аппети́та! Ле́на",
+     "sampleEn": "Hi Anton! How good that you are coming to Yekaterinburg soon! You asked where you can have a good lunch here. I want to tell you about the café \"Samovar\", which is in the centre, not far from the main square. They cook Russian food there: soups, pancakes, pies. This café is cheaper than the restaurants on the main street, and its pancakes are the tastiest in the city! It's easy to get there: take trolleybus number five and get off at the stop \"Theatre\". The café is open from nine in the morning to ten in the evening. It's best to come in the evening, when there is live music. But you need to book a table by phone, because in the evening there are a lot of people. Enjoy your meal! Lena",
+     "checklist": [
+      "You name the café and say where it is.",
+      "You explain why you like it and compare it with other places (*деше́вле, чем…*, *са́мый вку́сный*).",
+      "You explain how to get there (transport, stop).",
+      "You give the opening hours and one practical tip.",
+      "*кото́рый* agrees with its noun in gender and number (*кафе́, кото́рое…*).",
+      "You use informal imperatives for your friend (*сади́сь*, *выходи́*, *приходи́*)."
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ru:a2:s01",
+     "title": "Мой обы́чный день",
+     "task": "Расскажи́те о своём обы́чном дне: у́тро, рабо́та и́ли учёба, ве́чер и выходны́е.",
+     "taskEn": "Talk about your usual day: morning, work or studies, evening and weekends.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Во ско́лько вы обы́чно встаёте и что вы де́лаете у́тром?",
+       "en": "What time do you usually get up and what do you do in the morning?"
+      },
+      {
+       "text": "Как вы е́здите на рабо́ту и́ли в университе́т? Ско́лько вре́мени вы е́дете?",
+       "en": "How do you get to work or to university? How long does the journey take?"
+      },
+      {
+       "text": "Чем вы занима́етесь по́сле рабо́ты?",
+       "en": "What do you do after work?"
+      },
+      {
+       "text": "Что вы де́лаете в выходны́е?",
+       "en": "What do you do at the weekend?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Обы́чно я просыпа́юсь в…",
+       "en": "I usually wake up at…"
+      },
+      {
+       "text": "Я выхожу́ из до́ма в… и е́ду на…",
+       "en": "I leave home at… and go by…"
+      },
+      {
+       "text": "До рабо́ты я е́ду…",
+       "en": "It takes me … to get to work."
+      },
+      {
+       "text": "По́сле рабо́ты я…",
+       "en": "After work I…"
+      },
+      {
+       "text": "В выходны́е я встаю́ поздне́е и…",
+       "en": "At the weekend I get up later and…"
+      }
+     ],
+     "sample": "Обы́чно я просыпа́юсь в семь часо́в. Снача́ла я умыва́юсь, одева́юсь и за́втракаю. Я выхожу́ из до́ма в во́семь и е́ду на рабо́ту на метро́. До рабо́ты я е́ду со́рок мину́т. Я рабо́таю с девяти́ до шести́. В обе́д мы с колле́гами хо́дим в кафе́, кото́рое нахо́дится ря́дом с о́фисом. По́сле рабо́ты я иногда́ занима́юсь спо́ртом: два ра́за в неде́лю я бе́гаю в па́рке. До́ма я гото́влю у́жин, разгова́риваю с жено́й и смотрю́ телеви́зор. Спать я ложу́сь в де́сять и́ли немно́го по́зже. В выходны́е я встаю́ поздне́е, ча́сто встреча́юсь с друзья́ми и́ли е́зжу к роди́телям за́ город. Мне нра́вятся выходны́е, потому́ что у́тром мо́жно до́лго спать.",
+     "sampleEn": "I usually wake up at seven o'clock. First I wash, get dressed and have breakfast. I leave home at eight and go to work by metro. It takes me forty minutes to get to work. I work from nine to six. At lunchtime my colleagues and I go to a café which is next to the office. After work I sometimes do sport: twice a week I go running in the park. At home I cook dinner, talk with my wife and watch TV. I go to bed at ten or a little later. At the weekend I get up later, often meet friends or go to my parents' in the countryside. I like weekends, because you can sleep late in the morning.",
+     "checklist": [
+      "You describe the morning, the working day, the evening and the weekend.",
+      "You give times and the length of your journey.",
+      "You use verbs with *-ся* correctly (*просыпа́юсь*, *умыва́юсь*, *занима́юсь*).",
+      "You use the instrumental after *с* (*с колле́гами*, *с друзья́ми*).",
+      "You link your sentences with *снача́ла*, *пото́м*, *по́сле рабо́ты*, *потому́ что*."
+     ]
+    },
+    {
+     "id": "ru:a2:s02",
+     "title": "Поку́пки",
+     "task": "Расскажи́те, где и как вы покупа́ете проду́кты и оде́жду.",
+     "taskEn": "Talk about where and how you buy food and clothes.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Где вы обы́чно покупа́ете проду́кты? Почему́ там?",
+       "en": "Where do you usually buy food? Why there?"
+      },
+      {
+       "text": "Что лу́чше: ры́нок, суперма́ркет и́ли интерне́т? Почему́?",
+       "en": "What is better: the market, the supermarket or the internet? Why?"
+      },
+      {
+       "text": "Как ча́сто вы покупа́ете оде́жду? Вы лю́бите ходи́ть по магази́нам?",
+       "en": "How often do you buy clothes? Do you like going shopping?"
+      },
+      {
+       "text": "Что вы купи́ли неда́вно?",
+       "en": "What did you buy recently?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Обы́чно я покупа́ю проду́кты в…",
+       "en": "I usually buy food at…"
+      },
+      {
+       "text": "На ры́нке проду́кты доро́же, но…",
+       "en": "At the market food is more expensive, but…"
+      },
+      {
+       "text": "По-мо́ему, лу́чше всего́…",
+       "en": "In my opinion, the best thing is…"
+      },
+      {
+       "text": "Я не о́чень люблю́…, потому́ что…",
+       "en": "I don't really like…, because…"
+      },
+      {
+       "text": "Неда́вно я купи́л(а)…",
+       "en": "Recently I bought…"
+      }
+     ],
+     "sample": "Обы́чно я покупа́ю проду́кты в суперма́ркете, кото́рый нахо́дится ря́дом с мои́м до́мом. Там всё есть, и он рабо́тает с восьми́ утра́ до десяти́ ве́чера, поэ́тому мо́жно зайти́ по́сле рабо́ты. Но о́вощи, фру́кты и мя́со я покупа́ю на ры́нке. На ры́нке проду́кты доро́же, чем в суперма́ркете, но они́ всегда́ све́жие и гора́здо вкусне́е. По суббо́там мы с му́жем хо́дим на ры́нок вме́сте. Оде́жду я покупа́ю ре́дко, мо́жет быть, раз в два ме́сяца. Я не о́чень люблю́ ходи́ть по магази́нам, потому́ что э́то до́лго. Поэ́тому я ча́сто покупа́ю оде́жду в интерне́те: так быстре́е и иногда́ деше́вле. Неда́вно я купи́ла в интерне́те тёплый сви́тер на зи́му. Он мне о́чень понра́вился.",
+     "sampleEn": "I usually buy food at the supermarket which is next to my house. They have everything there, and it is open from eight in the morning to ten in the evening, so I can drop in after work. But I buy vegetables, fruit and meat at the market. At the market food is more expensive than at the supermarket, but it is always fresh and much tastier. On Saturdays my husband and I go to the market together. I rarely buy clothes, maybe once every two months. I don't really like going round the shops, because it takes a long time. So I often buy clothes online: it's quicker and sometimes cheaper. Recently I bought a warm jumper for the winter online. I liked it very much.",
+     "checklist": [
+      "You say where you buy food and clothes and why.",
+      "You compare at least two places with a comparative and *чем* (*доро́же, чем…*).",
+      "You say how often you buy clothes (*раз в ме́сяц*, *ре́дко*).",
+      "You tell about one recent purchase with a perfective past (*купи́л(а)*).",
+      "You use the right case after *в* and *на* (*в суперма́ркете*, *на ры́нке*, *в интерне́те*)."
+     ]
+    },
+    {
+     "id": "ru:a2:s03",
+     "title": "Ме́сяц о́тпуска",
+     "task": "У вас есть ме́сяц о́тпуска и де́ньги на пое́здку. Расскажи́те, куда́ бы вы пое́хали и что бы вы там де́лали.",
+     "taskEn": "You have a month of holiday and money for a trip. Talk about where you would go and what you would do there.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Куда́ бы вы пое́хали? Почему́?",
+       "en": "Where would you go? Why?"
+      },
+      {
+       "text": "С кем бы вы пое́хали?",
+       "en": "Who would you go with?"
+      },
+      {
+       "text": "Что бы вы там де́лали?",
+       "en": "What would you do there?"
+      },
+      {
+       "text": "Что ну́жно сде́лать, что́бы пое́хать туда́?",
+       "en": "What do you need to do in order to go there?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Е́сли бы у меня́ был ме́сяц о́тпуска, я бы пое́хал(а)…",
+       "en": "If I had a month of holiday, I would go…"
+      },
+      {
+       "text": "Я давно́ хочу́ уви́деть…",
+       "en": "I have wanted to see… for a long time."
+      },
+      {
+       "text": "Я бы взял(а́) с собо́й…",
+       "en": "I would take… with me."
+      },
+      {
+       "text": "Там мы бы…",
+       "en": "There we would…"
+      },
+      {
+       "text": "Что́бы пое́хать туда́, на́до…",
+       "en": "In order to go there, I need to…"
+      }
+     ],
+     "sample": "Е́сли бы у меня́ был ме́сяц о́тпуска, я бы пое́хал на Алта́й. Я давно́ хочу́ уви́деть э́ти го́ры, потому́ что мой друг был там и говори́т, что э́то са́мое краси́вое ме́сто в Росси́и. Я бы пое́хал туда́ ле́том, в ию́ле, когда́ там тепло́. Я бы взял с собо́й бра́та, потому́ что он то́же лю́бит приро́ду и мно́го хо́дит пешко́м. Снача́ла мы бы пое́хали на по́езде в Барнау́л, а пото́м да́льше на маши́не. Там мы бы гуля́ли в гора́х, пла́вали в о́зере и фотографи́ровали приро́ду. Что́бы пое́хать на ме́сяц, мне на́до поговори́ть с нача́льником. А ещё ну́жно купи́ть биле́ты за три ме́сяца до пое́здки, потому́ что ле́том они́ доро́же.",
+     "sampleEn": "If I had a month of holiday, I would go to the Altai. I have wanted to see these mountains for a long time, because a friend of mine was there and says it is the most beautiful place in Russia. I would go there in summer, in July, when it is warm there. I would take my brother with me, because he also loves nature and walks a lot. First we would go to Barnaul by train, and then on by car. There we would walk in the mountains, swim in the lake and take photos of nature. To go for a month, I need to talk to my boss. And I also need to buy the tickets three months before the trip, because in summer they are more expensive.",
+     "checklist": [
+      "You say where you would go, when, with whom and why.",
+      "You describe at least three things you would do there.",
+      "You use *бы* with the past tense correctly (*я бы пое́хал*, *мы бы гуля́ли*), and *е́сли бы* for the condition.",
+      "You use *что́бы* + infinitive to say what you need to do.",
+      "You use verbs of motion with the right prefix and preposition (*пое́хать на Алта́й*, *пое́хать в Барнау́л*)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ru:test:b1",
+   "course": "ru",
+   "level": "B1",
+   "grammar": [
+    {
+     "text": "Пока́ тебя́ не́ было, тебе́ ___ звони́л, но не сказа́л, как его́ зову́т.",
+     "en": "While you were out, someone called you, but didn't say what his name was.",
+     "options": [
+      "кто́-то",
+      "кто́-нибудь",
+      "никто́"
+     ],
+     "answer": 0,
+     "explain": "A real but unknown person in a past statement takes -то; -нибудь is for questions, requests and the future, and никто́ needs не with the verb.",
+     "lesson": "ru:g:indefinite-negative"
+    },
+    {
+     "text": "Мне ___ рассказа́ть об э́том: все мои́ друзья́ сейча́с в о́тпуске.",
+     "en": "I have no one to tell about it: all my friends are on holiday now.",
+     "options": [
+      "не́кому",
+      "никому́",
+      "кому́-то",
+      "кому́-нибудь"
+     ],
+     "answer": 0,
+     "explain": "\"There is no one to…\" is the stressed не́- pronoun with the dative and an infinitive: не́кому рассказа́ть.",
+     "lesson": "ru:g:indefinite-negative"
+    },
+    {
+     "text": "Вчера́ я ___ ма́му к врачу́, поэ́тому не был на рабо́те.",
+     "en": "Yesterday I took my mother to the doctor, so I wasn't at work.",
+     "options": [
+      "води́л",
+      "вёл",
+      "нёс",
+      "носи́л"
+     ],
+     "answer": 0,
+     "explain": "A completed round trip (there and back) on foot with a person takes the multidirectional води́ть; вести́ describes one trip in one direction in progress.",
+     "lesson": "ru:g:multidirectional"
+    },
+    {
+     "text": "В теа́тре де́ти ___ себя́ о́чень хорошо́, и учи́тельница была́ дово́льна.",
+     "en": "The children behaved very well at the theatre, and the teacher was pleased.",
+     "options": [
+      "вели́",
+      "везли́",
+      "несли́",
+      "води́ли"
+     ],
+     "answer": 0,
+     "explain": "\"To behave\" is the fixed expression вести́ себя́, always with the unidirectional вести́.",
+     "lesson": "ru:g:multidirectional"
+    },
+    {
+     "text": "Же́нщина, ___ ря́дом со мной в самолёте, оказа́лась врачо́м.",
+     "en": "The woman who was sitting next to me on the plane turned out to be a doctor.",
+     "options": [
+      "сиде́вшая",
+      "сиде́вшей",
+      "сиде́вшую",
+      "сиде́вшие"
+     ],
+     "answer": 0,
+     "explain": "The participle agrees with же́нщина, the feminine singular subject in the nominative.",
+     "lesson": "ru:g:participles-active"
+    },
+    {
+     "text": "Мы и́щем сотру́дника, хорошо́ ___ по-англи́йски.",
+     "en": "We are looking for an employee who speaks English well.",
+     "options": [
+      "говоря́щего",
+      "говоря́щий",
+      "говори́вшего",
+      "говоря́щему"
+     ],
+     "answer": 0,
+     "explain": "The present participle agrees with сотру́дника, an animate masculine accusative that looks like the genitive; говори́вшего would mean \"who spoke\" in the past.",
+     "lesson": "ru:g:participles-active"
+    },
+    {
+     "text": "Извини́те, апте́ка сего́дня ___, приходи́те за́втра.",
+     "en": "Sorry, the pharmacy is closed today, come tomorrow.",
+     "options": [
+      "закры́та",
+      "закры́т",
+      "закры́то",
+      "закры́ты"
+     ],
+     "answer": 0,
+     "explain": "The short passive participle agrees with the subject апте́ка, which is feminine singular.",
+     "lesson": "ru:g:participles-passive"
+    },
+    {
+     "text": "Но́вая шко́ла в на́шем райо́не ___ уже́ два го́да.",
+     "en": "The new school in our district has been under construction for two years already.",
+     "options": [
+      "стро́ится",
+      "стро́ит",
+      "стро́ятся",
+      "постро́ила"
+     ],
+     "answer": 0,
+     "explain": "A process done to the subject is expressed with an imperfective verb plus -ся, here singular to agree with шко́ла.",
+     "lesson": "ru:g:participles-passive"
+    },
+    {
+     "text": "___ у́жин, Ната́ша всегда́ слу́шает ра́дио.",
+     "en": "While cooking dinner, Natasha always listens to the radio.",
+     "options": [
+      "Гото́вя",
+      "Гото́вящая",
+      "Гото́вившая",
+      "Гото́вить"
+     ],
+     "answer": 0,
+     "explain": "An action going on at the same time as the main verb, done by the same subject, takes the imperfective gerund in -я.",
+     "lesson": "ru:g:gerunds"
+    },
+    {
+     "text": "___ рабо́ту, Серге́й вы́ключил компью́тер и пошёл домо́й.",
+     "en": "Having finished his work, Sergei switched off the computer and went home.",
+     "options": [
+      "Зако́нчив",
+      "Зака́нчивая",
+      "Зако́нчивший",
+      "Зако́нчить"
+     ],
+     "answer": 0,
+     "explain": "An action completed before the main action takes the perfective gerund in -в.",
+     "lesson": "ru:g:gerunds"
+    },
+    {
+     "text": "Ма́ма спроси́ла, ___ я домо́й к у́жину.",
+     "en": "Mum asked whether I would come home for dinner.",
+     "options": [
+      "приду́ ли",
+      "е́сли приду́",
+      "ли приду́",
+      "что приду́"
+     ],
+     "answer": 0,
+     "explain": "An indirect yes/no question puts the verb first and ли right after it; е́сли cannot mean \"whether\".",
+     "lesson": "ru:g:reported-speech"
+    },
+    {
+     "text": "___ на у́лице был си́льный дождь, мы пошли́ гуля́ть.",
+     "en": "Although there was heavy rain outside, we went for a walk.",
+     "options": [
+      "Хотя́",
+      "Потому́ что",
+      "Поэ́тому",
+      "Так как"
+     ],
+     "answer": 0,
+     "explain": "The clause states something that did not stop the action, so it needs the concession word хотя́.",
+     "lesson": "ru:g:complex-sentences"
+    },
+    {
+     "text": "Мы опозда́ли на по́езд ___ того́, что авто́бус до́лго не приходи́л.",
+     "en": "We missed the train because the bus didn't come for a long time.",
+     "options": [
+      "из-за",
+      "благодаря́",
+      "по́сле",
+      "для"
+     ],
+     "answer": 0,
+     "explain": "A cause with a bad result is из-за того́, что; благодаря́ is for good results and takes the dative (тому́, что).",
+     "lesson": "ru:g:complex-sentences"
+    },
+    {
+     "text": "Мы перее́хали в э́ту кварти́ру в две ты́сячи ___ году́.",
+     "en": "We moved into this flat in two thousand and five.",
+     "options": [
+      "пя́том",
+      "пя́тый",
+      "пяти́",
+      "пя́того"
+     ],
+     "answer": 0,
+     "explain": "\"In a year\" is в + prepositional, and only the last word of the number, the ordinal, changes: в две ты́сячи пя́том году́.",
+     "lesson": "ru:g:numerals-declension"
+    },
+    {
+     "text": "Е́сли у вас есть вопро́сы, ___ к на́шему ме́неджеру.",
+     "en": "If you have any questions, contact our manager.",
+     "options": [
+      "обраща́йтесь",
+      "спра́шивайте",
+      "проси́те",
+      "говори́те"
+     ],
+     "answer": 0,
+     "explain": "\"To turn to someone for help\" is обраща́ться к + dative; the other verbs do not take к.",
+     "lesson": null
+    },
+    {
+     "text": "Ле́на ___ экза́мен по исто́рии с пе́рвого ра́за и о́чень ра́да.",
+     "en": "Lena passed her history exam at the first attempt and is very happy.",
+     "options": [
+      "сдала́",
+      "дала́",
+      "взяла́",
+      "сде́лала"
+     ],
+     "answer": 0,
+     "explain": "\"To pass an exam\" is сдать экза́мен (the imperfective сдава́ть means \"to take\" it).",
+     "lesson": null
+    },
+    {
+     "text": "Я о́чень благода́рен вам ___ по́мощь.",
+     "en": "I am very grateful to you for your help.",
+     "options": [
+      "за",
+      "для",
+      "на",
+      "о"
+     ],
+     "answer": 0,
+     "explain": "\"Grateful for something\" is благода́рен за + accusative.",
+     "lesson": null
+    },
+    {
+     "text": "Мой брат уже́ де́сять лет ___ фотогра́фией.",
+     "en": "My brother has been doing photography for ten years.",
+     "options": [
+      "занима́ется",
+      "интересу́ет",
+      "нра́вится",
+      "лю́бит"
+     ],
+     "answer": 0,
+     "explain": "Only занима́ться takes the instrumental (фотогра́фией) for a hobby you do.",
+     "lesson": null
+    },
+    {
+     "text": "Тебе́ на́до обрати́ть ___ на э́ту оши́бку в до́говоре.",
+     "en": "You need to pay attention to this mistake in the contract.",
+     "options": [
+      "внима́ние",
+      "интере́с",
+      "мне́ние",
+      "смысл"
+     ],
+     "answer": 0,
+     "explain": "\"To pay attention to\" is the fixed phrase обрати́ть внима́ние на + accusative.",
+     "lesson": null
+    },
+    {
+     "text": "По доро́ге домо́й я ___ под си́льный дождь.",
+     "en": "On the way home I got caught in heavy rain.",
+     "options": [
+      "попа́л",
+      "вошёл",
+      "упа́л",
+      "пришёл"
+     ],
+     "answer": 0,
+     "explain": "\"To get caught in the rain\" is the fixed phrase попа́сть под дождь.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "ru:b1:r01",
+     "kind": "notice",
+     "title": "Объявле́ние для жи́телей до́ма",
+     "paragraphs": [
+      {
+       "text": "Уважа́емые жи́тели! С 14 по 18 апре́ля в на́шем до́ме бу́дут меня́ть ста́рые тру́бы. В э́ти дни горя́чей и холо́дной воды́ не бу́дет с 9 до 18 часо́в. Снача́ла рабо́ты бу́дут проводи́ться в пе́рвом подъе́зде, пото́м во второ́м. Про́сим вас откры́ть до́ступ к тру́бам в ва́нной и на ку́хне.",
+       "en": "Dear residents! From 14 to 18 April the old pipes in our building will be replaced. On these days there will be no hot or cold water from 9:00 to 18:00. The work will be carried out first in the first entrance, then in the second. We ask you to give access to the pipes in the bathroom and in the kitchen."
+      },
+      {
+       "text": "Е́сли днём никого́ не бу́дет до́ма, оста́вьте, пожа́луйста, ключи́ сосе́дям и́ли позвони́те нам по телефо́ну 25-40-16. Без ключе́й рабо́чие не смо́гут войти́ в кварти́ру, и рабо́ты в ва́шем подъе́зде бу́дут идти́ на не́сколько дней до́льше.",
+       "en": "If nobody is at home during the day, please leave your keys with your neighbours or call us at 25-40-16. Without keys the workers will not be able to get into the flat, and the work in your entrance will go on for several days longer."
+      },
+      {
+       "text": "Ка́ждый день с 10 до 12 часо́в во дворе́ бу́дет стоя́ть маши́на с чи́стой водо́й. Извини́те за неудо́бства! Компа́ния «Наш дом»",
+       "en": "Every day from 10:00 to 12:00 there will be a truck with clean water in the courtyard. Sorry for the inconvenience! The company \"Our Home\""
+      }
+     ],
+     "glossary": [
+      {
+       "form": "подъе́зде",
+       "lemma": "подъе́зд",
+       "en": "entrance (stairwell of an apartment building)"
+      },
+      {
+       "form": "неудо́бства",
+       "lemma": "неудо́бство",
+       "en": "inconvenience"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Когда́ в до́ме не бу́дет воды́?",
+       "en": "When will there be no water in the building?",
+       "options": [
+        "с девяти́ утра́ до шести́ ве́чера",
+        "с десяти́ утра́ до шести́ ве́чера",
+        "весь день и всю ночь"
+       ],
+       "answer": 0,
+       "explain": "The water is off from 9 to 18 o'clock, that is from nine in the morning to six in the evening; 10 to 12 is when the water truck stands in the courtyard."
+      },
+      {
+       "question": "Что ну́жно сде́лать, е́сли днём никого́ нет до́ма?",
+       "en": "What should you do if nobody is at home during the day?",
+       "options": [
+        "взять во́ду в маши́не во дворе́",
+        "оста́вить ключи́ сосе́дям и́ли позвони́ть в компа́нию",
+        "откры́ть все о́кна"
+       ],
+       "answer": 1,
+       "explain": "The notice asks residents who are out to leave their keys with the neighbours or to call the company."
+      },
+      {
+       "question": "Что бу́дет, е́сли рабо́чие не смо́гут войти́ в кварти́ру?",
+       "en": "What will happen if the workers cannot get into a flat?",
+       "options": [
+        "воды́ не бу́дет це́лый ме́сяц",
+        "рабо́чие приду́т в суббо́ту",
+        "рабо́ты в подъе́зде бу́дут идти́ до́льше"
+       ],
+       "answer": 2,
+       "explain": "Without keys the work in that entrance will go on for several days longer; a whole month and Saturday are not mentioned."
+      }
+     ]
+    },
+    {
+     "id": "ru:b1:r02",
+     "kind": "email",
+     "title": "Пое́здка в Каза́нь",
+     "paragraphs": [
+      {
+       "text": "Здра́вствуй, Па́вел!",
+       "en": "Hello, Pavel!"
+      },
+      {
+       "text": "Вчера́ я разгова́ривала с Андре́ем Ви́кторовичем о на́шей командиро́вке в Каза́нь. Он сказа́л, что пое́хать должны́ дво́е: ты и я. Встре́ча с партнёрами начнётся два́дцать тре́тьего ма́я, но он попроси́л, что́бы мы прие́хали на день ра́ньше и всё подгото́вили.",
+       "en": "Yesterday I talked to Andrei Viktorovich about our business trip to Kazan. He said that two of us have to go: you and I. The meeting with the partners starts on the twenty-third of May, but he asked us to arrive a day earlier and prepare everything."
+      },
+      {
+       "text": "Биле́ты на по́езд и гости́ницу я уже́ заказа́ла. По́езд отправля́ется в 21:40 с Каза́нского вокза́ла. Андре́й Ви́кторович спра́шивал, смо́жешь ли ты взять с собо́й свой компью́тер, потому́ что мой ста́рый и о́чень ме́дленный. Ещё нам ну́жно везти́ коро́бку с образца́ми — она́ тяжёлая, поэ́тому до вокза́ла лу́чше пое́хать на такси́.",
+       "en": "I have already booked the train tickets and the hotel. The train leaves at 21:40 from the Kazansky station. Andrei Viktorovich asked whether you can take your computer with you, because mine is old and very slow. We also have to take a box of samples; it is heavy, so we had better take a taxi to the station."
+      },
+      {
+       "text": "Напиши́, пожа́луйста, получи́л ли ты програ́мму встре́чи, кото́рую я отпра́вила тебе́ в пя́тницу. Ири́на",
+       "en": "Please write and tell me whether you got the programme of the meeting that I sent you on Friday. Irina"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "командиро́вке",
+       "lemma": "командиро́вка",
+       "en": "business trip"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Когда́ Ири́на и Па́вел должны́ прие́хать в Каза́нь?",
+       "en": "When do Irina and Pavel have to arrive in Kazan?",
+       "options": [
+        "два́дцать второ́го ма́я",
+        "два́дцать тре́тьего ма́я",
+        "два́дцать пе́рвого ма́я"
+       ],
+       "answer": 0,
+       "explain": "The meeting starts on 23 May, and the boss asked them to arrive a day earlier, so on 22 May."
+      },
+      {
+       "question": "О чём спра́шивал Андре́й Ви́кторович?",
+       "en": "What did Andrei Viktorovich ask about?",
+       "options": [
+        "купи́л ли Па́вел биле́ты",
+        "получи́л ли Па́вел програ́мму",
+        "мо́жет ли Па́вел взять свой компью́тер"
+       ],
+       "answer": 2,
+       "explain": "The boss asked whether Pavel can bring his computer; the question about the programme is Irina's own."
+      },
+      {
+       "question": "Почему́ до вокза́ла лу́чше пое́хать на такси́?",
+       "en": "Why is it better to take a taxi to the station?",
+       "options": [
+        "потому́ что коро́бка тяжёлая",
+        "потому́ что по́езд ухо́дит по́здно",
+        "потому́ что компью́тер ста́рый"
+       ],
+       "answer": 0,
+       "explain": "Irina writes that the box of samples is heavy, so a taxi is better."
+      }
+     ]
+    },
+    {
+     "id": "ru:b1:r03",
+     "kind": "article",
+     "title": "Шесть дней в по́езде",
+     "paragraphs": [
+      {
+       "text": "По́езд «Росси́я» идёт из Москвы́ во Владивосто́к приме́рно шесть дней. Путь ме́жду э́тими города́ми — бо́льше девяти́ ты́сяч киломе́тров, а ра́зница во вре́мени — семь часо́в.",
+       "en": "The train \"Rossiya\" goes from Moscow to Vladivostok for about six days. The route between these cities is more than nine thousand kilometres, and the time difference is seven hours."
+      },
+      {
+       "text": "Челове́к, давно́ мечта́ющий уви́деть Сиби́рь, ча́сто выбира́ет и́менно э́ту пое́здку. Е́дут не то́лько лю́ди из други́х стран, но и са́ми жи́тели Росси́и. Си́дя у окна́, мо́жно часа́ми смотре́ть на леса́, ре́ки и ма́ленькие дере́вни.",
+       "en": "A person who has long dreamt of seeing Siberia often chooses exactly this trip. Not only people from other countries travel, but also the people of Russia themselves. Sitting by the window, you can look at forests, rivers and small villages for hours."
+      },
+      {
+       "text": "В по́езде есть рестора́н, но мно́гие везу́т еду́ с собо́й. На больши́х ста́нциях по́езд стои́т два́дцать и́ли три́дцать мину́т, и мо́жно купи́ть у ме́стных жи́телей горя́чую карто́шку, ры́бу и пироги́.",
+       "en": "There is a restaurant on the train, but many people bring food with them. At big stations the train stops for twenty or thirty minutes, and you can buy hot potatoes, fish and pies from local people."
+      },
+      {
+       "text": "Тем, кто е́дет в пе́рвый раз, сове́туют брать с собо́й кни́ги и лёгкую оде́жду и не боя́ться разгова́ривать с сосе́дями: за шесть дней в одно́м ваго́не лю́ди ча́сто стано́вятся друзья́ми.",
+       "en": "People travelling for the first time are advised to take books and light clothes and not to be afraid to talk to their neighbours: in six days in one carriage people often become friends."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Ско́лько вре́мени по́езд «Росси́я» идёт из Москвы́ во Владивосто́к?",
+       "en": "How long does the train \"Rossiya\" take from Moscow to Vladivostok?",
+       "options": [
+        "семь часо́в",
+        "о́коло шести́ дней",
+        "семь дней"
+       ],
+       "answer": 1,
+       "explain": "The trip takes about six days; seven hours is the time difference between the two cities."
+      },
+      {
+       "question": "Что мо́жно сде́лать на больши́х ста́нциях?",
+       "en": "What can you do at the big stations?",
+       "options": [
+        "пообе́дать в рестора́не",
+        "сесть на друго́й по́езд",
+        "купи́ть еду́ у ме́стных жи́телей"
+       ],
+       "answer": 2,
+       "explain": "At big stations local people sell potatoes, fish and pies; the restaurant is on the train itself."
+      },
+      {
+       "question": "Что сове́туют тем, кто е́дет в пе́рвый раз?",
+       "en": "What advice is given to people travelling for the first time?",
+       "options": [
+        "разгова́ривать с сосе́дями",
+        "не выходи́ть на ста́нциях",
+        "брать с собо́й мно́го еды́"
+       ],
+       "answer": 0,
+       "explain": "They are advised to take books and light clothes and not to be afraid to talk to their neighbours."
+      }
+     ]
+    },
+    {
+     "id": "ru:b1:r04",
+     "kind": "message",
+     "title": "Сообще́ние от Све́ты",
+     "paragraphs": [
+      {
+       "text": "Приве́т, О́ля! Мы с Ко́лей за́втра уезжа́ем на неде́лю к его́ роди́телям в Тверь. Мо́жно попроси́ть тебя́ о по́мощи? Ключи́ я оста́влю у Мари́ны Петро́вны из со́рок пя́той кварти́ры.",
+       "en": "Hi, Olya! Kolya and I are leaving tomorrow for a week to visit his parents in Tver. Can I ask you for help? I will leave the keys with Marina Petrovna from flat forty-five."
+      },
+      {
+       "text": "Цветы́ ну́жно полива́ть раз в три дня, а коту́ дава́ть еду́ у́тром и ве́чером. Его́ еда́ лежи́т в шкафу́ на ку́хне. Е́сли кот не бу́дет есть, не волну́йся: он всегда́ так де́лает, когда́ нас нет до́ма.",
+       "en": "The flowers need watering once every three days, and the cat needs food in the morning and in the evening. His food is in the cupboard in the kitchen. If the cat does not eat, don't worry: he always does that when we are not at home."
+      },
+      {
+       "text": "И ещё: в сре́ду придёт посы́лка, кото́рую я заказа́ла для ма́мы. Отнеси́ её, пожа́луйста, к себе́, а я заберу́, когда́ верну́сь. Мы вернёмся в сле́дующее воскресе́нье ве́чером. Е́сли что́-нибудь случи́тся, звони́ мне в любо́е вре́мя. Большо́е спаси́бо! Све́та",
+       "en": "And one more thing: on Wednesday a parcel will come that I ordered for my mum. Please take it to your place, and I will pick it up when I am back. We are coming back next Sunday evening. If anything happens, call me at any time. Thank you very much! Sveta"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "полива́ть",
+       "lemma": "полива́ть",
+       "en": "to water (plants)"
+      },
+      {
+       "form": "посы́лка",
+       "lemma": "посы́лка",
+       "en": "parcel"
+      }
+     ],
+     "questions": [
+      {
+       "question": "У кого́ О́ля возьмёт ключи́?",
+       "en": "Who will Olya get the keys from?",
+       "options": [
+        "у Ко́ли",
+        "у Мари́ны Петро́вны",
+        "у ма́мы Све́ты"
+       ],
+       "answer": 1,
+       "explain": "Sveta leaves the keys with Marina Petrovna from flat 45; Kolya is going away with Sveta."
+      },
+      {
+       "question": "Как ча́сто ну́жно полива́ть цветы́?",
+       "en": "How often do the flowers need watering?",
+       "options": [
+        "ка́ждый день",
+        "у́тром и ве́чером",
+        "раз в три дня"
+       ],
+       "answer": 2,
+       "explain": "The flowers need water once every three days; morning and evening is when the cat is fed."
+      },
+      {
+       "question": "Что О́ля должна́ сде́лать, когда́ придёт посы́лка?",
+       "en": "What should Olya do when the parcel comes?",
+       "options": [
+        "взять её к себе́ домо́й",
+        "отнести́ её ма́ме Све́ты",
+        "оста́вить её у Мари́ны Петро́вны"
+       ],
+       "answer": 0,
+       "explain": "Sveta asks Olya to take the parcel to her own place; Sveta will pick it up later."
+      }
+     ]
+    },
+    {
+     "id": "ru:b1:r05",
+     "kind": "story",
+     "title": "Велосипе́д вме́сто маши́ны",
+     "paragraphs": [
+      {
+       "text": "Ната́лья Серге́евна рабо́тает бухга́лтером и живёт в семи́ киломе́трах от о́фиса. Ра́ньше она́ ка́ждый день е́здила на рабо́ту на маши́не, тра́тя на доро́гу со́рок мину́т. Про́шлой весно́й, когда́ её маши́на слома́лась, она́ купи́ла велосипе́д, реши́в, что э́то то́лько на ме́сяц.",
+       "en": "Natalya Sergeyevna works as an accountant and lives seven kilometres from the office. She used to drive to work every day, spending forty minutes on the way. Last spring, when her car broke down, she bought a bicycle, having decided that it was only for a month."
+      },
+      {
+       "text": "Пе́рвая неде́ля была́ тру́дной: ве́чером у неё боле́ли но́ги, и она́ ду́мала, что не вы́держит. Но че́рез ме́сяц она́ поняла́, что е́дет до о́фиса быстре́е, чем на маши́не, — за два́дцать пять мину́т.",
+       "en": "The first week was hard: in the evening her legs hurt, and she thought she would not hold out. But a month later she realised that she gets to the office faster than by car, in twenty-five minutes."
+      },
+      {
+       "text": "Тепе́рь Ната́лья е́здит на велосипе́де с апре́ля по октя́брь. Маши́ну давно́ почини́ли, но она́ стои́т во дворе́ почти́ всё ле́то. Её колле́га И́горь, снача́ла смея́вшийся над ней, тепе́рь спра́шивает, где она́ купи́ла велосипе́д. А зимо́й Ната́лья е́здит на рабо́ту на метро́.",
+       "en": "Now Natalya cycles from April to October. The car was repaired long ago, but it stands in the courtyard almost all summer. Her colleague Igor, who laughed at her at first, now asks where she bought the bicycle. And in winter Natalya goes to work by metro."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Ско́лько вре́мени Ната́лья тепе́рь е́дет на рабо́ту на велосипе́де?",
+       "en": "How long does it take Natalya to get to work by bicycle now?",
+       "options": [
+        "со́рок мину́т",
+        "семь мину́т",
+        "два́дцать пять мину́т"
+       ],
+       "answer": 2,
+       "explain": "By bicycle she needs twenty-five minutes; forty minutes was the trip by car, and seven is the distance in kilometres."
+      },
+      {
+       "question": "Почему́ Ната́лья купи́ла велосипе́д?",
+       "en": "Why did Natalya buy a bicycle?",
+       "options": [
+        "её маши́на слома́лась",
+        "её колле́га то́же е́здит на велосипе́де",
+        "в метро́ мно́го люде́й"
+       ],
+       "answer": 0,
+       "explain": "She bought the bicycle when her car broke down; her colleague Igor did not cycle, he laughed at her at first."
+      },
+      {
+       "question": "Как Ната́лья е́здит на рабо́ту зимо́й?",
+       "en": "How does Natalya get to work in winter?",
+       "options": [
+        "на маши́не",
+        "на метро́",
+        "на велосипе́де"
+       ],
+       "answer": 1,
+       "explain": "She cycles from April to October; in winter she takes the metro, and the car mostly stands in the courtyard."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "ru:b1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Внима́ние! По́езд но́мер сто два́дцать во́семь Москва́ — Яросла́вль отправля́ется не с пе́рвого, а с тре́тьего пути́.",
+       "en": "Attention! Train number one hundred and twenty-eight Moscow–Yaroslavl departs not from track one but from track three."
+      },
+      {
+       "speaker": "A",
+       "text": "По́езд опа́здывает на два́дцать мину́т и отпра́вится в два́дцать часо́в де́сять мину́т.",
+       "en": "The train is twenty minutes late and will depart at twenty ten."
+      }
+     ],
+     "question": "С како́го пути́ отправля́ется по́езд?",
+     "en": "Which track does the train depart from?",
+     "options": [
+      "с тре́тьего",
+      "с пе́рвого",
+      "со второ́го"
+     ],
+     "answer": 0,
+     "explain": "The announcement says the train leaves not from track one but from track three."
+    },
+    {
+     "id": "ru:b1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "До́брый день! Э́то Серге́й Па́влов?",
+       "en": "Good afternoon! Is this Sergei Pavlov?"
+      },
+      {
+       "speaker": "B",
+       "text": "Да, э́то я.",
+       "en": "Yes, speaking."
+      },
+      {
+       "speaker": "A",
+       "text": "Э́то медсестра́ до́ктора Смирно́вой. До́ктор заболе́ла, поэ́тому в четве́рг она́ вас не при́мет. Вы мо́жете прийти́ в пя́тницу у́тром и́ли в понеде́льник в два часа́.",
+       "en": "This is Doctor Smirnova's nurse. The doctor is ill, so she will not see you on Thursday. You can come on Friday morning or on Monday at two o'clock."
+      },
+      {
+       "speaker": "B",
+       "text": "Тогда́ в понеде́льник, пожа́луйста. В пя́тницу у меня́ рабо́та.",
+       "en": "Then on Monday, please. On Friday I have work."
+      }
+     ],
+     "question": "Когда́ Серге́й пойдёт к врачу́?",
+     "en": "When will Sergei go to the doctor?",
+     "options": [
+      "в четве́рг",
+      "в пя́тницу у́тром",
+      "в понеде́льник в два часа́"
+     ],
+     "answer": 2,
+     "explain": "The Thursday appointment is cancelled, and Sergei cannot come on Friday because of work, so he chooses Monday at two."
+    },
+    {
+     "id": "ru:b1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Скажи́те, пожа́луйста, ско́лько сто́ит э́та ку́ртка?",
+       "en": "Excuse me, how much is this jacket?"
+      },
+      {
+       "speaker": "B",
+       "text": "Четы́ре ты́сячи рубле́й. Но сего́дня все ку́ртки на ты́сячу рубле́й деше́вле.",
+       "en": "Four thousand roubles. But today all jackets are a thousand roubles cheaper."
+      },
+      {
+       "speaker": "A",
+       "text": "Зна́чит, три ты́сячи? Хорошо́, беру́.",
+       "en": "So, three thousand? Fine, I'll take it."
+      }
+     ],
+     "question": "Ско́лько сто́ит ку́ртка сего́дня?",
+     "en": "How much does the jacket cost today?",
+     "options": [
+      "три ты́сячи рубле́й",
+      "четы́ре ты́сячи рубле́й",
+      "ты́сячу рубле́й"
+     ],
+     "answer": 0,
+     "explain": "The usual price is four thousand roubles, but today it is a thousand cheaper, so three thousand."
+    },
+    {
+     "id": "ru:b1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ди́ма, ты звони́л Ле́не? Что она́ сказа́ла?",
+       "en": "Dima, did you call Lena? What did she say?"
+      },
+      {
+       "speaker": "B",
+       "text": "Сказа́ла, что не смо́жет прийти́ в суббо́ту, потому́ что е́дет к ба́бушке.",
+       "en": "She said she would not be able to come on Saturday because she is going to her grandmother's."
+      },
+      {
+       "speaker": "B",
+       "text": "И спроси́ла, мо́жем ли мы встре́титься в воскресе́нье.",
+       "en": "And she asked whether we could meet on Sunday."
+      }
+     ],
+     "question": "О чём спроси́ла Ле́на?",
+     "en": "What did Lena ask?",
+     "options": [
+      "мо́жно ли прийти́ с ба́бушкой",
+      "мо́гут ли они́ встре́титься в воскресе́нье",
+      "где они́ встреча́ются в суббо́ту"
+     ],
+     "answer": 1,
+     "explain": "Dima reports Lena's question with ли: whether they can meet on Sunday instead of Saturday."
+    },
+    {
+     "id": "ru:b1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Мне кто́-нибудь звони́л, пока́ я был в магази́не?",
+       "en": "Did anyone call me while I was at the shop?"
+      },
+      {
+       "speaker": "B",
+       "text": "Да, звони́л како́й-то мужчи́на. Он не сказа́л, как его́ зову́т.",
+       "en": "Yes, some man called. He didn't say what his name is."
+      },
+      {
+       "speaker": "B",
+       "text": "Сказа́л то́лько, что позвони́т ещё раз по́сле обе́да.",
+       "en": "He only said that he would call again after lunch."
+      }
+     ],
+     "question": "Что сказа́л мужчи́на?",
+     "en": "What did the man say?",
+     "options": [
+      "как его́ зову́т",
+      "что придёт по́сле обе́да",
+      "что позвони́т по́сле обе́да"
+     ],
+     "answer": 2,
+     "explain": "The man did not give his name; he only said he would call again after lunch."
+    },
+    {
+     "id": "ru:b1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Оле́г, кто за́втра отведёт Ма́шу в шко́лу? У меня́ в во́семь встре́ча.",
+       "en": "Oleg, who will take Masha to school tomorrow? I have a meeting at eight."
+      },
+      {
+       "speaker": "B",
+       "text": "Я то́же не могу́: я у́тром везу́ бра́та в аэропо́рт.",
+       "en": "I can't either: in the morning I'm driving my brother to the airport."
+      },
+      {
+       "speaker": "A",
+       "text": "Тогда́ попро́сим ба́бушку. Она́ всё равно́ у́тром гуля́ет с соба́кой.",
+       "en": "Then we'll ask Grandma. She walks the dog in the morning anyway."
+      }
+     ],
+     "question": "Кто за́втра отведёт Ма́шу в шко́лу?",
+     "en": "Who will take Masha to school tomorrow?",
+     "options": [
+      "Оле́г",
+      "брат Оле́га",
+      "ба́бушка"
+     ],
+     "answer": 2,
+     "explain": "Both parents are busy in the morning, so they will ask Grandma, who walks the dog then anyway."
+    },
+    {
+     "id": "ru:b1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Уважа́емые клие́нты! Обы́чно наш магази́н рабо́тает до десяти́ часо́в ве́чера.",
+       "en": "Dear customers! Our shop is usually open until ten in the evening."
+      },
+      {
+       "speaker": "A",
+       "text": "Но сего́дня, в пра́здник, мы рабо́таем то́лько до восьми́.",
+       "en": "But today, on the holiday, we are only open until eight."
+      },
+      {
+       "speaker": "A",
+       "text": "А за́втра магази́н бу́дет рабо́тать с девяти́ до шести́.",
+       "en": "And tomorrow the shop will be open from nine to six."
+      }
+     ],
+     "question": "До како́го ча́са сего́дня рабо́тает магази́н?",
+     "en": "Until what time is the shop open today?",
+     "options": [
+      "до восьми́",
+      "до шести́",
+      "до десяти́"
+     ],
+     "answer": 0,
+     "explain": "Today, on the holiday, the shop closes at eight; ten is the usual time, and six is tomorrow."
+    },
+    {
+     "id": "ru:b1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ка́тя, приве́т, э́то Ми́ша.",
+       "en": "Katya, hi, it's Misha."
+      },
+      {
+       "speaker": "A",
+       "text": "Прие́хав в аэропо́рт, я узна́л, что мой самолёт опа́здывает на два часа́.",
+       "en": "When I got to the airport, I found out that my plane is two hours late."
+      },
+      {
+       "speaker": "A",
+       "text": "Я до́лжен был лете́ть в три, а тепе́рь лечу́ в пять.",
+       "en": "I was supposed to fly at three, and now I'm flying at five."
+      },
+      {
+       "speaker": "A",
+       "text": "Поэ́тому на встре́чу в шесть я не успе́ю. Проведи́ её, пожа́луйста, без меня́.",
+       "en": "So I won't make it to the meeting at six. Please run it without me."
+      }
+     ],
+     "question": "Во ско́лько тепе́рь лети́т самолёт Ми́ши?",
+     "en": "At what time does Misha's plane leave now?",
+     "options": [
+      "в три часа́",
+      "в пять часо́в",
+      "в шесть часо́в"
+     ],
+     "answer": 1,
+     "explain": "The plane was to leave at three but is two hours late, so it leaves at five; six is the time of the meeting."
+    },
+    {
+     "id": "ru:b1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "До́брый ве́чер! Я хочу́ заказа́ть сто́лик на суббо́ту.",
+       "en": "Good evening! I would like to book a table for Saturday."
+      },
+      {
+       "speaker": "B",
+       "text": "На ско́лько челове́к?",
+       "en": "For how many people?"
+      },
+      {
+       "speaker": "A",
+       "text": "Нас бу́дет тро́е взро́слых и дво́е дете́й.",
+       "en": "There will be three adults and two children."
+      },
+      {
+       "speaker": "B",
+       "text": "Хорошо́. Сто́лик на суббо́ту, в семь часо́в.",
+       "en": "Fine. A table for Saturday, at seven o'clock."
+      }
+     ],
+     "question": "Ско́лько челове́к придёт в рестора́н?",
+     "en": "How many people will come to the restaurant?",
+     "options": [
+      "три челове́ка",
+      "пять челове́к",
+      "семь челове́к"
+     ],
+     "answer": 1,
+     "explain": "Three adults (тро́е) and two children (дво́е) make five people; seven is the time of the booking."
+    },
+    {
+     "id": "ru:b1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ле́на, ну как кварти́ра? Сни́мешь?",
+       "en": "Lena, so how is the flat? Will you rent it?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет. Хотя́ она́ и дешёвая, я её не возьму́.",
+       "en": "No. Although it is cheap, I won't take it."
+      },
+      {
+       "speaker": "A",
+       "text": "Почему́? Далеко́ от рабо́ты?",
+       "en": "Why? Is it far from work?"
+      },
+      {
+       "speaker": "B",
+       "text": "Нет, до рабо́ты де́сять мину́т пешко́м. Но о́кна выхо́дят на большу́ю у́лицу, где всю ночь е́здят маши́ны.",
+       "en": "No, it's ten minutes on foot to work. But the windows face a big street where cars drive all night."
+      }
+     ],
+     "question": "Почему́ Ле́на не возьмёт кварти́ру?",
+     "en": "Why won't Lena take the flat?",
+     "options": [
+      "и́з-за маши́н на у́лице",
+      "она́ дорога́я",
+      "она́ далеко́ от рабо́ты"
+     ],
+     "answer": 0,
+     "explain": "The flat is cheap and close to work; the problem is the cars on the big street all night."
+    }
+   ],
+   "writing": [
+    {
+     "id": "ru:b1:w01",
+     "title": "Письмо́ в шко́лу фотогра́фии",
+     "task": "Вы хоти́те записа́ться на ку́рсы фотогра́фии для взро́слых. Напиши́те письмо́ в шко́лу фотогра́фии. Напиши́те, кто вы и почему́ вас интересу́ют э́ти ку́рсы. Спроси́те, в каки́е дни прохо́дят заня́тия, ско́лько они́ сто́ят и что ну́жно принести́ на пе́рвое заня́тие. Попроси́те отве́тить вам как мо́жно скоре́е.",
+     "taskEn": "You want to sign up for a photography course for adults. Write a letter to the photography school. Write who you are and why the course interests you. Ask on which days the classes take place, how much they cost and what you need to bring to the first class. Ask them to reply as soon as possible.",
+     "minWords": 100,
+     "maxWords": 160,
+     "minutes": 25,
+     "sample": "Здра́вствуйте!\n\nМеня́ зову́т А́нна Соколо́ва, я рабо́таю бухга́лтером в небольшо́й фи́рме. Прочита́в информа́цию на ва́шем са́йте, я узна́ла, что в октябре́ у вас начина́ются ку́рсы фотогра́фии для взро́слых. Я хоте́ла бы на них записа́ться.\n\nЯ уже́ два го́да фотографи́рую, но то́лько для себя́. Когда́ я путеше́ствую, я всегда́ беру́ с собо́й ка́меру, но мне не хвата́ет зна́ний. Поэ́тому я хочу́ учи́ться у тех, кто хорошо́ э́то зна́ет.\n\nУ меня́ есть не́сколько вопро́сов. Скажи́те, пожа́луйста, в каки́е дни и во ско́лько прохо́дят заня́тия? Я рабо́таю до шести́ часо́в, поэ́тому мне подхо́дят то́лько вечера́ и выходны́е. Ско́лько сто́ит ме́сяц заня́тий? Ещё я хоте́ла бы узна́ть, ну́жно ли приноси́ть на пе́рвое заня́тие свою́ ка́меру и́ли мо́жно взять её у вас.\n\nБу́ду благода́рна, е́сли вы отве́тите мне как мо́жно скоре́е.\n\nС уваже́нием,\nА́нна Соколо́ва",
+     "sampleEn": "Hello!\n\nMy name is Anna Sokolova, I work as an accountant in a small firm. Having read the information on your website, I found out that your photography course for adults starts in October. I would like to sign up for it.\n\nI have been taking photos for two years already, but only for myself. When I travel, I always take my camera with me, but I lack knowledge. That is why I want to learn from people who know it well.\n\nI have a few questions. Could you please tell me on which days and at what time the classes take place? I work until six o'clock, so only evenings and weekends suit me. How much does a month of classes cost? I would also like to know whether I need to bring my own camera to the first class or whether I can borrow one from you.\n\nI would be grateful if you could answer me as soon as possible.\n\nKind regards,\nAnna Sokolova",
+     "checklist": [
+      "Opens and closes formally (*Здра́вствуйте!*, *С уваже́нием*) and addresses the school as *вы* throughout",
+      "Says who you are and why the course interests you",
+      "Asks about the days and times, the price and what to bring to the first class",
+      "Asks for a reply politely (*Бу́ду благода́рна, е́сли...*)",
+      "Uses at least one indirect question with *ли* (*ну́жно ли...*)",
+      "Uses a verbal adverb (*прочита́в*) or a linking word such as *поэ́тому*, *когда́*, *е́сли*"
+     ]
+    },
+    {
+     "id": "ru:b1:w02",
+     "title": "Где лу́чше рабо́тать?",
+     "task": "Сейча́с мно́гие лю́ди рабо́тают не в о́фисе, а до́ма. Городско́й журна́л спра́шивает люде́й: где лу́чше рабо́тать — до́ма и́ли в о́фисе? Напиши́те своё мне́ние. Расскажи́те, что хоро́шего и что плохо́го в рабо́те до́ма, расскажи́те о своём о́пыте и́ли об о́пыте знако́мых. В конце́ напиши́те, како́й вариа́нт вы выбира́ете и почему́.",
+     "taskEn": "Nowadays many people work not in the office but at home. A city magazine is asking people: where is it better to work, at home or in the office? Write your opinion. Say what is good and what is bad about working from home, and tell about your own experience or that of people you know. At the end, write which option you choose and why.",
+     "minWords": 120,
+     "maxWords": 180,
+     "minutes": 30,
+     "sample": "В после́дние го́ды всё бо́льше люде́й рабо́тают до́ма. По-мо́ему, у тако́й рабо́ты есть свои́ хоро́шие и плохи́е сто́роны.\n\nВо-пе́рвых, рабо́тая до́ма, челове́к не теря́ет вре́мя на доро́гу. Мой брат, наприме́р, ра́ньше тра́тил на доро́гу в о́фис почти́ два часа́ в день, а тепе́рь он прово́дит э́то вре́мя с семьёй. Во-вторы́х, до́ма ты сам реша́ешь, когда́ отдыха́ть и обе́дать. Мно́гие мои́ знако́мые, рабо́тающие до́ма, говоря́т, что никогда́ не верну́тся в о́фис.\n\nОдна́ко есть и пробле́мы. Хотя́ до́ма никто́ не меша́ет, не все мо́гут рабо́тать без нача́льника ря́дом. Кро́ме того́, челове́к, кото́рый весь день сиди́т оди́н, ча́сто чу́вствует себя́ одино́ким. В о́фисе мо́жно обсуди́ть зада́чу с колле́гами, попроси́ть кого́-нибудь помо́чь и́ли про́сто поговори́ть за ча́шкой ко́фе.\n\nЯ сама́ рабо́таю два дня до́ма и три дня в о́фисе, и мне ка́жется, что э́то лу́чший вариа́нт. Я счита́ю, что компа́нии должны́ дава́ть сотру́дникам возмо́жность выбира́ть, где рабо́тать.",
+     "sampleEn": "In recent years more and more people work from home. In my opinion, this kind of work has its good and bad sides.\n\nFirstly, working at home, a person does not lose time travelling. My brother, for example, used to spend almost two hours a day getting to the office, and now he spends that time with his family. Secondly, at home you decide yourself when to take a break and have lunch. Many of my friends who work from home say that they will never go back to the office.\n\nHowever, there are also problems. Although nobody disturbs you at home, not everyone can work without a boss nearby. Besides, a person who sits alone all day often feels lonely. In the office you can discuss a task with colleagues, ask someone for help or simply chat over a cup of coffee.\n\nI myself work two days at home and three days in the office, and it seems to me that this is the best option. I believe that companies should give their employees the chance to choose where to work.",
+     "checklist": [
+      "States your opinion clearly at the start and at the end",
+      "Names at least two advantages and two disadvantages of working from home",
+      "Gives an example from your own life or from people you know",
+      "Links the ideas with *во-пе́рвых*, *одна́ко*, *хотя́*, *кро́ме того́*",
+      "Uses at least one verbal adverb or participle (*рабо́тая*, *рабо́тающие*)",
+      "Uses *кото́рый* or another complex sentence correctly"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "ru:b1:s01",
+     "title": "Пое́здка, кото́рую я по́мню",
+     "task": "Расскажи́те о пое́здке, кото́рую вы хорошо́ по́мните.",
+     "taskEn": "Talk about a trip that you remember well.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Куда́ и когда́ вы е́здили?",
+       "en": "Where and when did you go?"
+      },
+      {
+       "text": "С кем вы е́здили и на чём вы туда́ е́хали?",
+       "en": "Who did you go with, and how did you travel there?"
+      },
+      {
+       "text": "Что вы там ви́дели и де́лали? Что вам понра́вилось бо́льше всего́?",
+       "en": "What did you see and do there? What did you like most?"
+      },
+      {
+       "text": "Случи́лось ли во вре́мя пое́здки что́-нибудь необы́чное?",
+       "en": "Did anything unusual happen during the trip?"
+      },
+      {
+       "text": "Хоте́ли бы вы пое́хать туда́ ещё раз? Почему́?",
+       "en": "Would you like to go there again? Why?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Я хочу́ рассказа́ть о пое́здке в ...",
+       "en": "I want to tell you about a trip to ..."
+      },
+      {
+       "text": "Не́сколько лет наза́д мы с семьёй ...",
+       "en": "A few years ago my family and I ..."
+      },
+      {
+       "text": "Прие́хав туда́, мы ...",
+       "en": "When we arrived there, we ..."
+      },
+      {
+       "text": "Бо́льше всего́ мне понра́вилось ...",
+       "en": "What I liked most was ..."
+      },
+      {
+       "text": "Е́сли бы у меня́ бы́ло вре́мя, я бы ...",
+       "en": "If I had the time, I would ..."
+      }
+     ],
+     "sample": "Я хочу́ рассказа́ть о пое́здке в Су́здаль. Три го́да наза́д, в ма́е, мы с жено́й и двумя́ детьми́ реши́ли провести́ там выходны́е. Су́здаль нахо́дится недалеко́ от Москвы́, поэ́тому мы пое́хали туда́ на маши́не. Е́хали мы часа́ четы́ре, потому́ что на доро́ге бы́ло мно́го маши́н.\n\nПрие́хав в го́род, мы сра́зу пошли́ гуля́ть. Су́здаль — ма́ленький, ти́хий и о́чень краси́вый го́род. Там мно́го ста́рых церкве́й и домо́в, постро́енных о́чень давно́. Мы бы́ли в музе́е, е́здили на велосипе́дах и обе́дали в ру́сском рестора́не. Бо́льше всего́ мне понра́вился ве́чер на реке́: мы сиде́ли на берегу́, и вокру́г бы́ло о́чень ти́хо.\n\nПра́вда, случи́лось и что́-то необы́чное. В после́дний день пошёл си́льный дождь, а зонта́ у нас не́ было. До гости́ницы мы шли под дождём, но де́ти сказа́ли, что э́то бы́ло о́чень ве́село.\n\nЕ́сли бы у меня́ бы́ло вре́мя, я бы пое́хал туда́ ещё раз, но уже́ зимо́й. Говоря́т, что зимо́й там то́же о́чень краси́во, а люде́й ме́ньше.",
+     "sampleEn": "I want to tell you about a trip to Suzdal. Three years ago, in May, my wife, our two children and I decided to spend the weekend there. Suzdal is not far from Moscow, so we went there by car. The drive took about four hours, because there were a lot of cars on the road.\n\nWhen we arrived in the town, we went for a walk straight away. Suzdal is a small, quiet and very beautiful town. There are many old churches and houses that were built very long ago. We went to a museum, rode bikes and had lunch in a Russian restaurant. What I liked most was an evening by the river: we sat on the bank, and it was very quiet all around.\n\nSomething unusual happened too, though. On the last day it started to rain heavily, and we had no umbrella. We walked back to the hotel in the rain, but the children said it was great fun.\n\nIf I had the time, I would go there again, but in winter. People say it is also very beautiful there in winter, and there are fewer people.",
+     "checklist": [
+      "Says where and when you travelled, who with and how you got there",
+      "Describes at least three things you saw or did, in the past tense with the right aspect",
+      "Tells about one unexpected moment (*что́-то*, *что́-нибудь*)",
+      "Uses a verbal adverb (*прие́хав*) or a participle (*постро́енных*)",
+      "Speaks for about two minutes without long pauses"
+     ]
+    },
+    {
+     "id": "ru:b1:s02",
+     "title": "Кто что де́лает до́ма",
+     "task": "Расскажи́те, кто в ва́шей семье́ что де́лает по до́му.",
+     "taskEn": "Talk about who does what around the house in your family.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Кто у вас гото́вит и убира́ет кварти́ру?",
+       "en": "Who cooks and cleans the flat in your home?"
+      },
+      {
+       "text": "Кто хо́дит в магази́н и кто но́сит тяжёлые су́мки?",
+       "en": "Who goes to the shop and who carries the heavy bags?"
+      },
+      {
+       "text": "Е́сли у вас есть де́ти, кто во́дит их в шко́лу и́ли в де́тский сад?",
+       "en": "If you have children, who takes them to school or to nursery?"
+      },
+      {
+       "text": "Каки́е дела́ вы де́лаете с удово́льствием, а каки́е — нет?",
+       "en": "Which jobs do you do gladly, and which not?"
+      },
+      {
+       "text": "Как вы ду́маете, должны́ ли все в семье́ помога́ть по до́му?",
+       "en": "Do you think everyone in the family should help around the house?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "У нас в семье́ ...",
+       "en": "In our family ..."
+      },
+      {
+       "text": "Обы́чно э́то де́лаю я, потому́ что ...",
+       "en": "I usually do it, because ..."
+      },
+      {
+       "text": "По суббо́там мы ...",
+       "en": "On Saturdays we ..."
+      },
+      {
+       "text": "Мне нра́вится ..., а вот ... я не люблю́.",
+       "en": "I like ..., but I don't like ..."
+      },
+      {
+       "text": "Я счита́ю, что ...",
+       "en": "I believe that ..."
+      }
+     ],
+     "sample": "У нас в семье́ четы́ре челове́ка: я, жена́ и дво́е дете́й. Мы стара́емся де́лать дела́ по до́му вме́сте.\n\nЖена́ рабо́тает бли́же к до́му, поэ́тому у́тром она́ ведёт сы́на в де́тский сад, а ве́чером его́ забира́ю я, возвраща́ясь с рабо́ты. Дочь уже́ хо́дит в шко́лу сама́.\n\nВ магази́н обы́чно хожу́ я. Раз в неде́лю мы е́здим в большо́й суперма́ркет на маши́не и покупа́ем проду́кты на всю неде́лю. Тяжёлые су́мки несу́ я, а де́ти несу́т хлеб и фру́кты.\n\nГото́вит у нас в основно́м жена́, потому́ что она́ де́лает э́то лу́чше всех. Зато́ по выходны́м гото́влю я: обы́чно я де́лаю блины́ и́ли пи́ццу. Кварти́ру мы убира́ем вме́сте в суббо́ту у́тром. Мне нра́вится гото́вить, а вот убира́ть я не люблю́.\n\nЛе́том мы ча́сто е́здим к роди́телям жены́ в дере́вню. Мы везём им проду́кты из го́рода, а обра́тно везём о́вощи и фру́кты из их са́да.\n\nЯ счита́ю, что все в семье́, да́же де́ти, должны́ помога́ть по до́му. Тогда́ никому́ не бу́дет тяжело́.",
+     "sampleEn": "There are four of us in our family: me, my wife and our two children. We try to do the housework together.\n\nMy wife works closer to home, so in the morning she takes our son to nursery, and in the evening I pick him up on my way back from work. Our daughter already goes to school on her own.\n\nI usually go to the shops. Once a week we drive to a big supermarket and buy food for the whole week. I carry the heavy bags, and the children carry the bread and the fruit.\n\nMostly my wife cooks, because she does it better than anyone. But at the weekend I cook: I usually make pancakes or pizza. We clean the flat together on Saturday morning. I like cooking, but I don't like cleaning.\n\nIn summer we often go to my wife's parents in the village. We take them food from the city, and on the way back we bring vegetables and fruit from their garden.\n\nI believe that everyone in the family, even the children, should help around the house. Then it is not too hard for anyone.",
+     "checklist": [
+      "Explains who does the shopping, the cooking and the cleaning in your family",
+      "Uses verbs of carrying and taking correctly (*вести́*, *нести́*, *везти́*, *води́ть*, *носи́ть*)",
+      "Says what you like and don't like doing at home",
+      "Gives your opinion on sharing the housework with a reason",
+      "Speaks for about two minutes without long pauses"
+     ]
+    },
+    {
+     "id": "ru:b1:s03",
+     "title": "Как я учу́ ру́сский язы́к",
+     "task": "Расскажи́те, как вы у́чите ру́сский язы́к, и скажи́те, как, по-ва́шему, лу́чше всего́ учи́ть но́вый язы́к.",
+     "taskEn": "Talk about how you learn Russian and say what, in your opinion, is the best way to learn a new language.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Почему́ вы у́чите ру́сский язы́к?",
+       "en": "Why are you learning Russian?"
+      },
+      {
+       "text": "Как вы занима́етесь: на ку́рсах, с учи́телем и́ли без учи́теля?",
+       "en": "How do you study: on a course, with a teacher or on your own?"
+      },
+      {
+       "text": "Что для вас са́мое тру́дное и что са́мое интере́сное?",
+       "en": "What is the hardest thing for you, and what is the most interesting?"
+      },
+      {
+       "text": "Что вам сове́товали друзья́ и́ли учителя́?",
+       "en": "What advice have your friends or teachers given you?"
+      },
+      {
+       "text": "Как вы ду́маете, ну́жно ли жить в стране́, что́бы хорошо́ вы́учить язы́к?",
+       "en": "Do you think you need to live in the country to learn the language well?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Я учу́ ру́сский, потому́ что ...",
+       "en": "I'm learning Russian because ..."
+      },
+      {
+       "text": "Са́мое тру́дное для меня́ — ...",
+       "en": "The hardest thing for me is ..."
+      },
+      {
+       "text": "Мой учи́тель всегда́ говори́т, что́бы мы ...",
+       "en": "My teacher always tells us to ..."
+      },
+      {
+       "text": "Мне ка́жется, что ...",
+       "en": "It seems to me that ..."
+      },
+      {
+       "text": "Гла́вное — ...",
+       "en": "The main thing is ..."
+      }
+     ],
+     "sample": "Я учу́ ру́сский язы́к уже́ почти́ два го́да. Мой муж из Каза́ни, и я хочу́ говори́ть с его́ роди́телями без перево́дчика.\n\nСнача́ла я занима́лась сама́ по кни́ге, но ско́ро поняла́, что так тру́дно. Тепе́рь я два ра́за в неде́лю хожу́ на ку́рсы, а ещё ка́ждый день занима́юсь в телефо́не мину́т два́дцать.\n\nСа́мое тру́дное для меня́ — фо́рмы слов: в ру́сском языке́ у ка́ждого сло́ва так мно́го форм! А са́мое интере́сное — когда́ я понима́ю пе́сню и́ли фильм без по́мощи.\n\nНа́ша учи́тельница всегда́ говори́т, что́бы мы не боя́лись оши́бок и бо́льше говори́ли. Одна́жды она́ спроси́ла меня́, смотрю́ ли я ру́сские фи́льмы. Я отве́тила, что не смотрю́, потому́ что почти́ ничего́ не понима́ю. Тогда́ она́ сказа́ла, что́бы я начала́ с де́тских фи́льмов. И э́то действи́тельно помогло́!\n\nМне ка́жется, что лу́чше всего́ занима́ться и с учи́телем, и самостоя́тельно. Жить в стране́ о́чень поле́зно, но не обяза́тельно. Гла́вное — занима́ться ка́ждый день, да́же е́сли у тебя́ ма́ло вре́мени.",
+     "sampleEn": "I have been learning Russian for almost two years now. My husband is from Kazan, and I want to talk with his parents without an interpreter.\n\nAt first I studied on my own with a book, but I soon realised that it was hard that way. Now I go to a course twice a week, and I also practise on my phone for about twenty minutes every day.\n\nThe hardest thing for me is the word forms: in Russian every word has so many forms! And the most interesting thing is when I understand a song or a film without help.\n\nOur teacher always tells us not to be afraid of mistakes and to speak more. Once she asked me whether I watch Russian films. I answered that I don't, because I understand almost nothing. Then she told me to start with children's films. And it really helped!\n\nIt seems to me that it is best to study both with a teacher and on your own. Living in the country is very useful, but not necessary. The main thing is to study every day, even if you have little time.",
+     "checklist": [
+      "Explains why and how you learn Russian",
+      "Names what is hardest and what is most interesting for you",
+      "Reports what someone said or asked (*сказа́ла, что...*, *спроси́ла, ... ли...*, *говори́т, что́бы...*)",
+      "Gives your opinion with a reason (*мне ка́жется*, *потому́ что*, *да́же е́сли*)",
+      "Speaks for about two minutes without long pauses"
+     ]
+    }
+   ]
+  }
+ ]
+}

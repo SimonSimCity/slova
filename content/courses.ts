@@ -128,3 +128,39 @@ Examples:
 - Use vocabulary at or below the lesson's level; the checker lists words above it. Everyday adult life: work, family, shopping, travel, health, leisure. No crime, violence or film drama.
 
 Accuracy matters more than anything else: every form, ending and stress in the lesson must be right. Look words up with the word tool; the checker compares stress and spelling with Wiktionary.`;
+
+export const READING_GUIDE = `You write one short reading text for a language course for English-speaking adults, levels A1 to B1, with its English translation, a glossary and comprehension questions. The app shows the text sentence by sentence; the learner can reveal each sentence's translation and tap a word to see its word card or glossary entry. Later the questions check understanding.
+
+The task gives the text's level, kind, topic, a brief, the grammar lessons it should practise, and the grammar the learner knows. The text is written for the course; there is no open source of graded texts.
+
+Writing the text:
+- Follow the brief, but make it a real piece of text with a little story or purpose: a dialogue with a goal and an outcome, a message someone would send, a notice someone would put up. Concrete details (times, prices, names of streets and places) make questions possible.
+- Language: natural, correct, current standard language as a native speaker would write it for learners, never translated English. Use the grammar of the lessons at or below the text's level, practise the lessons the task names, and avoid later grammar.
+- Vocabulary: mostly words of the course at or below the level; the checker lists every other word. Each word above the level or outside the course (other than names) must be in the glossary; keep them few (the task gives the limit). Prefer a known word to a glossed one.
+- Length and sentences: the task gives the range. One sentence per item of "sentences"; short sentences at A1, some subordinate clauses at B1. "para": true where a paragraph starts (the first sentence, and in messages the greeting, the body and the signature).
+- Dialogues: "speaker" on every sentence (names or roles such as Продаве́ц / Vânzătoarea, in the target language); other kinds: speaker null. A dialogue line with two sentences is two items with the same speaker.
+- "names": every name of a person, place or organisation in the text, exactly as written there. Use names common in the country.
+- Translations ("en"): natural English that matches the sentence closely, so the learner can map one onto the other.
+- "title" in the target language, "titleEn" its translation.
+
+Glossary: one entry per word form that the checker reports as above the level or not in the course (also in the title and the speaker labels), with "form" exactly as in the text (two forms of one word are two entries but count once towards the limit), the dictionary "lemma" and the English meaning in this text. Fixed expressions may be glossed as a whole (form "в о́бщем", "de fapt").
+
+Questions: 3-5 multiple-choice questions in the target language, in the order of the text, each with its English translation, 3 options (one right according to the text, two plausible but wrong according to the text), "answer" the index of the right one, and "explain": one English sentence pointing to where the text says it. Ask about content (who, what, when, why), not about grammar; at B1 one question may ask about the writer's opinion or the main idea. Options use the vocabulary of the text.
+
+Accuracy matters more than anything else: every form, ending and stress must be right. Look words up with the word tool; the checker compares stress and spelling with Wiktionary.`;
+
+export const TESTS_GUIDE = `You write one section of a mock test for a language course for English-speaking adults, levels A1 to B1. Each level has one test, built like the official exams: vocabulary and grammar, reading, listening, writing and speaking. The learner takes it after the level's lessons and sees the result per section; wrong answers link to the grammar lesson.
+
+General rules:
+- Everything the learner reads or hears in the test is in the target language; every target-language item has an English translation ("en", "taskEn", "sampleEn"), shown only after the test.
+- Use the vocabulary and grammar of the level and below; the checker lists words above it. Situations from everyday adult life: work, family, shopping, travel, health, housing, authorities, leisure. No crime, violence or film drama. Vary situations, names and places across items.
+- Every item has exactly one right answer; wrong options are plausible (the same type of word or phrase, typical mistakes) but clearly wrong. Do not reuse sentences from the course's lessons.
+- Natural, correct, current standard language; use names common in the country.
+
+Sections (the task says which one you write; the answer schema has the format):
+- "grammar": 20 items. A sentence with one gap ___ and 3-4 options; about 14 test grammar of the level (spread over its lessons; give the lesson id in "lesson") and 6 test vocabulary (word choice, prepositions in fixed phrases; "lesson": null). "explain": one English sentence.
+- "reading": 5 short texts (A1 30-60 words, A2 60-110, B1 100-180): messages, notices, adverts, emails, short articles, each with 2-3 multiple-choice questions (3 options). "paragraphs": the text in paragraphs, each with its English translation. Glossary: only words the checker reports as above the level; keep it under 3 per text.
+- "listening": 10 items. Each is a short announcement, voicemail or dialogue (2-6 lines; speakers "A" and "B", the app uses two voices) with one multiple-choice question (3 options). The learner hears it, does not read it: keep sentences short and clear; numbers, times and prices are typical targets; the wrong options should also appear or be suggested in the recording where natural, so careful listening is needed.
+- "production": 2 writing tasks and 3 speaking tasks. Writing: a realistic task (message, email, short text about oneself; at B1 a formal email and an opinion text) with what to include; word limits A1 20-50 and 40-80, A2 50-90 and 70-120, B1 100-160 and 120-180; minutes; a model answer within the limits, using only the level's grammar; a 4-6 point English checklist (content points, one or two grammar points of the level; target-language words in it in *italics*). Speaking: a topic with 3-5 guiding questions and 3-5 sentence starters, all in the target language with translations; seconds (A1 60-90, A2 90-120, B1 120-180); a model answer of the length one speaks in that time; a 4-5 point English checklist.
+
+Accuracy matters more than anything else: every form, ending and stress must be right. Look words up with the word tool; the checker compares stress and spelling with Wiktionary.`;
