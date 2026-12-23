@@ -1,0 +1,16 @@
+/* Grammar and reading screens. */
+.lesson-status { flex: none; display: grid; place-items: center; min-width: 44px; }
+.lesson-status .done { width: 32px; height: 32px; border-radius: 99px; background: var(--good-soft); color: var(--good); display: grid; place-items: center; }
+.lesson-status .done svg { width: 18px; height: 18px; }
+.lesson-status .new { font-size: 0.74rem; font-weight: 700; color: var(--muted); }
+.kind-icon { width: 36px; height: 36px; border-radius: 10px; background: var(--surface-2); color: var(--muted); display: grid; place-items: center; flex: none; }
+.kind-icon svg { width: 20px; height: 20px; }
+.passage { display: flex; flex-direction: column; gap: 4px; font-size: 1.12rem; line-height: 1.6; }
+.passage .para-gap { height: 10px; }
+.sentence .body { flex: 1; min-width: 0; }
+.sentence .ctl { display: flex; flex: none; }
+.sentence .ctl .icon-btn { width: 32px; height: 32px; }
+.sentence .ctl .icon-btn svg { width: 18px; height: 18px; }
+.hint-chip { display: inline-flex; border-radius: 999px; background: var(--surface-2); padding: 2px 10px; font-size: 0.9rem; color: var(--muted); }
+.practice-text { font-size: 1.3rem; font-weight: 600; line-height: 1.45; text-align: center; }
+.repeat-tag { font-size: 0.74rem; font-weight: 700; color: var(--hard); text-transform: uppercase; letter-spacing: 0.05em; }

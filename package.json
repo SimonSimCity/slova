@@ -7,14 +7,29 @@
     "build:lexicon": "tsx tools/build-lexicon.ts",
     "jobs": "tsx tools/jobs.ts",
     "validate": "tsx tools/validate.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit && tsc --noEmit -p app",
+    "app:data": "tsx tools/build-app-data.ts",
+    "dev": "npm run -s app:data && vite",
+    "build": "npm run -s app:data && vite build",
+    "preview": "vite preview --host"
   },
   "dependencies": {
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ts-fsrs": "^6.0.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0"
   }
 }

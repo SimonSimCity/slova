@@ -7,3 +7,7 @@ content/build/
 scraped/
 # Job files and worker results
 jobs/
+
+# The app build and its generated content
+dist/
+app/public/data/

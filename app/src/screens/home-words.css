@@ -1,0 +1,39 @@
+/* Today, Learn, Words, Word detail and Settings. */
+
+.date-line { margin: -10px 2px 0; color: var(--muted); font-size: 0.92rem; }
+.plan-card { gap: 8px; }
+.plan-card h2 { font-size: 1.35rem; }
+.plan-btn { background: var(--on-accent); color: var(--accent); align-self: flex-start; margin-top: 6px; }
+.plan-btn:hover { background: var(--on-accent); filter: brightness(0.96); }
+button.card.row, button.card.tile-btn { display: flex; align-items: center; gap: 12px; }
+.tile-icon { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; flex: none; background: var(--surface-2); color: var(--muted); }
+.tile-icon.hard { background: var(--hard-soft); color: var(--hard); }
+.tile-icon.lit { background: color-mix(in srgb, #e8590c 16%, transparent); color: #e8590c; }
+.tile-icon.accent { background: var(--accent-soft); color: var(--accent); }
+.tile { display: flex; align-items: center; gap: 12px; }
+
+.wotd { min-height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; }
+.wotd .w { font-size: 1.8rem; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+.wotd .t { font-size: 1.1rem; font-weight: 600; }
+
+.mini-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; }
+.mini-levels > div { display: flex; flex-direction: column; gap: 4px; }
+
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filters select { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 6px 10px; font-size: 0.88rem; max-width: 100%; }
+.filters select.on { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.word-row .w { font-weight: 600; }
+.word-row .star { color: var(--hard); display: inline-flex; }
+
+.progress-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+.progress-grid .l { font-size: 0.8rem; color: var(--muted); }
+.progress-grid .v { font-weight: 650; }
+
+.settings-list > .setting + .setting, .settings-list > * + * { border-top: 1px solid var(--border); }
+.setting .value { min-width: 44px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.mode-checks { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 14px; }
+.mode-checks label { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 0.9rem; cursor: pointer; }
+.mode-checks label.on { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+.mode-checks input { display: none; }
+.danger { color: var(--again); }
+.btn.danger { background: var(--again-soft); color: var(--again); }

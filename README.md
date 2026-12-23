@@ -4,7 +4,27 @@
 
 A vocabulary trainer in the style of Nordlys: one app, two courses (Russian and Romanian), both taught in English, levels A1 to B1, 2,500 words per course.
 
-This repo currently holds the **content pipeline**: word cards, grammar lessons, reading texts and mock tests. The app comes next.
+This repo holds the **app** ("Slova & Cuvinte", an installable web app that works offline) and the **content pipeline** behind it: word cards, grammar lessons, reading texts and mock tests.
+
+## The app
+
+```
+npm run dev       # builds the content bundles (npm run app:data) and starts the app on http://localhost:5173
+npm run build     # production build in dist/: a static site, any host works
+npm run preview   # serves dist/ on the local network
+```
+
+React, Vite and vite-plugin-pwa; the code is in [app/src](app/src). Everything runs in the browser: the course content is loaded from `data/<course>.json` (made from `content/courses/` by [tools/build-app-data.ts](tools/build-app-data.ts)) and cached for offline use, and progress is stored on the device in IndexedDB. There is no account and no server; *Settings → Data* exports and imports a backup file (merge or replace), which is also the way to move progress to another device.
+
+- **Today / Learn:** the day's reviews and new words (default 10 new per day per course, from the current level first), streak, daily goal, word of the day, progress per level. "Keep going" adds 5 more new words.
+- **Study:** scheduling with FSRS ([ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), target retention 90 %). A new word is introduced with its card, then quizzed. The quiz type follows how well the word is known: multiple choice and listening while it is new; flashcards both ways, fill the gap and typing as it settles; typing and word forms once it is mastered. Typed answers ignore stress marks; a missing Romanian article or diacritic, ё written as е, or a one-letter typo count as right with a note; a wrong Romanian article gets its own message. The checker suggests a rating, you choose (keys 1-4, Enter, Space). Words you keep forgetting (4 lapses) can be practised apart without changing their schedule.
+- **Words:** search over all forms and translations, filters by status, level, part of speech and topic; the card with its inflection table, notes and examples.
+- **Grammar:** the lessons, and practice from their exercises plus form drills filled from the word cards' inflection tables; 80 % passes.
+- **Read:** the texts sentence by sentence, read aloud (a second voice for the other speaker in dialogues, slow mode), translation per sentence or for all; tap a word for its glossary entry or word card; a quiz (70 % counts as understood).
+- **Tests:** the mock test per level, any combination of sections, scored at the end with an answer review; writing and speaking are self-assessed against the model answer and checklist.
+- **Statistics, settings:** heatmap, words by status, accuracy, the reviews due in the next 14 days; daily limits, quiz types, flashcard direction, voice and speed, light/dark theme, on-screen Cyrillic keyboard.
+
+Speech uses the device's voices (Web Speech API). If a phone has no Russian or Romanian voice, install one: iOS *Settings → Accessibility → Spoken Content → Voices*, Android *Settings → Text-to-speech*. "Can't listen now" pauses listening tasks for 30 minutes. The font is Noto Sans (bundled), because system fonts misplace the Russian stress marks.
 
 ## How the content is made
 
@@ -91,16 +111,18 @@ npm run jobs -- vocab ru A1 'Я рабо́таю в бухгалте́рии.'  
 - `content/courses/<course>/grammar-syllabus.json` and `grammar.json`: the grammar syllabus and the written lessons.
 - `content/courses/<course>/reading-plan.json`, `texts.json` and `tests.json`: the reading plan, the reading texts and the mock tests.
 - [tools/](tools/): the pipeline. `content/sources/`, `content/build/` and `jobs/` are generated and not in git.
+- [app/](app/): the app; [vite.config.ts](vite.config.ts) builds it, `app/public/data/` and `dist/` are generated.
 
 ## Sources and licences
 
 - Word frequency: [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords), OpenSubtitles 2018 (CC BY-SA 4.0)
 - Inflection, stress, IPA, senses: English Wiktionary via [kaikki.org](https://kaikki.org) / wiktextract (CC BY-SA 4.0)
 - Example sentences marked `tatoeba:<id>`: [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR)
+- App: React, Dexie, ts-fsrs (MIT); Noto Sans (SIL Open Font License)
 
 For personal use.
 
 ## Next steps
 
-1. The app.
+1. Put the app online (a static host with HTTPS, so phones can install it and use it offline).
 2. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.

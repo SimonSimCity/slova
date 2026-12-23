@@ -1,0 +1,26 @@
+/* Extra styles for the test, level and statistics screens. */
+.stacked { display: flex; height: 14px; border-radius: 99px; overflow: hidden; background: var(--surface-3); }
+.stacked > span { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.84rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.timer { font-variant-numeric: tabular-nums; font-weight: 650; color: var(--muted); padding: 0 8px; }
+.checkrow { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; cursor: pointer; }
+.checkrow input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; margin-top: 2px; }
+.mini-bars { display: flex; gap: 4px; align-items: flex-end; height: 22px; }
+.mini-bars span { width: 8px; border-radius: 2px; background: var(--accent); opacity: 0.75; min-height: 2px; }
+.test-text p { margin: 0 0 0.7em; line-height: 1.6; }
+.countdown { font-size: 3rem; font-weight: 750; font-variant-numeric: tabular-nums; text-align: center; letter-spacing: -0.02em; }
+.level-card.current { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
+.review-item { border-left: 3px solid var(--border); padding: 4px 0 4px 12px; }
+.review-item.ok { border-left-color: var(--good); }
+.review-item.bad { border-left-color: var(--again); }
+.section-check { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; }
+.section-check input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; }
+.section-check.off { opacity: 0.5; cursor: default; }
+.option.sel { border-color: var(--accent); background: var(--accent-soft); }
+.option.sel .key { background: var(--accent); color: var(--on-accent); }
+.glossary { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 0.9rem; }
+.glossary dt { font-weight: 600; }
+.glossary dd { margin: 0; color: var(--muted); }
+.heatmap[aria-label] { grid-template-columns: repeat(18, 1fr); }

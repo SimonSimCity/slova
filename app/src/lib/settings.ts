@@ -1,0 +1,105 @@
+// Settings: one object in the kv table, mirrored in memory so every component reads it synchronously.
+
+import { useSyncExternalStore } from "react";
+import { db } from "./db.ts";
+import type { CourseId, Level } from "./content.ts";
+
+export const MODES = ["choice", "flash", "listen", "type", "cloze", "forms"] as const;
+export type Mode = (typeof MODES)[number];
+export const MODE_LABEL: Record<Mode, string> = {
+  choice: "Multiple choice",
+  flash: "Flashcards",
+  listen: "Listening",
+  type: "Typing",
+  cloze: "Fill the gap",
+  forms: "Word forms",
+};
+
+export type CourseSettings = { level: Level; newPerDay: number; reviewsPerDay: number };
+
+export type Settings = {
+  course: CourseId;
+  courses: Record<CourseId, CourseSettings>;
+  dailyGoal: number;
+  retention: number;
+  /** Flashcard direction: target→English, English→target, or both. */
+  direction: "both" | "toEn" | "fromEn";
+  modes: Record<Mode, boolean>;
+  speech: boolean;
+  speechRate: number;
+  /** Voice names chosen per course; null = automatic. */
+  voices: Partial<Record<CourseId, string | null>>;
+  theme: "system" | "light" | "dark";
+  /** Show the on-screen Cyrillic keyboard under Russian answer fields. */
+  cyrillicKeyboard: boolean;
+};
+
+export const DEFAULTS: Settings = {
+  course: "ru",
+  courses: {
+    ru: { level: "A1", newPerDay: 10, reviewsPerDay: 200 },
+    ro: { level: "A1", newPerDay: 10, reviewsPerDay: 200 },
+  },
+  dailyGoal: 20,
+  retention: 0.9,
+  direction: "both",
+  modes: { choice: true, flash: true, listen: true, type: true, cloze: true, forms: true },
+  speech: true,
+  speechRate: 1,
+  voices: {},
+  theme: "system",
+  cyrillicKeyboard: false,
+};
+
+let current: Settings = DEFAULTS;
+const listeners = new Set<() => void>();
+
+export async function initSettings() {
+  const row = await db.kv.get("settings");
+  const saved = (row?.value ?? {}) as Partial<Settings>;
+  current = {
+    ...DEFAULTS,
+    ...saved,
+    courses: { ru: { ...DEFAULTS.courses.ru, ...saved.courses?.ru }, ro: { ...DEFAULTS.courses.ro, ...saved.courses?.ro } },
+    modes: { ...DEFAULTS.modes, ...saved.modes },
+  };
+  applyTheme();
+}
+
+export const getSettings = () => current;
+
+export function updateSettings(patch: Partial<Settings> | ((s: Settings) => Partial<Settings>)) {
+  const p = typeof patch === "function" ? patch(current) : patch;
+  current = { ...current, ...p };
+  applyTheme();
+  listeners.forEach((l) => l());
+  void db.kv.put({ key: "settings", value: current });
+}
+
+export function updateCourseSettings(course: CourseId, patch: Partial<CourseSettings>) {
+  updateSettings((s) => ({ courses: { ...s.courses, [course]: { ...s.courses[course], ...patch } } }));
+}
+
+export function useSettings(): Settings {
+  return useSyncExternalStore(
+    (l) => {
+      listeners.add(l);
+      return () => listeners.delete(l);
+    },
+    () => current,
+  );
+}
+
+function applyTheme() {
+  const root = document.documentElement;
+  if (current.theme === "system") root.removeAttribute("data-theme");
+  else root.setAttribute("data-theme", current.theme);
+  root.dataset.course = current.course;
+}
+
+// ---------- Small persisted values (listening pause, word-of-the-day reveal) ----------
+
+export async function getValue<T>(key: string, fallback: T): Promise<T> {
+  return ((await db.kv.get(key))?.value as T) ?? fallback;
+}
+export const setValue = (key: string, value: unknown) => db.kv.put({ key, value });
