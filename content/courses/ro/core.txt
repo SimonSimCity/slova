@@ -270,3 +270,46 @@ capitală noun
 contabil noun
 programator noun
 manual noun
+
+# Gaps found while writing the reading texts and mock tests (December 2026): numbers of the elementary level
+# (ordinals count as forms of the numbers: al doilea, a treia) and everyday words the texts and tests kept needing.
+# --- A1
+nouă num
+unsprezece num
+doisprezece num
+treisprezece num
+paisprezece num
+cincisprezece num
+șaisprezece num
+șaptesprezece num
+optsprezece num
+nouăsprezece num
+treizeci num
+patruzeci num
+cincizeci num
+șaizeci num
+șaptezeci num
+optzeci num
+nouăzeci num
+mie num
+nimic pron
+român adj
+românește adv
+italian adj
+spaniol adj
+anotimp noun
+colegă noun
+# --- A2
+vânzătoare noun
+turist noun
+mărțișor noun
+librărie noun
+reducere noun
+aplicație noun
+șefă noun
+încălzi verb
+proba verb
+saluta verb
+# --- B1
+pensie noun
+reclamație noun

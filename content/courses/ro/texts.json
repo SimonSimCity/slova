@@ -262,6 +262,9 @@
     "înveți": [
      "ro:învăța:verb"
     ],
+    "italian": [
+     "ro:italian:adj"
+    ],
     "joi": [
      "ro:joi:noun"
     ],
@@ -330,6 +333,9 @@
     ],
     "romană": [
      "ro:roman:noun"
+    ],
+    "română": [
+     "ro:român:adj"
     ],
     "să": [
      "ro:să:conj"
@@ -1354,6 +1360,9 @@
     "în": [
      "ro:în:prep"
     ],
+    "încălziți": [
+     "ro:încălzi:verb"
+    ],
     "la": [
      "ro:la:prep"
     ],
@@ -2221,7 +2230,7 @@
      "ro:mânca:verb"
     ],
     "mie": [
-     "ro:eu:pron"
+     "ro:mie:num"
     ],
     "mine": [
      "ro:eu:pron"
@@ -3767,8 +3776,7 @@
      "ro:nostru:pron"
     ],
     "nouă": [
-     "ro:noi:pron",
-     "ro:nou:adj"
+     "ro:nouă:num"
     ],
     "o": [
      "ro:un:det",
@@ -4636,6 +4644,9 @@
     "despre": [
      "ro:despre:prep"
     ],
+    "doilea": [
+     "ro:doi:num"
+    ],
     "două": [
      "ro:doi:num"
     ],
@@ -4838,6 +4849,9 @@
     ],
     "trecut": [
      "ro:trecut:adj"
+    ],
+    "treilea": [
+     "ro:trei:num"
     ],
     "un": [
      "ro:un:det"
@@ -5854,8 +5868,7 @@
      "ro:noi:pron"
     ],
     "nouă": [
-     "ro:noi:pron",
-     "ro:nou:adj"
+     "ro:nouă:num"
     ],
     "o": [
      "ro:un:det",
@@ -5891,6 +5904,9 @@
     ],
     "să": [
      "ro:să:conj"
+    ],
+    "salutat": [
+     "ro:saluta:verb"
     ],
     "scări": [
      "ro:scară:noun"
@@ -6133,6 +6149,12 @@
     "an": [
      "ro:an:noun"
     ],
+    "anotimp": [
+     "ro:anotimp:noun"
+    ],
+    "anotimpuri": [
+     "ro:anotimp:noun"
+    ],
     "aprilie": [
      "ro:aprilie:noun"
     ],
@@ -6302,6 +6324,9 @@
     ],
     "martie": [
      "ro:martie:noun"
+    ],
+    "mărțișor": [
+     "ro:mărțișor:noun"
     ],
     "merg": [
      "ro:merge:verb"
@@ -6838,6 +6863,12 @@
     ],
     "probă": [
      "ro:probă:noun"
+    ],
+    "probat-o": [
+     "ro:proba:verb"
+    ],
+    "probez": [
+     "ro:proba:verb"
     ],
     "puțin": [
      "ro:puțin:pron"
@@ -7395,6 +7426,9 @@
     "trei": [
      "ro:trei:num"
     ],
+    "treia": [
+     "ro:trei:num"
+    ],
     "trenul": [
      "ro:tren:noun"
     ],
@@ -7694,7 +7728,7 @@
      "ro:coleg:noun"
     ],
     "colegă": [
-     "ro:coleg:noun"
+     "ro:colegă:noun"
     ],
     "colegii": [
      "ro:coleg:noun"
@@ -7908,6 +7942,9 @@
     "seara": [
      "ro:seară:noun"
     ],
+    "șefa": [
+     "ro:șefă:noun"
+    ],
     "sfert": [
      "ro:sfert:noun"
     ],
@@ -7941,6 +7978,9 @@
     ],
     "trimit": [
      "ro:trimite:verb"
+    ],
+    "turiști": [
+     "ro:turist:noun"
     ],
     "un": [
      "ro:un:det"
@@ -8806,6 +8846,9 @@
     "din": [
      "ro:din:prep"
     ],
+    "doua": [
+     "ro:doi:num"
+    ],
     "două": [
      "ro:doi:num"
     ],
@@ -8906,8 +8949,7 @@
      "ro:nou:adj"
     ],
     "nouă": [
-     "ro:noi:pron",
-     "ro:nou:adj"
+     "ro:nouă:num"
     ],
     "nu": [
      "ro:nu:adv"
@@ -8922,6 +8964,9 @@
     ],
     "ore": [
      "ro:oră:noun"
+    ],
+    "patrulea": [
+     "ro:patru:num"
     ],
     "pe": [
      "ro:pe:prep"
@@ -8998,6 +9043,9 @@
     ],
     "trebuie": [
      "ro:trebui:verb"
+    ],
+    "treia": [
+     "ro:trei:num"
     ],
     "trenul": [
      "ro:tren:noun"
@@ -9471,6 +9519,15 @@
     ],
     "martie": [
      "ro:martie:noun"
+    ],
+    "mărțișoare": [
+     "ro:mărțișor:noun"
+    ],
+    "mărțișor": [
+     "ro:mărțișor:noun"
+    ],
+    "mărțișorul": [
+     "ro:mărțișor:noun"
     ],
     "metrou": [
      "ro:metrou:noun"
@@ -10089,6 +10146,9 @@
     "învățat": [
      "ro:învăța:verb"
     ],
+    "italiană": [
+     "ro:italian:adj"
+    ],
     "la": [
      "ro:la:prep"
     ],
@@ -10133,6 +10193,9 @@
      "ro:mai:adv",
      "ro:mai:noun"
     ],
+    "mii": [
+     "ro:mie:num"
+    ],
     "mult": [
      "ro:mult:pron"
     ],
@@ -10173,8 +10236,7 @@
      "ro:nou:adj"
     ],
     "nouă": [
-     "ro:noi:pron",
-     "ro:nou:adj"
+     "ro:nouă:num"
     ],
     "nu": [
      "ro:nu:adv"
@@ -10285,6 +10347,9 @@
     ],
     "trei": [
      "ro:trei:num"
+    ],
+    "turiștilor": [
+     "ro:turist:noun"
     ],
     "un": [
      "ro:un:det"
@@ -12536,6 +12601,9 @@
     "am": [
      "ro:avea:verb"
     ],
+    "aplicația": [
+     "ro:aplicație:noun"
+    ],
     "ar": [
      "ro:iar:adv",
      "ro:iar:conj",
@@ -12753,6 +12821,9 @@
     ],
     "niciodată": [
      "ro:niciodată:adv"
+    ],
+    "nimic": [
+     "ro:nimic:pron"
     ],
     "niște": [
      "ro:un:det"
@@ -13376,8 +13447,7 @@
      "ro:noapte:noun"
     ],
     "nouă": [
-     "ro:noi:pron",
-     "ro:nou:adj"
+     "ro:nouă:num"
     ],
     "nu": [
      "ro:nu:adv"
@@ -15358,6 +15428,9 @@
     ],
     "nimeni": [
      "ro:nimeni:pron"
+    ],
+    "nimic": [
+     "ro:nimic:pron"
     ],
     "nu": [
      "ro:nu:adv"

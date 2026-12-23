@@ -63,6 +63,13 @@ async function build(course: CourseId) {
     if (!dict.has(k)) dict.set(k, new Set());
     dict.get(k)!.add(course === "ru" ? cleanRu(form.toLowerCase()) : form.toLowerCase().normalize("NFC"));
   };
+  // Core words are taken even when Wiktionary marks all their senses unusable: some tags are wrong (nimic "nothing"
+  // is tagged obsolete) and feminine job nouns are listed only as "female equivalent of" the masculine (colegă, șefă).
+  const coreKeys = new Set([...coreWords(course).keys()].map((id) => `${lemmaWord(course, id.split(":")[1])}|${id.split(":")[2]}`));
+  const sensesOf = (e: KEntry, lk: string) => {
+    const usable = usableSenses(e);
+    return usable.length || !coreKeys.has(lk) ? usable : (e.senses ?? []).filter((s) => s.glosses?.length);
+  };
   for await (const line of lines(kaikki)) {
     const e = JSON.parse(line) as KEntry;
     if (e.lang_code !== course) continue;
@@ -75,8 +82,8 @@ async function build(course: CourseId) {
     if (!pos) continue;
     const word = lemmaWord(course, e.word);
     for (const target of referredLemmas(e)) link(word, `${lemmaWord(course, target)}|${pos}`);
-    if (!validHeadword(course, word) || !usableSenses(e).length) continue;
     const lk = `${word}|${pos}`;
+    if (!validHeadword(course, word) || !sensesOf(e, lk).length) continue;
     valid.add(lk);
     link(word, lk);
     for (const f of ownForms(course, e)) if (!f.form.includes(" ")) link(f.form, lk);
@@ -135,12 +142,12 @@ async function build(course: CourseId) {
     const pos = mapPos(e.pos);
     if (e.lang_code !== course || !pos) continue;
     const lk = `${lemmaWord(course, e.word)}|${pos}`;
-    if (!topSet.has(lk) || !usableSenses(e).length) continue;
+    if (!topSet.has(lk) || !sensesOf(e, lk).length) continue;
     const d = details.get(lk) ?? { glosses: [], stressed: null, ipa: null, forms: null };
     // The canonical form sometimes carries extras ("с (s)"); it must spell the lemma.
     const written = course === "ru" ? cleanRu((canonical(e) ?? e.word).split(" (")[0]) : null;
     const stressed = written === null ? null : plain(written) === lemmaWord(course, e.word) ? written : cleanRu(e.word);
-    const glosses = glossesOf(e);
+    const glosses = usableSenses(e).length ? glossesOf(e) : sensesOf(e, lk).map((s) => s.glosses!.at(-1)!);
     // Homographs with different stress (за́мок / замо́к) get their stress in front of their senses.
     const tag = course === "ru" && d.stressed && stressed !== d.stressed ? `(${stressed}) ` : "";
     d.glosses.push(...glosses.map((g) => tag + g));

@@ -43,7 +43,7 @@ A job file holds the drafts and the task; instructions and answer schema are sha
 
 ## Core words and curation
 
-Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000.
+Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000. Writing the reading texts and tests showed more gaps (numbers 11-90, Russian ordinals, Romanian *nimic* and *român*, feminine job nouns, everyday words such as *да́ча*, *экску́рсия*, *anotimp*, *librărie*): they were added to `core.txt` in a second pass, everyday words the A1 texts needed (*библиоте́ка*, *остано́вка*, *muzeu*, *stație*) moved up to A1, and rare B1 words that no lesson, text or test uses were retired. Romanian ordinals (*al doilea*, *a treia*) count as forms of the numbers.
 
 ## Grammar lessons
 
@@ -102,6 +102,5 @@ For personal use.
 
 ## Next steps
 
-1. Vocabulary gaps found while writing texts and tests: numbers 11-19 and the tens from 30, ordinals, Romanian *nimic*, *român/românește* and the language names, feminine job nouns (*colegă*, *продавщи́ца*), and everyday words that subtitle frequency put above A1 (*библиоте́ка*, *теа́тр*, *muzeu*, *cafenea*).
-2. The app.
-3. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.
+1. The app.
+2. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.

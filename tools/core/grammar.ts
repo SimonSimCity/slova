@@ -96,6 +96,13 @@ export function lemmasOf(course: CourseId, form: string): string[] {
         if (!have.includes(l)) map.set(k, [...have, l]);
       }
     }
+    // Romanian ordinals are built from the numbers (al doilea / a doua, al treilea / a treia): forms of the number's card.
+    if (course === "ro")
+      for (const [n, forms] of Object.entries(RO_ORDINALS))
+        for (const f of forms) {
+          const l = `${n}|num`;
+          map.set(f, [...(map.get(f) ?? []).filter((x) => x !== l), l]);
+        }
     lemmaCache.set(course, map);
   }
   return lemmaCache.get(course)!.get(key(course, form)) ?? [];
@@ -113,6 +120,19 @@ export function vocabularyLevel(course: CourseId, form: string): Level | null {
   const levels = lemmasOf(course, form).map((l) => byLemma.get(`${key(course, l.split("|")[0])}|${l.split("|")[1]}`)).filter((l): l is Level => !!l);
   return levels.sort()[0] ?? null;
 }
+
+/** Romanian ordinals 2-10 by cardinal (masculine al …-lea, feminine a …-a). "Primul / întâi" have their own cards. */
+const RO_ORDINALS: Record<string, string[]> = {
+  doi: ["doilea", "doua"],
+  trei: ["treilea", "treia"],
+  patru: ["patrulea", "patra"],
+  cinci: ["cincilea", "cincea"],
+  șase: ["șaselea", "șasea"],
+  șapte: ["șaptelea", "șaptea"],
+  opt: ["optulea", "opta"],
+  nouă: ["nouălea", "noua"],
+  zece: ["zecelea", "zecea"],
+};
 
 const PREPOSITIONS = new Set(["за", "на", "по", "под", "из", "без", "до", "от"]);
 

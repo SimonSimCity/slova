@@ -222,3 +222,61 @@
 завтракать verb
 обедать verb
 ужинать verb
+
+# Gaps found while writing the reading texts and mock tests (December 2026): numbers and ordinals of the
+# elementary level, and everyday words that the texts and tests of a level kept needing.
+# --- A1
+одиннадцать num
+двенадцать num
+тринадцать num
+четырнадцать num
+пятнадцать num
+шестнадцать num
+семнадцать num
+восемнадцать num
+девятнадцать num
+шестьдесят num
+семьдесят num
+восемьдесят num
+девяносто num
+четвёртый adj
+шестой adj
+седьмой adj
+восьмой adj
+девятый adj
+десятый adj
+немецкий adj
+французский adj
+закрывать verb
+килограмм noun
+гитара noun
+# --- A2
+двести num
+триста num
+пятьсот num
+испанский adj
+итальянский adj
+бесплатный adj
+кормить verb
+продавщица noun
+турист noun
+дача noun
+экскурсия noun
+мебель noun
+справка noun
+электричка noun
+рецепт noun
+платформа noun
+посылка noun
+четверть noun
+поликлиника noun
+спектакль noun
+# --- B1
+подъезд noun
+доставка noun
+командировка noun
+общежитие noun
+жалоба noun
+регистрация noun
+маршрут noun
+набережная noun

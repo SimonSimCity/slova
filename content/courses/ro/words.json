@@ -2470,7 +2470,7 @@
    "lemma": "acest",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "this",
     "these"
@@ -3394,6 +3394,51 @@
    ]
   },
   {
+   "id": "ro:nimic:pron",
+   "rank": 78,
+   "lemma": "nimic",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "nothing",
+    "anything (after a negative)"
+   ],
+   "explanation": "'Nimic' means nothing. Romanian uses a double negative, so the verb also takes 'nu': 'Nu știu nimic' (I don't know anything). On its own it answers a question ('Ce faci? — Nimic.'), and 'Nu-i nimic' means 'never mind, it's fine'; in speech you also hear 'nimica'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "nee-MEEK",
+    "ipa": "niˈmik"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Nu știți nimic.",
+     "en": "You don't know anything.",
+     "level": "A1",
+     "source": "tatoeba:10852483"
+    },
+    {
+     "text": "Tom nu avea nimic de făcut.",
+     "en": "Tom didn't have anything to do.",
+     "level": "A2",
+     "source": "tatoeba:9141592"
+    },
+    {
+     "text": "Dacă nu aveți nimic de declarat, puteți trece direct prin vamă.",
+     "en": "If you have nothing to declare, you can go straight through customs.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
    "id": "ro:chiar:adv",
    "rank": 79,
    "lemma": "chiar",
@@ -3893,7 +3938,7 @@
    "lemma": "unul",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "one",
     "some (unii, unele)",
@@ -4063,7 +4108,7 @@
    "lemma": "atunci",
    "stressed": null,
    "pos": "adv",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "then",
     "at that time",
@@ -4109,7 +4154,7 @@
    "lemma": "cel",
    "stressed": null,
    "pos": "det",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "the (in superlatives: cel mai = the most)",
     "the"
@@ -4334,7 +4379,7 @@
    "lemma": "găsi",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to find"
    ],
@@ -4545,7 +4590,7 @@
    "lemma": "cineva",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "someone",
     "somebody",
@@ -4592,7 +4637,7 @@
    "lemma": "singur",
    "stressed": null,
    "pos": "adj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "alone",
     "only",
@@ -4745,7 +4790,7 @@
    "lemma": "acesta",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "this",
     "this one"
@@ -4791,7 +4836,7 @@
    "lemma": "deci",
    "stressed": null,
    "pos": "conj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "so",
     "therefore"
@@ -5274,7 +5319,7 @@
    "lemma": "lăsa",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to leave (behind)",
     "to let",
@@ -8091,7 +8136,7 @@
    "lemma": "termina",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to finish",
     "to end",
@@ -8433,7 +8478,7 @@
    "lemma": "arăta",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to show",
     "to look (appear)",
@@ -8648,7 +8693,7 @@
    "lemma": "acel",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "that",
     "those (acei, acele)"
@@ -8926,7 +8971,7 @@
    "lemma": "pierde",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to lose",
     "to miss (a train, a chance)",
@@ -9152,7 +9197,7 @@
    "lemma": "ultim",
    "stressed": null,
    "pos": "adj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "last",
     "final",
@@ -9726,7 +9771,7 @@
    "lemma": "drum",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "road",
     "way",
@@ -9781,7 +9826,7 @@
    "lemma": "înapoi",
    "stressed": null,
    "pos": "adv",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "back",
     "backwards"
@@ -10003,7 +10048,7 @@
    "lemma": "față",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "face",
     "front",
@@ -10057,7 +10102,7 @@
    "lemma": "câtva",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "a few",
     "some",
@@ -10776,7 +10821,7 @@
    "lemma": "moment",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "moment",
     "time",
@@ -10829,7 +10874,7 @@
    "lemma": "folosi",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to use",
     "to be of use"
@@ -10946,7 +10991,7 @@
    "lemma": "însemna",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to mean",
     "to signify"
@@ -11207,7 +11252,7 @@
    "lemma": "opri",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to stop",
     "to turn off"
@@ -11316,7 +11361,7 @@
    "lemma": "primi",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to receive",
     "to get",
@@ -11640,7 +11685,7 @@
    "lemma": "niciun",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "no",
     "not any",
@@ -12062,7 +12107,7 @@
    "lemma": "schimba",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to change",
     "to exchange",
@@ -12604,7 +12649,7 @@
    "lemma": "ajutor",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "help",
     "assistance",
@@ -13105,7 +13150,7 @@
    "lemma": "spate",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "back",
     "rear"
@@ -13453,7 +13498,7 @@
    "lemma": "imediat",
    "stressed": null,
    "pos": "adv",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "immediately",
     "right away",
@@ -14089,7 +14134,7 @@
    "lemma": "cere",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to ask for",
     "to request",
@@ -14609,7 +14654,7 @@
    "lemma": "același",
    "stressed": null,
    "pos": "pron",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "the same"
    ],
@@ -15515,7 +15560,7 @@
    "lemma": "corect",
    "stressed": null,
    "pos": "adj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "correct",
     "right",
@@ -15719,7 +15764,7 @@
    "lemma": "poliție",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "police",
     "police station"
@@ -15835,7 +15880,7 @@
    "lemma": "cuvânt",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "word"
    ],
@@ -16384,7 +16429,7 @@
    "lemma": "inimă",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "heart"
    ],
@@ -17455,7 +17500,7 @@
    "lemma": "numi",
    "stressed": null,
    "pos": "verb",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "to be called (a se numi)",
     "to name",
@@ -21972,7 +22017,7 @@
    "lemma": "următor",
    "stressed": null,
    "pos": "adj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "next",
     "following"
@@ -22377,7 +22422,7 @@
    "lemma": "noroc",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "luck",
     "fortune",
@@ -22802,7 +22847,7 @@
    "lemma": "milion",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "million"
    ],
@@ -28580,7 +28625,7 @@
    "lemma": "obicei",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "habit",
     "custom"
@@ -31509,7 +31554,7 @@
    "lemma": "însă",
    "stressed": null,
    "pos": "conj",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "but",
     "however",
@@ -32444,7 +32489,7 @@
    "lemma": "răspuns",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "answer",
     "reply",
@@ -36360,7 +36405,7 @@
    "lemma": "bancă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "bank",
     "bench"
@@ -37030,7 +37075,7 @@
    "lemma": "naște",
    "stressed": null,
    "pos": "verb",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "to be born (reflexive)",
     "to give birth",
@@ -40932,7 +40977,7 @@
    "lemma": "aseară",
    "stressed": null,
    "pos": "adv",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "last night",
     "yesterday evening"
@@ -41240,7 +41285,7 @@
    "lemma": "diseară",
    "stressed": null,
    "pos": "adv",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "tonight",
     "this evening"
@@ -44662,7 +44707,7 @@
    "lemma": "cântec",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "song"
    ],
@@ -45253,7 +45298,7 @@
    "lemma": "medicament",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "medicine",
     "medication",
@@ -46079,7 +46124,7 @@
    "lemma": "obosit",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "tired",
     "weary"
@@ -48127,7 +48172,7 @@
    "lemma": "liniștit",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "quiet",
     "calm",
@@ -48774,7 +48819,7 @@
    "lemma": "spăla",
    "stressed": null,
    "pos": "verb",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "to wash",
     "to wash oneself"
@@ -53796,7 +53841,7 @@
    "lemma": "murdar",
    "stressed": null,
    "pos": "adj",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "dirty"
    ],
@@ -67155,7 +67200,7 @@
    "lemma": "grad",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "degree",
     "rank",
@@ -68226,7 +68271,7 @@
    "lemma": "piață",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "market",
     "square"
@@ -68444,7 +68489,7 @@
    "lemma": "stație",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "stop",
     "station"
@@ -68712,7 +68757,7 @@
    "lemma": "englez",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "English",
     "Englishman"
@@ -71921,7 +71966,7 @@
    "lemma": "dulap",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "wardrobe",
     "cupboard",
@@ -72079,7 +72124,7 @@
    "lemma": "găti",
    "stressed": null,
    "pos": "verb",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "to cook"
    ],
@@ -73526,7 +73571,7 @@
    "lemma": "grădină",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "garden",
     "yard"
@@ -76678,7 +76723,7 @@
    "lemma": "acoperiș",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "roof"
    ],
@@ -77042,7 +77087,7 @@
    "lemma": "roșie",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "tomato"
    ],
@@ -77093,7 +77138,7 @@
    "lemma": "canapea",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "sofa",
     "couch"
@@ -79923,7 +79968,7 @@
    "lemma": "palat",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "palace"
    ],
@@ -80260,7 +80305,7 @@
    "lemma": "piscină",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "swimming pool",
     "pool"
@@ -81378,7 +81423,7 @@
    "lemma": "bicicletă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "bicycle",
     "bike"
@@ -86763,7 +86808,7 @@
    "lemma": "curs",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "course",
     "class",
@@ -89199,7 +89244,7 @@
    "lemma": "neața",
    "stressed": null,
    "pos": "interj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "morning!",
     "good morning (casual)"
@@ -89450,7 +89495,7 @@
    "lemma": "cadă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "bathtub",
     "bath"
@@ -89821,7 +89866,7 @@
    "lemma": "friptură",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "roast",
     "steak",
@@ -90042,7 +90087,7 @@
    "lemma": "bebeluș",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "baby"
    ],
@@ -90147,7 +90192,7 @@
    "lemma": "cultură",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "culture",
     "crop"
@@ -90901,7 +90946,7 @@
    "lemma": "vită",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "beef",
     "cattle",
@@ -91055,7 +91100,7 @@
    "lemma": "pungă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "bag",
     "plastic bag",
@@ -91493,7 +91538,7 @@
    "lemma": "muzeu",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "museum"
    ],
@@ -93819,7 +93864,7 @@
    "lemma": "cort",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "tent"
    ],
@@ -93922,7 +93967,7 @@
    "lemma": "îndrăgosti",
    "stressed": null,
    "pos": "verb",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "to fall in love"
    ],
@@ -94134,7 +94179,7 @@
    "lemma": "salată",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "salad",
     "lettuce"
@@ -94779,7 +94824,7 @@
    "lemma": "poftă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "appetite",
     "craving",
@@ -95057,7 +95102,7 @@
    "lemma": "pompier",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "firefighter",
     "fireman"
@@ -95211,7 +95256,7 @@
    "lemma": "târg",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "fair",
     "market",
@@ -95527,7 +95572,7 @@
    "lemma": "număra",
    "stressed": null,
    "pos": "verb",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "to count"
    ],
@@ -96010,7 +96055,7 @@
    "lemma": "baterie",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "battery",
     "mixer tap"
@@ -96956,7 +97001,7 @@
    "lemma": "burtă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "belly",
     "tummy",
@@ -98356,7 +98401,7 @@
    "lemma": "unghie",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "nail",
     "fingernail",
@@ -98577,7 +98622,7 @@
    "lemma": "iepure",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "rabbit",
     "hare"
@@ -98629,7 +98674,7 @@
    "lemma": "sosire",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "arrival"
    ],
@@ -100199,7 +100244,7 @@
    "lemma": "cafenea",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "café",
     "coffee shop"
@@ -100530,6 +100575,60 @@
    "tags": [
     "communication",
     "officialdom"
+   ]
+  },
+  {
+   "id": "ro:șefă:noun",
+   "rank": 2348,
+   "lemma": "șefă",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "boss (woman)",
+    "manager",
+    "head"
+   ],
+   "explanation": "'Șefă' is a female boss or head, the feminine of 'șef': 'șefa mea' (my boss). Feminine: o șefă, șefa, plural șefe. It is common in everyday speech; in official job titles the masculine form is often used for women too ('șef de departament').",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "SHEH-fuh",
+    "ipa": "ˈʃe.fə"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o șefă",
+    "sgDef": "șefa",
+    "plIndef": "șefe",
+    "plDef": "șefele",
+    "genDatSgDef": "șefei",
+    "genDatPlDef": "șefelor"
+   },
+   "examples": [
+    {
+     "text": "Șefa mea este foarte amabilă.",
+     "en": "My boss is very kind.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Trebuie să vorbesc cu șefa despre concediu.",
+     "en": "I need to talk to my boss about my holiday.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Noua noastră șefă a spus că putem lucra de acasă vinerea, dacă terminăm proiectul la timp.",
+     "en": "Our new boss said we can work from home on Fridays if we finish the project on time.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "work",
+    "people"
    ]
   },
   {
@@ -100865,7 +100964,7 @@
    "lemma": "pictură",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "painting"
    ],
@@ -101767,7 +101866,7 @@
    "lemma": "scuză",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "excuse",
     "apology"
@@ -102185,7 +102284,7 @@
    "lemma": "gratis",
    "stressed": null,
    "pos": "adv",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "for free",
     "free of charge"
@@ -102230,7 +102329,7 @@
    "lemma": "desen",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "drawing",
     "picture",
@@ -103349,7 +103448,7 @@
    "lemma": "chilot",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "underpants",
     "panties",
@@ -103452,7 +103551,7 @@
    "lemma": "literă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "letter (of the alphabet)"
    ],
@@ -103708,7 +103807,7 @@
    "lemma": "ud",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "wet"
    ],
@@ -103757,7 +103856,7 @@
    "lemma": "bomboană",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "sweet",
     "candy",
@@ -104061,7 +104160,7 @@
    "lemma": "poezie",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "poem",
     "poetry"
@@ -104168,7 +104267,7 @@
    "lemma": "scriitor",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "writer",
     "author"
@@ -104525,7 +104624,7 @@
    "lemma": "japonez",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "Japanese"
    ],
@@ -105047,7 +105146,7 @@
    "lemma": "direcție",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "direction",
     "way",
@@ -105162,7 +105261,7 @@
    "lemma": "copilărie",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "childhood",
     "childish thing"
@@ -106126,7 +106225,7 @@
    "lemma": "baftă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "good luck",
     "luck"
@@ -106275,7 +106374,7 @@
    "lemma": "cizmă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "boot"
    ],
@@ -106493,7 +106592,7 @@
    "lemma": "fizică",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "physics"
    ],
@@ -107141,7 +107240,7 @@
    "lemma": "azi-noapte",
    "stressed": null,
    "pos": "adv",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "last night"
    ],
@@ -107238,7 +107337,7 @@
    "lemma": "covor",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "carpet",
     "rug"
@@ -107341,7 +107440,7 @@
    "lemma": "festival",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "festival"
    ],
@@ -107445,7 +107544,7 @@
    "lemma": "frunză",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "leaf"
    ],
@@ -108086,7 +108185,7 @@
    "lemma": "pernă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "pillow",
     "cushion"
@@ -109923,7 +110022,7 @@
    "lemma": "cuminte",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "good, well-behaved",
     "quiet",
@@ -110233,6 +110332,60 @@
    "tags": [
     "time",
     "quantities"
+   ]
+  },
+  {
+   "id": "ro:colegă:noun",
+   "rank": 2634,
+   "lemma": "colegă",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A1",
+   "translations": [
+    "colleague (woman)",
+    "classmate (woman)",
+    "coworker"
+   ],
+   "explanation": "'Colegă' is a woman you work or study with, the feminine of 'coleg': 'colegă de serviciu' (coworker), 'colegă de clasă' (classmate), 'colegă de cameră' (roommate). Feminine: o colegă, colega, plural colege.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ko-LEH-guh",
+    "ipa": "koˈle.ɡə"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o colegă",
+    "sgDef": "colega",
+    "plIndef": "colege",
+    "plDef": "colegele",
+    "genDatSgDef": "colegei",
+    "genDatPlDef": "colegelor"
+   },
+   "examples": [
+    {
+     "text": "Ana este colega mea de birou.",
+     "en": "Ana is my colleague at the office.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Poți să-ți ajuți colega de clasă?",
+     "en": "Can you help your classmate?",
+     "level": "A2",
+     "source": "tatoeba:13854912"
+    },
+    {
+     "text": "O colegă m-a înlocuit la birou cât timp am fost în concediu medical.",
+     "en": "A colleague covered for me at the office while I was on sick leave.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "work",
+    "people"
    ]
   },
   {
@@ -112184,7 +112337,7 @@
    "lemma": "baschet",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "basketball",
     "sneakers (in the plural)"
@@ -112440,7 +112593,7 @@
    "lemma": "gumă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "chewing gum",
     "eraser",
@@ -112610,7 +112763,7 @@
    "lemma": "înot",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "swimming"
    ],
@@ -113257,7 +113410,7 @@
    "lemma": "politicos",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "polite",
     "courteous"
@@ -113518,7 +113671,7 @@
    "lemma": "sertar",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "drawer"
    ],
@@ -114495,7 +114648,7 @@
    "lemma": "invitat",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "guest",
     "invitee"
@@ -114774,7 +114927,7 @@
    "lemma": "fasole",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "beans"
    ],
@@ -114984,7 +115137,7 @@
    "lemma": "certificat",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "certificate"
    ],
@@ -115476,7 +115629,7 @@
    "lemma": "senin",
    "stressed": null,
    "pos": "adj",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "clear, cloudless",
     "serene, calm"
@@ -115927,60 +116080,6 @@
    ]
   },
   {
-   "id": "ro:ciclu:noun",
-   "rank": 2806,
-   "lemma": "ciclu",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "cycle",
-    "(menstrual) period",
-    "stage (of school)"
-   ],
-   "explanation": "A cycle in nature or in life, a stage of schooling (ciclul primar, primary school) and, in everyday speech, a woman's period (ciclu menstrual). It is neuter: un ciclu, ciclul, plural cicluri; ci is pronounced 'chee'.",
-   "confusions": "It has nothing to do with bicycles: a bike is o bicicletă, cycling is ciclism.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "CHEE-kloo",
-    "ipa": "ˈt͡ʃi.klu"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un ciclu",
-    "sgDef": "ciclul",
-    "plIndef": "cicluri",
-    "plDef": "ciclurile",
-    "genDatSgDef": "ciclului",
-    "genDatPlDef": "ciclurilor"
-   },
-   "examples": [
-    {
-     "text": "Este un ciclu natural.",
-     "en": "It's a natural cycle.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Ciclul primar durează cinci ani.",
-     "en": "Primary school lasts five years.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Apa trece printr-un ciclu continuu: se evaporă, formează nori și apoi cade ca ploaie.",
-     "en": "Water goes through a continuous cycle: it evaporates, forms clouds and then falls as rain.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "nature",
-    "education"
-   ]
-  },
-  {
    "id": "ro:fotografia:verb",
    "rank": 2807,
    "lemma": "fotografia",
@@ -116316,60 +116415,6 @@
    ]
   },
   {
-   "id": "ro:etapă:noun",
-   "rank": 2820,
-   "lemma": "etapă",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "stage",
-    "phase",
-    "step"
-   ],
-   "explanation": "A stage or phase in a process, a project or a journey: prima etapă, în etape (in stages). In sport it is also a stage of a race or a round of a league. It is feminine: etapa, plural etape.",
-   "confusions": null,
-   "mnemonic": "Like French étape (a stage of a journey).",
-   "pronunciation": {
-    "simple": "eh-TA-puh",
-    "ipa": "eˈta.pə"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o etapă",
-    "sgDef": "etapa",
-    "plIndef": "etape",
-    "plDef": "etapele",
-    "genDatSgDef": "etapei",
-    "genDatPlDef": "etapelor"
-   },
-   "examples": [
-    {
-     "text": "Aceasta este prima etapă.",
-     "en": "This is the first stage.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Proiectul are trei etape.",
-     "en": "The project has three stages.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Cum va arăta atunci a doua etapă?",
-     "en": "So what will the second stage look like?",
-     "level": "B1",
-     "source": "tatoeba:13326063"
-    }
-   ],
-   "tags": [
-    "time",
-    "work"
-   ]
-  },
-  {
    "id": "ro:diplomă:noun",
    "rank": 2823,
    "lemma": "diplomă",
@@ -116701,113 +116746,12 @@
    ]
   },
   {
-   "id": "ro:nerăbdare:noun",
-   "rank": 2835,
-   "lemma": "nerăbdare",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "impatience",
-    "eagerness"
-   ],
-   "explanation": "Impatience, from ne- (un-) + răbdare (patience). Very common in 'a aștepta cu nerăbdare', which means 'to look forward to' (literally 'to wait with impatience'), also at the end of letters. It is feminine and has no plural.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "neh-ruhb-DA-reh",
-    "ipa": "ne.rəbˈda.re"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o nerăbdare",
-    "sgDef": "nerăbdarea",
-    "plIndef": null,
-    "plDef": null,
-    "genDatSgDef": "nerăbdării",
-    "genDatPlDef": null
-   },
-   "examples": [
-    {
-     "text": "Aștept cu nerăbdare să vă cunosc.",
-     "en": "I look forward to meeting you.",
-     "level": "A1",
-     "source": "tatoeba:6537731"
-    },
-    {
-     "text": "Toți așteptăm cu nerăbdare vacanța.",
-     "en": "We are all looking forward to the holidays.",
-     "level": "A2",
-     "source": "tatoeba:2704910"
-    },
-    {
-     "text": "Șeful meu își arată nerăbdarea când ședința durează prea mult.",
-     "en": "My boss shows his impatience when the meeting goes on too long.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "feelings"
-   ]
-  },
-  {
-   "id": "ro:științific:adj",
-   "rank": 2840,
-   "lemma": "științific",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "scientific"
-   ],
-   "explanation": "Scientific, from știință (science): cercetare științifică (scientific research), un film științific. Forms: științific, științifică, plural științifici, științifice; 'din punct de vedere științific' means 'scientifically'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "shtee-in-TSEE-feek",
-    "ipa": "ʃti.inˈt͡si.fik"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "științific",
-    "fSg": "științifică",
-    "mPl": "științifici",
-    "fPl": "științifice"
-   },
-   "examples": [
-    {
-     "text": "E o carte științifică.",
-     "en": "It's a science book.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Metodele sale nu sunt științifice.",
-     "en": "His methods are not scientific.",
-     "level": "A2",
-     "source": "tatoeba:1186844"
-    },
-    {
-     "text": "Studiile ei au contribuit foarte mult la dezvoltarea cercetării științifice.",
-     "en": "Her studies contributed greatly to the development of scientific research.",
-     "level": "B1",
-     "source": "tatoeba:8760592"
-    }
-   ],
-   "tags": [
-    "education",
-    "thinking"
-   ]
-  },
-  {
    "id": "ro:curea:noun",
    "rank": 2841,
    "lemma": "curea",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "belt",
     "strap"
@@ -116908,58 +116852,6 @@
    ]
   },
   {
-   "id": "ro:industrie:noun",
-   "rank": 2843,
-   "lemma": "industrie",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "industry"
-   ],
-   "explanation": "Industry, as in English: industria auto (the car industry), industria alimentară (the food industry). It is feminine: industria, plural industrii; the adjective is industrial.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "een-doos-TREE-eh",
-    "ipa": "in.dusˈtri.e"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o industrie",
-    "sgDef": "industria",
-    "plIndef": "industrii",
-    "plDef": "industriile",
-    "genDatSgDef": "industriei",
-    "genDatPlDef": "industriilor"
-   },
-   "examples": [
-    {
-     "text": "Tatăl meu lucrează în industrie.",
-     "en": "My father works in industry.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Industria auto este importantă în România.",
-     "en": "The car industry is important in Romania.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Mulți oameni din oraș au rămas fără loc de muncă după ce fabricile din industria textilă s-au închis.",
-     "en": "Many people in the town lost their jobs after the textile factories closed.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "work",
-    "society"
-   ]
-  },
-  {
    "id": "ro:blond:adj",
    "rank": 2845,
    "lemma": "blond",
@@ -117009,56 +116901,6 @@
     "colors",
     "body",
     "people"
-   ]
-  },
-  {
-   "id": "ro:nedrept:adj",
-   "rank": 2846,
-   "lemma": "nedrept",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "unfair",
-    "unjust"
-   ],
-   "explanation": "Unfair, unjust, from ne- (un-) + drept (fair, right): E nedrept! (That's unfair!). 'Pe nedrept' means 'unfairly, wrongly'. Note the feminine nedreaptă (e becomes ea); plural nedrepți, nedrepte.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "neh-DREPT",
-    "ipa": "neˈdrept"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "nedrept",
-    "fSg": "nedreaptă",
-    "mPl": "nedrepți",
-    "fPl": "nedrepte"
-   },
-   "examples": [
-    {
-     "text": "Asta e nedrept!",
-     "en": "That's unfair!",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Ea știa că era nedreaptă.",
-     "en": "She knew that she was being unfair.",
-     "level": "A2",
-     "source": "tatoeba:9424431"
-    },
-    {
-     "text": "Mi se pare nedrept că el primește mai mulți bani pentru aceeași muncă.",
-     "en": "I think it's unfair that he gets more money for the same work.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "qualities",
-    "society"
    ]
   },
   {
@@ -117165,55 +117007,6 @@
    "tags": [
     "qualities",
     "everyday"
-   ]
-  },
-  {
-   "id": "ro:tehnic:adj",
-   "rank": 2850,
-   "lemma": "tehnic",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "technical"
-   ],
-   "explanation": "Technical: o problemă tehnică (a technical problem), detalii tehnice, un liceu tehnic. Feminine tehnică, plural tehnici, tehnice; the same spelling tehnică is also a noun meaning 'technique' or 'technology' (plural tehnici). Used alone at the start of a sentence, Tehnic, ... means 'Technically, ...'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "TEH-neek",
-    "ipa": "ˈteh.nik"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "tehnic",
-    "fSg": "tehnică",
-    "mPl": "tehnici",
-    "fPl": "tehnice"
-   },
-   "examples": [
-    {
-     "text": "Avem o problemă tehnică.",
-     "en": "We have a technical problem.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Am sunat la serviciul tehnic pentru că nu merge internetul.",
-     "en": "I called technical support because the internet isn't working.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Din cauza unei defecțiuni tehnice, de acum înainte, serviciul acestui tren va fi întrerupt.",
-     "en": "Due to a technical fault, this train service will be discontinued from now on.",
-     "level": "B1",
-     "source": "tatoeba:6825039"
-    }
-   ],
-   "tags": [
-    "technology",
-    "work"
    ]
   },
   {
@@ -117325,57 +117118,6 @@
    ]
   },
   {
-   "id": "ro:imobiliar:adj",
-   "rank": 2854,
-   "lemma": "imobiliar",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "real estate",
-    "property",
-    "estate"
-   ],
-   "explanation": "Relating to property and housing, like French immobilier: o agenție imobiliară (an estate agency), piața imobiliară (the property market), un agent imobiliar (an estate agent). It comes from imobil (building). Feminine imobiliară, plural imobiliari, imobiliare.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "ee-mo-bee-LYAR",
-    "ipa": "i.mo.biˈljar"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "imobiliar",
-    "fSg": "imobiliară",
-    "mPl": "imobiliari",
-    "fPl": "imobiliare"
-   },
-   "examples": [
-    {
-     "text": "Ea este agent imobiliar.",
-     "en": "She is an estate agent.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Am găsit apartamentul printr-o agenție imobiliară.",
-     "en": "We found the flat through an estate agency.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Prețurile de pe piața imobiliară au crescut mult, așa că mai stăm cu chirie.",
-     "en": "Prices on the property market have gone up a lot, so we're still renting.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "home",
-    "shopping"
-   ]
-  },
-  {
    "id": "ro:șah:noun",
    "rank": 2855,
    "lemma": "șah",
@@ -117433,7 +117175,7 @@
    "lemma": "cuptor",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "oven"
    ],
@@ -117480,246 +117222,12 @@
    ]
   },
   {
-   "id": "ro:mări:verb",
-   "rank": 2857,
-   "lemma": "mări",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to enlarge",
-    "to increase",
-    "to raise"
-   ],
-   "explanation": "To make bigger or to increase: a mări o poză (to enlarge a photo), a mări prețul, a mări salariul. The reflexive a se mări means 'to grow, to increase': prețurile s-au mărit. Group IV-esc: măresc, mărești; the opposite is a micșora.",
-   "confusions": "Do not confuse it with mări, the plural of mare (sea), or with a se mărita (to get married, of a woman): mă mărit means 'I am getting married'.",
-   "mnemonic": "Mări contains mare (big): to make something more mare.",
-   "pronunciation": {
-    "simple": "muh-REE",
-    "ipa": "məˈri"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a mări",
-    "group": "IV-esc",
-    "present": {
-     "sg1": "măresc",
-     "sg2": "mărești",
-     "sg3": "mărește",
-     "pl1": "mărim",
-     "pl2": "măriți",
-     "pl3": "măresc"
-    },
-    "conjunctive3": "să mărească",
-    "participle": "mărit",
-    "imperative": {
-     "sg": "mărește",
-     "pl": "măriți"
-    }
-   },
-   "examples": [
-    {
-     "text": "Poți mări poza?",
-     "en": "Can you enlarge the photo?",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Șeful mi-a promis că îmi mărește salariul de anul viitor.",
-     "en": "My boss promised me he will raise my salary from next year.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Prețul cafelei s-a mărit cu aproape 50% în șase luni.",
-     "en": "The price of coffee has gone up by almost 50% in six months.",
-     "level": "B1",
-     "source": "tatoeba:4993185"
-    }
-   ],
-   "tags": [
-    "actions",
-    "quantities"
-   ]
-  },
-  {
-   "id": "ro:străluci:verb",
-   "rank": 2858,
-   "lemma": "străluci",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to shine",
-    "to sparkle",
-    "to glitter"
-   ],
-   "explanation": "To shine brightly, of the sun, stars, eyes or polished things: soarele strălucește. Figuratively it means 'to excel, to stand out'. Group IV-esc: strălucesc, strălucește; the adjective strălucitor means 'bright, brilliant'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "struh-loo-CHEE",
-    "ipa": "strəluˈtʃi"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a străluci",
-    "group": "IV-esc",
-    "present": {
-     "sg1": "strălucesc",
-     "sg2": "strălucești",
-     "sg3": "strălucește",
-     "pl1": "strălucim",
-     "pl2": "străluciți",
-     "pl3": "strălucesc"
-    },
-    "conjunctive3": "să strălucească",
-    "participle": "strălucit",
-    "imperative": {
-     "sg": "strălucește",
-     "pl": "străluciți"
-    }
-   },
-   "examples": [
-    {
-     "text": "Soarele nu strălucește astăzi.",
-     "en": "The sun isn't shining today.",
-     "level": "A1",
-     "source": "tatoeba:8961032"
-    },
-    {
-     "text": "Luna strălucea intens.",
-     "en": "The moon was shining brightly.",
-     "level": "A2",
-     "source": "tatoeba:8427963"
-    },
-    {
-     "text": "Soarele strălucea, dar cu toate astea era frig.",
-     "en": "The sun was shining, but it was still cold.",
-     "level": "B1",
-     "source": "tatoeba:4989857"
-    }
-   ],
-   "tags": [
-    "nature",
-    "actions"
-   ]
-  },
-  {
-   "id": "ro:atingere:noun",
-   "rank": 2859,
-   "lemma": "atingere",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "touch",
-    "touching"
-   ],
-   "explanation": "A touch, the noun from a atinge (to touch); like many Romanian nouns, it is the long infinitive in -ere. It is common for touchscreens and gentle contact: la o atingere de buton (at the touch of a button). Feminine: atingerea, plural atingeri.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "a-teen-JEH-reh",
-    "ipa": "a.tinˈd͡ʒe.re"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o atingere",
-    "sgDef": "atingerea",
-    "plIndef": "atingeri",
-    "plDef": "atingerile",
-    "genDatSgDef": "atingerii",
-    "genDatPlDef": "atingerilor"
-   },
-   "examples": [
-    {
-     "text": "Am simțit o atingere pe umăr.",
-     "en": "I felt a touch on my shoulder.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Ecranul acestui telefon răspunde la cea mai mică atingere.",
-     "en": "This phone's screen responds to the lightest touch.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Poți plăti cu telefonul printr-o simplă atingere, fără să scoți cardul din portofel.",
-     "en": "You can pay with your phone with a single touch, without taking your card out of your wallet.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "actions",
-    "body",
-    "technology"
-   ]
-  },
-  {
-   "id": "ro:inteligență:noun",
-   "rank": 2862,
-   "lemma": "inteligență",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "intelligence",
-    "cleverness"
-   ],
-   "explanation": "Intelligence: o persoană cu multă inteligență. Inteligența artificială is artificial intelligence (AI). Feminine: inteligența, genitive inteligenței; Romanian -ență corresponds to English -ence.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "een-teh-lee-JEN-tsuh",
-    "ipa": "in.te.liˈd͡ʒen.t͡sə"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o inteligență",
-    "sgDef": "inteligența",
-    "plIndef": "inteligențe",
-    "plDef": "inteligențele",
-    "genDatSgDef": "inteligenței",
-    "genDatPlDef": "inteligențelor"
-   },
-   "examples": [
-    {
-     "text": "Inteligența nu e totul.",
-     "en": "Intelligence isn't everything.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Prostia este o lipsă de inteligență.",
-     "en": "Stupidity is a lack of intelligence.",
-     "level": "A2",
-     "source": "tatoeba:12955297"
-    },
-    {
-     "text": "Inteligența artificială îi poate întrece acum pe oameni în cuvinte și grafică.",
-     "en": "Artificial intelligence can now outdo humans with words and images.",
-     "level": "B1",
-     "source": "tatoeba:12452466"
-    }
-   ],
-   "tags": [
-    "thinking",
-    "qualities",
-    "technology"
-   ]
-  },
-  {
    "id": "ro:porumb:noun",
    "rank": 2864,
    "lemma": "porumb",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "corn",
     "maize"
@@ -117764,397 +117272,6 @@
    "tags": [
     "food",
     "nature"
-   ]
-  },
-  {
-   "id": "ro:slăbiciune:noun",
-   "rank": 2865,
-   "lemma": "slăbiciune",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "weakness",
-    "soft spot",
-    "feebleness"
-   ],
-   "explanation": "Weakness, physical or of character, from slab (weak, thin): o slăbiciune în tot corpul, punctele slabe și slăbiciunile cuiva. A avea o slăbiciune pentru ceva means 'to have a soft spot for something'. Feminine: slăbiciunea, plural slăbiciuni.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "sluh-bee-CHOO-neh",
-    "ipa": "slə.biˈt͡ʃu.ne"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o slăbiciune",
-    "sgDef": "slăbiciunea",
-    "plIndef": "slăbiciuni",
-    "plDef": "slăbiciunile",
-    "genDatSgDef": "slăbiciunii",
-    "genDatPlDef": "slăbiciunilor"
-   },
-   "examples": [
-    {
-     "text": "Am o slăbiciune pentru ciocolată.",
-     "en": "I have a soft spot for chocolate.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "După gripă am simțit o slăbiciune în tot corpul.",
-     "en": "After the flu I felt weak all over.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "La interviu m-au întrebat care sunt calitățile și slăbiciunile mele.",
-     "en": "At the interview they asked me what my strengths and weaknesses are.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "body",
-    "qualities",
-    "feelings"
-   ]
-  },
-  {
-   "id": "ro:prezervativ:noun",
-   "rank": 2866,
-   "lemma": "prezervativ",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "condom"
-   ],
-   "explanation": "A condom, sold in every pharmacy and supermarket. Neuter: un prezervativ, două prezervative.",
-   "confusions": "False friend: prezervativ never means 'preservative'. A food preservative is un conservant.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "preh-zer-va-TEEV",
-    "ipa": "pre.zer.vaˈtiv"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un prezervativ",
-    "sgDef": "prezervativul",
-    "plIndef": "prezervative",
-    "plDef": "prezervativele",
-    "genDatSgDef": "prezervativului",
-    "genDatPlDef": "prezervativelor"
-   },
-   "examples": [
-    {
-     "text": "Ai un prezervativ?",
-     "en": "Do you have a condom?",
-     "level": "A1",
-     "source": "tatoeba:2536474"
-    },
-    {
-     "text": "În Elveția poți cumpăra prezervative de la un automat.",
-     "en": "In Switzerland you can buy condoms from a vending machine.",
-     "level": "A2",
-     "source": "tatoeba:4987299"
-    },
-    {
-     "text": "Prezervativele se găsesc în orice farmacie și nu ai nevoie de rețetă.",
-     "en": "Condoms are available in any pharmacy and you don't need a prescription.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "body",
-    "shopping"
-   ]
-  },
-  {
-   "id": "ro:oțel:noun",
-   "rank": 2867,
-   "lemma": "oțel",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "steel"
-   ],
-   "explanation": "Steel: o oală din oțel, oțel inoxidabil (stainless steel). Neuter and usually uncountable: oțelul, genitive oțelului. Figuratively, nervi de oțel means 'nerves of steel'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "o-TSEL",
-    "ipa": "oˈt͡sel"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un oțel",
-    "sgDef": "oțelul",
-    "plIndef": "oțeluri",
-    "plDef": "oțelurile",
-    "genDatSgDef": "oțelului",
-    "genDatPlDef": "oțelurilor"
-   },
-   "examples": [
-    {
-     "text": "Oțelul inoxidabil nu ruginește.",
-     "en": "Stainless steel doesn't rust.",
-     "level": "A1",
-     "source": "tatoeba:6732266"
-    },
-    {
-     "text": "Vreau această oală din oțel inoxidabil.",
-     "en": "I want this stainless steel pot.",
-     "level": "A2",
-     "source": "tatoeba:13797987"
-    },
-    {
-     "text": "O calitate importantă a oțelului este rezistența sa.",
-     "en": "An important quality of steel is its strength.",
-     "level": "B1",
-     "source": "tatoeba:4991323"
-    }
-   ],
-   "tags": [
-    "home",
-    "work"
-   ]
-  },
-  {
-   "id": "ro:deranj:noun",
-   "rank": 2868,
-   "lemma": "deranj",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "trouble",
-    "bother",
-    "inconvenience",
-    "disturbance"
-   ],
-   "explanation": "Bother or inconvenience caused to someone, from a deranja (to disturb, like French déranger). It lives in polite phrases: Scuze pentru deranj! (Sorry to bother you!) and Nu e niciun deranj (It's no trouble at all). Neuter: deranjul.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "deh-RANZH",
-    "ipa": "deˈranʒ"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un deranj",
-    "sgDef": "deranjul",
-    "plIndef": "deranjuri",
-    "plDef": "deranjurile",
-    "genDatSgDef": "deranjului",
-    "genDatPlDef": "deranjurilor"
-   },
-   "examples": [
-    {
-     "text": "Scuze pentru deranj!",
-     "en": "Sorry for the trouble!",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Nu a fost niciun deranj.",
-     "en": "It was no trouble at all.",
-     "level": "A2",
-     "source": "tatoeba:5196905"
-    },
-    {
-     "text": "Îmi cer scuze pentru deranj, dar aș putea să folosesc telefonul dumneavoastră un moment?",
-     "en": "I'm sorry to bother you, but could I use your phone for a moment?",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "politeness"
-   ]
-  },
-  {
-   "id": "ro:efectua:verb",
-   "rank": 2869,
-   "lemma": "efectua",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to carry out",
-    "to make",
-    "to perform"
-   ],
-   "explanation": "A formal word for 'to do, to carry out', typical of banks, offices and official texts: a efectua o plată (to make a payment), a efectua un transfer, lucrări efectuate. In everyday speech people simply say a face. Group I-ez: efectuez, efectuează.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "eh-fek-too-A",
-    "ipa": "e.fek.tuˈa"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a efectua",
-    "group": "I-ez",
-    "present": {
-     "sg1": "efectuez",
-     "sg2": "efectuezi",
-     "sg3": "efectuează",
-     "pl1": "efectuăm",
-     "pl2": "efectuați",
-     "pl3": "efectuează"
-    },
-    "conjunctive3": "să efectueze",
-    "participle": "efectuat",
-    "imperative": {
-     "sg": "efectuează",
-     "pl": "efectuați"
-    }
-   },
-   "examples": [
-    {
-     "text": "Plata a fost efectuată.",
-     "en": "The payment has been made.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Puteți efectua plata cu cardul sau în numerar.",
-     "en": "You can make the payment by card or in cash.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Banca efectuează transferul în aceeași zi dacă îl trimiteți înainte de ora 16.",
-     "en": "The bank carries out the transfer the same day if you send it before 4 p.m.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "officialdom",
-    "actions",
-    "shopping"
-   ]
-  },
-  {
-   "id": "ro:eficient:adj",
-   "rank": 2870,
-   "lemma": "eficient",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "efficient",
-    "effective"
-   ],
-   "explanation": "Efficient, and also effective: un angajat eficient, un medicament eficient, o metodă eficientă. Feminine eficientă, plural eficienți, eficiente; the noun is eficiență.",
-   "confusions": "Eficient covers both English 'efficient' and 'effective', so un tratament eficient is simply a treatment that works.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "eh-fee-chee-ENT",
-    "ipa": "e.fi.t͡ʃiˈent"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "eficient",
-    "fSg": "eficientă",
-    "mPl": "eficienți",
-    "fPl": "eficiente"
-   },
-   "examples": [
-    {
-     "text": "Tom este eficient.",
-     "en": "Tom is efficient.",
-     "level": "A1",
-     "source": "tatoeba:10745270"
-    },
-    {
-     "text": "Mașina mea nouă e mai eficientă și consumă mai puțin.",
-     "en": "My new car is more efficient and uses less fuel.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Am găsit o metodă mai eficientă de a învăța cuvinte noi, așa că am progresat repede.",
-     "en": "I found a more effective way to learn new words, so I made quick progress.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "qualities",
-    "work"
-   ]
-  },
-  {
-   "id": "ro:admite:verb",
-   "rank": 2872,
-   "lemma": "admite",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to admit",
-    "to accept",
-    "to allow"
-   ],
-   "explanation": "To admit or accept that something is true (a admite că...), and to allow: nu admit așa ceva (I won't allow that). A fi admis also means to be accepted at a university or to pass an exam. Group III: admit, admiți, participle admis; in everyday speech a recunoaște is more common for admitting a mistake.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "ad-MEE-teh",
-    "ipa": "adˈmi.te"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a admite",
-    "group": "III",
-    "present": {
-     "sg1": "admit",
-     "sg2": "admiți",
-     "sg3": "admite",
-     "pl1": "admitem",
-     "pl2": "admiteți",
-     "pl3": "admit"
-    },
-    "conjunctive3": "să admită",
-    "participle": "admis",
-    "imperative": {
-     "sg": "admite",
-     "pl": "admiteți"
-    }
-   },
-   "examples": [
-    {
-     "text": "Admit că am greșit.",
-     "en": "I admit I was wrong.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Ea și-a admis greșeala.",
-     "en": "She admitted her mistake.",
-     "level": "A2",
-     "source": "tatoeba:13049263"
-    },
-    {
-     "text": "Fiica mea a fost admisă la Facultatea de Medicină după un examen foarte greu.",
-     "en": "My daughter was accepted into medical school after a very hard exam.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "communication",
-    "thinking",
-    "education"
    ]
   },
   {
@@ -118210,61 +117327,6 @@
    ]
   },
   {
-   "id": "ro:panou:noun",
-   "rank": 2876,
-   "lemma": "panou",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "board",
-    "panel",
-    "sign"
-   ],
-   "explanation": "A board or panel for information or ads: panoul de afișaj (display board), un panou publicitar (a billboard), panouri solare (solar panels). Neuter: un panou, două panouri. The ending -ou sounds like English 'oh'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "pa-NOH",
-    "ipa": "paˈnow"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un panou",
-    "sgDef": "panoul",
-    "plIndef": "panouri",
-    "plDef": "panourile",
-    "genDatSgDef": "panoului",
-    "genDatPlDef": "panourilor"
-   },
-   "examples": [
-    {
-     "text": "Unde e panoul cu orarul?",
-     "en": "Where is the board with the timetable?",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Uită-te pe panou să vezi de la ce linie pleacă trenul.",
-     "en": "Look at the board to see which track the train leaves from.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Pe panoul de la intrare scrie programul de lucru cu publicul.",
-     "en": "The opening hours for the public are on the board at the entrance.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "city",
-    "travel",
-    "communication"
-   ]
-  },
-  {
    "id": "ro:umor:noun",
    "rank": 2877,
    "lemma": "umor",
@@ -118315,60 +117377,6 @@
     "qualities",
     "feelings",
     "people"
-   ]
-  },
-  {
-   "id": "ro:dos:noun",
-   "rank": 2879,
-   "lemma": "dos",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "back",
-    "reverse side",
-    "bottom"
-   ],
-   "explanation": "The back or reverse side of a thing: dosul foii (the back of the sheet). The most useful phrase is pe dos, 'inside out, the wrong way round': ai tricoul pe dos; totul merge pe dos means everything is going wrong. Colloquially dos is also a mild word for the bottom.",
-   "confusions": "The back of the body is spatele, not dosul.",
-   "mnemonic": "Think of French dos (back), as in dossier, a file with a label on its back.",
-   "pronunciation": {
-    "simple": "dos",
-    "ipa": "ˈdos"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un dos",
-    "sgDef": "dosul",
-    "plIndef": "dosuri",
-    "plDef": "dosurile",
-    "genDatSgDef": "dosului",
-    "genDatPlDef": "dosurilor"
-   },
-   "examples": [
-    {
-     "text": "Tricoul tău este pe dos.",
-     "en": "Your T-shirt is inside out.",
-     "level": "A1",
-     "source": "tatoeba:6537016"
-    },
-    {
-     "text": "Întoarce punga pe dos.",
-     "en": "Turn the bag inside out.",
-     "level": "A2",
-     "source": "tatoeba:5120480"
-    },
-    {
-     "text": "Scrieți numele și adresa pe dosul plicului, apoi puneți-l în cutia poștală.",
-     "en": "Write your name and address on the back of the envelope, then put it in the postbox.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "place",
-    "clothing"
    ]
   },
   {
@@ -118434,52 +117442,6 @@
    ]
   },
   {
-   "id": "ro:dinspre:prep",
-   "rank": 2887,
-   "lemma": "dinspre",
-   "stressed": null,
-   "pos": "prep",
-   "level": "B1",
-   "translations": [
-    "from",
-    "from the direction of"
-   ],
-   "explanation": "From the direction of, made of din + spre: vântul bate dinspre nord (the wind blows from the north). Unlike de la, which names the exact starting point, dinspre names the direction something comes from. It takes the accusative, usually without an article: dinspre mare, dinspre oraș.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "DEEN-spreh",
-    "ipa": "ˈdin.spre"
-   },
-   "forms": {
-    "kind": "none"
-   },
-   "examples": [
-    {
-     "text": "Vântul bate dinspre nord.",
-     "en": "The wind is blowing from the north.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Furtunile vin dinspre vest.",
-     "en": "The storms come from the west.",
-     "level": "A2",
-     "source": "tatoeba:11972464"
-    },
-    {
-     "text": "Dinspre bucătărie venea un miros minunat de pâine proaspătă.",
-     "en": "A wonderful smell of fresh bread was coming from the kitchen.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "place",
-    "grammar"
-   ]
-  },
-  {
    "id": "ro:ianuarie:noun",
    "rank": 2890,
    "lemma": "ianuarie",
@@ -118528,113 +117490,6 @@
    ],
    "tags": [
     "time"
-   ]
-  },
-  {
-   "id": "ro:deces:noun",
-   "rank": 2892,
-   "lemma": "deces",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "death",
-    "decease"
-   ],
-   "explanation": "Death of a person, in formal and official language: certificat de deces (death certificate), în caz de deces. In everyday speech people say moarte or a murit. Neuter: decesul, plural decese.",
-   "confusions": null,
-   "mnemonic": "Think of English 'deceased': deces is the official word for a death.",
-   "pronunciation": {
-    "simple": "deh-CHES",
-    "ipa": "deˈt͡ʃes"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un deces",
-    "sgDef": "decesul",
-    "plIndef": "decese",
-    "plDef": "decesele",
-    "genDatSgDef": "decesului",
-    "genDatPlDef": "deceselor"
-   },
-   "examples": [
-    {
-     "text": "Am nevoie de certificatul de deces.",
-     "en": "I need the death certificate.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "După decesul bunicului, casa a rămas mamei mele.",
-     "en": "After my grandfather's death, the house went to my mother.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Pentru certificatul de deces trebuie să mergeți la starea civilă cu buletinul persoanei decedate.",
-     "en": "For the death certificate you have to go to the registry office with the deceased person's ID card.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "officialdom",
-    "family"
-   ]
-  },
-  {
-   "id": "ro:gândac:noun",
-   "rank": 2893,
-   "lemma": "gândac",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "beetle",
-    "bug",
-    "cockroach"
-   ],
-   "explanation": "A beetle or similar crawling insect, and in a home usually a cockroach: avem gândaci în bucătărie. Masculine: gândacul, plural gândaci. The â is the sound between i and u, with the tongue pulled back.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "gihn-DAK",
-    "ipa": "ɡɨnˈdak"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "m",
-    "sgIndef": "un gândac",
-    "sgDef": "gândacul",
-    "plIndef": "gândaci",
-    "plDef": "gândacii",
-    "genDatSgDef": "gândacului",
-    "genDatPlDef": "gândacilor"
-   },
-   "examples": [
-    {
-     "text": "Am înghițit un gândac.",
-     "en": "I swallowed a bug.",
-     "level": "A1",
-     "source": "tatoeba:12347644"
-    },
-    {
-     "text": "Copilul se uită la un gândac în grădină.",
-     "en": "The child is looking at a beetle in the garden.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Am chemat o firmă de dezinsecție, pentru că am găsit gândaci în bucătărie.",
-     "en": "We called a pest control company because we found cockroaches in the kitchen.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "animals",
-    "home"
    ]
   },
   {
@@ -118798,58 +117653,6 @@
    ]
   },
   {
-   "id": "ro:deșert:noun",
-   "rank": 2900,
-   "lemma": "deșert",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "desert"
-   ],
-   "explanation": "A desert: deșertul Sahara, în mijlocul deșertului. Neuter: un deșert, două deșerturi. Note the ș, pronounced 'sh'.",
-   "confusions": "Do not confuse deșert (desert) with desert (dessert): la desert means 'for dessert'.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "deh-SHERT",
-    "ipa": "deˈʃert"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un deșert",
-    "sgDef": "deșertul",
-    "plIndef": "deșerturi",
-    "plDef": "deșerturile",
-    "genDatSgDef": "deșertului",
-    "genDatPlDef": "deșerturilor"
-   },
-   "examples": [
-    {
-     "text": "În deșert este foarte cald.",
-     "en": "It's very hot in the desert.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Sahara este un deșert vast.",
-     "en": "The Sahara is a vast desert.",
-     "level": "A2",
-     "source": "tatoeba:1136995"
-    },
-    {
-     "text": "Am făcut o excursie în deșert, unde ziua era foarte cald, iar noaptea era frig.",
-     "en": "We went on a trip to the desert, where it was very hot by day and cold at night.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "nature",
-    "travel"
-   ]
-  },
-  {
    "id": "ro:chinez:adj",
    "rank": 2901,
    "lemma": "chinez",
@@ -118896,69 +117699,6 @@
    "tags": [
     "people",
     "language"
-   ]
-  },
-  {
-   "id": "ro:interna:verb",
-   "rank": 2907,
-   "lemma": "interna",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to admit to hospital",
-    "to hospitalize",
-    "to intern"
-   ],
-   "explanation": "Above all, to admit someone to hospital: a fost internat (he was admitted to hospital), e internată la cardiologie. The opposite is a externa (to discharge). Group I-ez: internez, internează; the noun internat also means a boarding school or student hostel.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "een-ter-NA",
-    "ipa": "in.terˈna"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a interna",
-    "group": "I-ez",
-    "present": {
-     "sg1": "internez",
-     "sg2": "internezi",
-     "sg3": "internează",
-     "pl1": "internăm",
-     "pl2": "internați",
-     "pl3": "internează"
-    },
-    "conjunctive3": "să interneze",
-    "participle": "internat",
-    "imperative": {
-     "sg": "internează",
-     "pl": "internați"
-    }
-   },
-   "examples": [
-    {
-     "text": "Bunicul e internat în spital.",
-     "en": "Grandpa is in hospital.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Medicul a decis să o interneze pentru câteva zile.",
-     "en": "The doctor decided to admit her to hospital for a few days.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Dacă analizele nu ies bine, va trebui să vă internăm ca să vă ținem sub observație.",
-     "en": "If the test results aren't good, we'll have to admit you so we can keep you under observation.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "body",
-    "officialdom"
    ]
   },
   {
@@ -119014,228 +117754,12 @@
    ]
   },
   {
-   "id": "ro:întregime:noun",
-   "rank": 2909,
-   "lemma": "întregime",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "entirety",
-    "whole"
-   ],
-   "explanation": "Almost only used in the phrase în întregime, 'entirely, completely, in full': am citit cartea în întregime, nu e în întregime adevărat. It comes from întreg (whole); the everyday synonyms are complet and total.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "ihn-treh-JEE-meh",
-    "ipa": "ɨn.treˈd͡ʒi.me"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o întregime",
-    "sgDef": "întregimea",
-    "plIndef": "întregimi",
-    "plDef": "întregimile",
-    "genDatSgDef": "întregimii",
-    "genDatPlDef": "întregimilor"
-   },
-   "examples": [
-    {
-     "text": "Am citit cartea în întregime.",
-     "en": "I read the whole book.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Nu înțeleg în întregime ceea ce el a spus.",
-     "en": "I don't entirely understand what he said.",
-     "level": "A2",
-     "source": "tatoeba:5171132"
-    },
-    {
-     "text": "Factura trebuie plătită în întregime până la sfârșitul lunii, altfel plătiți penalități.",
-     "en": "The bill must be paid in full by the end of the month, otherwise you pay late fees.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "quantities"
-   ]
-  },
-  {
-   "id": "ro:abține:verb",
-   "rank": 2910,
-   "lemma": "abține",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to refrain",
-    "to hold back",
-    "to abstain"
-   ],
-   "explanation": "Always reflexive: a se abține de la ceva means to refrain or abstain from something (de la fumat, de la vot). Nu m-am putut abține means 'I couldn't help it'. Group III, conjugated like a ține: mă abțin, te abții, se abține.",
-   "confusions": null,
-   "mnemonic": "Abține is ab- + ține (to hold), like English abstain: to hold yourself back.",
-   "pronunciation": {
-    "simple": "ab-TSEE-neh",
-    "ipa": "abˈt͡si.ne"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a abține",
-    "group": "III",
-    "present": {
-     "sg1": "abțin",
-     "sg2": "abții",
-     "sg3": "abține",
-     "pl1": "abținem",
-     "pl2": "abțineți",
-     "pl3": "abțin"
-    },
-    "conjunctive3": "să abțină",
-    "participle": "abținut",
-    "imperative": {
-     "sg": "abține",
-     "pl": "abțineți"
-    }
-   },
-   "examples": [
-    {
-     "text": "Mă abțin de la alcool.",
-     "en": "I abstain from alcohol.",
-     "level": "A1",
-     "source": "tatoeba:6709714"
-    },
-    {
-     "text": "Te rog să te abții de la fumat.",
-     "en": "Please refrain from smoking.",
-     "level": "A2",
-     "source": "tatoeba:6827891"
-    },
-    {
-     "text": "Știu că ar trebui să mănânc mai puține dulciuri, dar nu mă pot abține când văd o prăjitură.",
-     "en": "I know I should eat fewer sweets, but I can't help myself when I see a cake.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "actions",
-    "feelings"
-   ]
-  },
-  {
-   "id": "ro:surprinzător:adj",
-   "rank": 2914,
-   "lemma": "surprinzător",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "surprising",
-    "surprisingly"
-   ],
-   "explanation": "'Surprinzător' means surprising; it comes from 'a surprinde' (to surprise). Before another adjective it works like an adverb: 'surprinzător de ieftin' (surprisingly cheap). Forms: 'surprinzător, surprinzătoare, surprinzători, surprinzătoare'.",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "soor-preen-zuh-TOR",
-    "ipa": "ˌsur.prin.zəˈtor"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "surprinzător",
-    "fSg": "surprinzătoare",
-    "mPl": "surprinzători",
-    "fPl": "surprinzătoare"
-   },
-   "examples": [
-    {
-     "text": "Filmul este surprinzător.",
-     "en": "The film is surprising.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Prețul a fost surprinzător de mic.",
-     "en": "The price was surprisingly low.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Este surprinzător că nimeni nu a sunat până acum.",
-     "en": "It's surprising that nobody has called yet.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "qualities",
-    "feelings"
-   ]
-  },
-  {
-   "id": "ro:familiar:adj",
-   "rank": 2917,
-   "lemma": "familiar",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "familiar",
-    "informal",
-    "colloquial"
-   ],
-   "explanation": "'Familiar' means familiar, already known ('un chip familiar', a familiar face), and also informal or casual about language and tone ('limbaj familiar', colloquial language). Forms: 'familiar, familiară, familiari, familiare'. To say you know a subject well, Romanians usually say 'sunt familiarizat cu' or 'cunosc bine'.",
-   "confusions": "Do not confuse it with 'familial' (of the family): 'probleme familiale' are family problems.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "fa-mee-lee-AR",
-    "ipa": "fa.mi.liˈar"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "familiar",
-    "fSg": "familiară",
-    "mPl": "familiari",
-    "fPl": "familiare"
-   },
-   "examples": [
-    {
-     "text": "Fața lui îmi pare familiară.",
-     "en": "His face looks familiar to me.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Numele acesta îmi sună familiar.",
-     "en": "This name sounds familiar.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "În e-mailurile de serviciu nu folosim un ton prea familiar.",
-     "en": "In work emails we don't use an overly familiar tone.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "qualities",
-    "language"
-   ]
-  },
-  {
    "id": "ro:sos:noun",
    "rank": 2918,
    "lemma": "sos",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "sauce",
     "gravy",
@@ -119280,58 +117804,6 @@
    ],
    "tags": [
     "food"
-   ]
-  },
-  {
-   "id": "ro:revoluție:noun",
-   "rank": 2920,
-   "lemma": "revoluție",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "revolution"
-   ],
-   "explanation": "'Revoluție' is a revolution, political or figurative ('o revoluție în medicină'). In Romania, 'Revoluția' usually means the events of December 1989. Like most words in '-ție' (English '-tion'), it is feminine: 'o revoluție', 'revoluția', plural 'revoluții'.",
-   "confusions": null,
-   "mnemonic": "Romanian '-ție' matches English '-tion': revoluție, situație, informație.",
-   "pronunciation": {
-    "simple": "reh-vo-LOO-tsee-eh",
-    "ipa": "re.voˈlu.t͡si.e"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o revoluție",
-    "sgDef": "revoluția",
-    "plIndef": "revoluții",
-    "plDef": "revoluțiile",
-    "genDatSgDef": "revoluției",
-    "genDatPlDef": "revoluțiilor"
-   },
-   "examples": [
-    {
-     "text": "Revoluția a fost în 1989.",
-     "en": "The revolution was in 1989.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Revoluția a dus la o nouă eră.",
-     "en": "The revolution led to a new era.",
-     "level": "A2",
-     "source": "tatoeba:5130529"
-    },
-    {
-     "text": "Mulți români își amintesc unde erau când a început revoluția din 1989.",
-     "en": "Many Romanians remember where they were when the 1989 revolution began.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "society",
-    "culture"
    ]
   },
   {
@@ -119387,287 +117859,12 @@
    ]
   },
   {
-   "id": "ro:dispariție:noun",
-   "rank": 2924,
-   "lemma": "dispariție",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "disappearance",
-    "extinction"
-   ],
-   "explanation": "'Dispariție' is the noun of 'a dispărea' (to disappear): a disappearance, or for species, extinction. 'În pericol de dispariție' means endangered. It is feminine: 'o dispariție', 'dispariția', plural 'dispariții'.",
-   "confusions": "Do not mix it up with 'disperare' (despair), which looks similar.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "dees-pa-REE-tsee-eh",
-    "ipa": "dis.paˈri.t͡si.e"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o dispariție",
-    "sgDef": "dispariția",
-    "plIndef": "dispariții",
-    "plDef": "disparițiile",
-    "genDatSgDef": "dispariției",
-    "genDatPlDef": "disparițiilor"
-   },
-   "examples": [
-    {
-     "text": "Dispariția ochelarilor e un mister.",
-     "en": "The disappearance of the glasses is a mystery.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Am anunțat la poliție dispariția portofelului.",
-     "en": "I reported my wallet missing to the police.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Multe specii de păsări sunt amenințate cu dispariția dacă nu le protejăm pădurile.",
-     "en": "Many bird species are threatened with extinction if we don't protect their forests.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "nature",
-    "everyday"
-   ]
-  },
-  {
-   "id": "ro:disperare:noun",
-   "rank": 2926,
-   "lemma": "disperare",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "despair",
-    "desperation"
-   ],
-   "explanation": "'Disperare' is despair or desperation, the noun of 'a dispera'. 'Cu disperare' means desperately, and 'a aduce pe cineva la disperare' means to drive someone to despair. It is a feminine '-are' noun: 'o disperare', 'disperarea'; the plural is rarely used.",
-   "confusions": "Do not mix it up with 'dispariție' (disappearance), from 'a dispărea'.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "dees-peh-RA-reh",
-    "ipa": "dis.peˈra.re"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o disperare",
-    "sgDef": "disperarea",
-    "plIndef": "disperări",
-    "plDef": "disperările",
-    "genDatSgDef": "disperării",
-    "genDatPlDef": "disperărilor"
-   },
-   "examples": [
-    {
-     "text": "Disperarea nu ajută.",
-     "en": "Despair doesn't help.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Am căutat cu disperare un taxi în ploaie.",
-     "en": "I was desperately looking for a taxi in the rain.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Când a pierdut și ultimul tren, i-am văzut disperarea pe față.",
-     "en": "When she missed the last train as well, I saw the despair on her face.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "feelings"
-   ]
-  },
-  {
-   "id": "ro:nod:noun",
-   "rank": 2928,
-   "lemma": "nod",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "knot",
-    "lump (in the throat)",
-    "junction"
-   ],
-   "explanation": "'Nod' is a knot: 'a face un nod' (to tie a knot), 'nodul de la cravată' (the knot of a tie). 'Un nod în gât' is a lump in the throat, and 'nod feroviar' is a railway junction. It is neuter: 'un nod', 'nodul', plural 'noduri'.",
-   "confusions": null,
-   "mnemonic": "From Latin 'nodus', like Italian 'nodo' and English 'node'.",
-   "pronunciation": {
-    "simple": "nod",
-    "ipa": "nod"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "n",
-    "sgIndef": "un nod",
-    "sgDef": "nodul",
-    "plIndef": "noduri",
-    "plDef": "nodurile",
-    "genDatSgDef": "nodului",
-    "genDatPlDef": "nodurilor"
-   },
-   "examples": [
-    {
-     "text": "Sfoara are un nod.",
-     "en": "The string has a knot in it.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Nu știu să-mi fac nodul la cravată.",
-     "en": "I don't know how to tie my tie.",
-     "level": "A2",
-     "source": null
-    },
-    {
-     "text": "Când m-a îmbrățișat la aeroport, am simțit un nod în gât.",
-     "en": "When she hugged me at the airport, I felt a lump in my throat.",
-     "level": "B1",
-     "source": null
-    }
-   ],
-   "tags": [
-    "everyday",
-    "clothing"
-   ]
-  },
-  {
-   "id": "ro:strădui:verb",
-   "rank": 2934,
-   "lemma": "strădui",
-   "stressed": null,
-   "pos": "verb",
-   "level": "B1",
-   "translations": [
-    "to try hard",
-    "to make an effort",
-    "to strive"
-   ],
-   "explanation": "A se strădui means to try hard, to make a real effort to do something. It is always reflexive (mă străduiesc, te străduiești, s-a străduit) and is usually followed by să + subjunctive: mă străduiesc să învăț \"I'm trying hard to learn\". It belongs to group IV-esc, so the present adds -esc/-ește: străduiesc, străduiește; ă sounds like the \"uh\" in \"sofa\".",
-   "confusions": "Do not confuse it with a încerca \"to try, to attempt\": a se strădui stresses the effort (\"to try hard\"), a încerca just means making an attempt.",
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "struh-doo-EE",
-    "ipa": "strəduˈi"
-   },
-   "forms": {
-    "kind": "ro-verb",
-    "infinitive": "a strădui",
-    "group": "IV-esc",
-    "present": {
-     "sg1": "străduiesc",
-     "sg2": "străduiești",
-     "sg3": "străduiește",
-     "pl1": "străduim",
-     "pl2": "străduiți",
-     "pl3": "străduiesc"
-    },
-    "conjunctive3": "să străduiască",
-    "participle": "străduit",
-    "imperative": {
-     "sg": "străduiește",
-     "pl": "străduiți"
-    }
-   },
-   "examples": [
-    {
-     "text": "O să mă străduiesc mai mult.",
-     "en": "I'll try harder.",
-     "level": "A1",
-     "source": "tatoeba:10783532"
-    },
-    {
-     "text": "Nu a trebuit să mă străduiesc prea mult.",
-     "en": "I didn't have to try very hard.",
-     "level": "A2",
-     "source": "tatoeba:12775362"
-    },
-    {
-     "text": "Ne-am străduit foarte mult să ne curățăm noua casă.",
-     "en": "We tried very hard to clean our new house.",
-     "level": "B1",
-     "source": "tatoeba:8760577"
-    }
-   ],
-   "tags": [
-    "actions"
-   ]
-  },
-  {
-   "id": "ro:aprobare:noun",
-   "rank": 2936,
-   "lemma": "aprobare",
-   "stressed": null,
-   "pos": "noun",
-   "level": "B1",
-   "translations": [
-    "approval",
-    "permission",
-    "consent"
-   ],
-   "explanation": "Aprobare is the noun from a aproba \"to approve\": official or personal approval or permission. It is feminine (o aprobare, plural aprobări) and is mostly used with the definite article: a cere aprobarea \"to ask for approval\", cu aprobarea șefului \"with the boss's approval\". Like many nouns in -are, it is formed from the verb's long infinitive, so the meaning is easy to guess from English \"approbation\".",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "a-pro-BAH-reh",
-    "ipa": "aproˈbare"
-   },
-   "forms": {
-    "kind": "ro-noun",
-    "gender": "f",
-    "sgIndef": "o aprobare",
-    "sgDef": "aprobarea",
-    "plIndef": "aprobări",
-    "plDef": "aprobările",
-    "genDatSgDef": "aprobării",
-    "genDatPlDef": "aprobărilor"
-   },
-   "examples": [
-    {
-     "text": "Am nevoie de aprobare.",
-     "en": "I need approval.",
-     "level": "A1",
-     "source": null
-    },
-    {
-     "text": "Tom nu are aprobarea noastră să facă asta.",
-     "en": "Tom doesn't have our permission to do that.",
-     "level": "A2",
-     "source": "tatoeba:8618159"
-    },
-    {
-     "text": "Am nevoie de aprobarea ta înainte de a pleca mai devreme de la lucru.",
-     "en": "I need your approval before I leave work early.",
-     "level": "B1",
-     "source": "tatoeba:8636611"
-    }
-   ],
-   "tags": [
-    "officialdom",
-    "work"
-   ]
-  },
-  {
    "id": "ro:fotograf:noun",
    "rank": 2938,
    "lemma": "fotograf",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "photographer"
    ],
@@ -119711,55 +117908,6 @@
    "tags": [
     "work",
     "leisure"
-   ]
-  },
-  {
-   "id": "ro:complex:adj",
-   "rank": 2939,
-   "lemma": "complex",
-   "stressed": null,
-   "pos": "adj",
-   "level": "B1",
-   "translations": [
-    "complex",
-    "complicated"
-   ],
-   "explanation": "Complex means complex or made of many connected parts, just like in English: o problemă complexă \"a complex problem\". It has four forms: complex, complexă, complecși, complexe; note the spelling change of x to cș in the masculine plural. The same word is also a noun: un complex \"a complex\" (of buildings, or a psychological one).",
-   "confusions": null,
-   "mnemonic": null,
-   "pronunciation": {
-    "simple": "kom-PLEKS",
-    "ipa": "komˈpleks"
-   },
-   "forms": {
-    "kind": "ro-adj",
-    "mSg": "complex",
-    "fSg": "complexă",
-    "mPl": "complecși",
-    "fPl": "complexe"
-   },
-   "examples": [
-    {
-     "text": "Acesta nu este un caz complex.",
-     "en": "This isn't a complex case.",
-     "level": "A1",
-     "source": "tatoeba:6699716"
-    },
-    {
-     "text": "Aceasta este o problemă foarte complexă.",
-     "en": "This is a very complex problem.",
-     "level": "A2",
-     "source": "tatoeba:6699715"
-    },
-    {
-     "text": "Comunicarea lor ar putea fi mult mai complexă decât am crezut.",
-     "en": "Their communication may be much more complex than we thought.",
-     "level": "B1",
-     "source": "tatoeba:2536364"
-    }
-   ],
-   "tags": [
-    "qualities"
    ]
   },
   {
@@ -119818,7 +117966,7 @@
    "lemma": "matematică",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "B1",
    "translations": [
     "mathematics",
     "maths",
@@ -120173,6 +118321,59 @@
    "tags": [
     "qualities",
     "feelings"
+   ]
+  },
+  {
+   "id": "ro:pensie:noun",
+   "rank": 2995,
+   "lemma": "pensie",
+   "stressed": null,
+   "pos": "noun",
+   "level": "B1",
+   "translations": [
+    "pension",
+    "retirement"
+   ],
+   "explanation": "'Pensie' is the money you receive after you stop working, and 'la pensie' means retired: 'a ieși la pensie' (to retire), 'a fi la pensie' (to be retired). A retired person is a 'pensionar'. Feminine: o pensie, pensia, plural pensii.",
+   "confusions": "'Pensie' is a pension (money for retired people), not a guesthouse: a small hotel is 'pensiune', like French 'pension'.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "PEN-see-eh",
+    "ipa": "ˈpen.si.e"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o pensie",
+    "sgDef": "pensia",
+    "plIndef": "pensii",
+    "plDef": "pensiile",
+    "genDatSgDef": "pensiei",
+    "genDatPlDef": "pensiilor"
+   },
+   "examples": [
+    {
+     "text": "Bunicul meu este la pensie.",
+     "en": "My grandfather is retired.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Sunt la pensie de trei ani.",
+     "en": "I've been retired for three years.",
+     "level": "A2",
+     "source": "tatoeba:10790054"
+    },
+    {
+     "text": "Dacă ar avea suficienți bani, ar ieși la pensie.",
+     "en": "If he had enough money, he would retire.",
+     "level": "B1",
+     "source": "tatoeba:13958557"
+    }
+   ],
+   "tags": [
+    "work",
+    "society"
    ]
   },
   {
@@ -120542,6 +118743,110 @@
    ]
   },
   {
+   "id": "ro:spaniol:adj",
+   "rank": 3088,
+   "lemma": "spaniol",
+   "stressed": null,
+   "pos": "adj",
+   "level": "A1",
+   "translations": [
+    "Spanish",
+    "Spaniard"
+   ],
+   "explanation": "'Spaniol' is the adjective Spanish and, as a noun, a Spaniard: 'mâncare spaniolă' (Spanish food), 'un turist spaniol', 'spaniolii' (the Spanish). Forms: spaniol, spaniolă, plural spanioli, spaniole; like all nationality words it is written with a small letter.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "spa-nee-OL",
+    "ipa": "ˌspa.niˈol"
+   },
+   "forms": {
+    "kind": "ro-adj",
+    "mSg": "spaniol",
+    "fSg": "spaniolă",
+    "mPl": "spanioli",
+    "fPl": "spaniole"
+   },
+   "examples": [
+    {
+     "text": "Îmi place mâncarea spaniolă.",
+     "en": "I like Spanish food.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Codurile poștale spaniole au cinci cifre.",
+     "en": "Spanish postcodes have five digits.",
+     "level": "A2",
+     "source": "tatoeba:8962291"
+    },
+    {
+     "text": "Vecinul nostru este spaniol, dar locuiește în România de zece ani și vorbește foarte bine românește.",
+     "en": "Our neighbour is Spanish, but he has lived in Romania for ten years and speaks Romanian very well.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "language",
+    "people"
+   ]
+  },
+  {
+   "id": "ro:reducere:noun",
+   "rank": 3095,
+   "lemma": "reducere",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "discount",
+    "sale",
+    "reduction",
+    "cut"
+   ],
+   "explanation": "In shops 'reducere' is a discount: 'o reducere de 20%', and 'la reducere' means on sale; 'Reduceri!' in a shop window means 'Sale!'. It is also a reduction or cut in general ('reducere de personal'). Feminine: o reducere, reducerea, plural reduceri; it comes from the verb 'a reduce'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "reh-DOO-cheh-reh",
+    "ipa": "reˈdu.t͡ʃe.re"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o reducere",
+    "sgDef": "reducerea",
+    "plIndef": "reduceri",
+    "plDef": "reducerile",
+    "genDatSgDef": "reducerii",
+    "genDatPlDef": "reducerilor"
+   },
+   "examples": [
+    {
+     "text": "Pantofii sunt la reducere.",
+     "en": "The shoes are on sale.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Studenții beneficiază de o reducere la intrarea în muzeu?",
+     "en": "Do students get a discount on museum tickets?",
+     "level": "A2",
+     "source": "tatoeba:13961505"
+    },
+    {
+     "text": "Dacă aveți card de fidelitate, primiți o reducere de zece la sută la toate produsele.",
+     "en": "If you have a loyalty card, you get a ten percent discount on all products.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "shopping"
+   ]
+  },
+  {
    "id": "ro:rezervare:noun",
    "rank": 3100,
    "lemma": "rezervare",
@@ -120661,7 +118966,7 @@
    "lemma": "elefant",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "elephant"
    ],
@@ -120862,12 +119167,56 @@
    ]
   },
   {
+   "id": "ro:treizeci:num",
+   "rank": 3141,
+   "lemma": "treizeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "thirty"
+   ],
+   "explanation": "The number 30, literally 'three tens' (trei + zeci). From 20 upwards a noun needs 'de': 'treizeci de minute' (thirty minutes). The numbers after it are joined with 'și': 'treizeci și unu' (31), 'treizeci și cinci' (35).",
+   "confusions": "Do not mix up 'treizeci' (30) and 'treisprezece' (13).",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "tray-ZECH",
+    "ipa": "trejˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Am treizeci de ani.",
+     "en": "I'm thirty years old.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "A durat cam treizeci de minute.",
+     "en": "It took about thirty minutes.",
+     "level": "A2",
+     "source": "tatoeba:8180957"
+    },
+    {
+     "text": "Oferta va fi valabilă timp de treizeci de zile.",
+     "en": "The offer will be valid for thirty days.",
+     "level": "B1",
+     "source": "tatoeba:14068647"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
    "id": "ro:cereală:noun",
    "rank": 3143,
    "lemma": "cereală",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "cereal",
     "grain"
@@ -120911,6 +119260,55 @@
    ],
    "tags": [
     "food"
+   ]
+  },
+  {
+   "id": "ro:italian:adj",
+   "rank": 3151,
+   "lemma": "italian",
+   "stressed": null,
+   "pos": "adj",
+   "level": "A1",
+   "translations": [
+    "Italian"
+   ],
+   "explanation": "'Italian' means Italian and, as a noun, an Italian man; an Italian woman is 'o italiancă'. Note the plural: italieni, italiene. The feminine 'italiană' is also the language: 'vorbesc italiană', 'limba italiană', written with a small letter.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ee-ta-lee-AN",
+    "ipa": "ˌi.ta.liˈan"
+   },
+   "forms": {
+    "kind": "ro-adj",
+    "mSg": "italian",
+    "fSg": "italiană",
+    "mPl": "italieni",
+    "fPl": "italiene"
+   },
+   "examples": [
+    {
+     "text": "Cum spui asta în italiană?",
+     "en": "How do you say that in Italian?",
+     "level": "A1",
+     "source": "tatoeba:2536514"
+    },
+    {
+     "text": "Ai poftă de mâncare italiană?",
+     "en": "Do you feel like Italian food?",
+     "level": "A2",
+     "source": "tatoeba:13626475"
+    },
+    {
+     "text": "Soția mea vorbește italiana perfect pentru că este din Italia.",
+     "en": "My wife speaks Italian perfectly because she's from Italy.",
+     "level": "B1",
+     "source": "tatoeba:14031888"
+    }
+   ],
+   "tags": [
+    "language",
+    "people"
    ]
   },
   {
@@ -122592,6 +120990,50 @@
    ]
   },
   {
+   "id": "ro:cincizeci:num",
+   "rank": 3524,
+   "lemma": "cincizeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "fifty"
+   ],
+   "explanation": "The number 50 (cinci + zeci). From 20 upwards a noun needs 'de': 'cincizeci de lei'. In normal speech the middle 'ci' is hardly heard, so it sounds like 'cinzeci'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "cheen-ZECH",
+    "ipa": "t͡ʃinˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Tatăl meu are cincizeci de ani.",
+     "en": "My father is fifty years old.",
+     "level": "A1",
+     "source": "tatoeba:5092345"
+    },
+    {
+     "text": "Am plătit cam cincizeci de dolari.",
+     "en": "I paid about fifty dollars.",
+     "level": "A2",
+     "source": "tatoeba:5169866"
+    },
+    {
+     "text": "Dacă vă abonați pentru un an, plătiți doar cincizeci de lei pe lună în loc de șaptezeci.",
+     "en": "If you subscribe for a year, you pay only fifty lei a month instead of seventy.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
    "id": "ro:musafir:noun",
    "rank": 3527,
    "lemma": "musafir",
@@ -122703,7 +121145,7 @@
    "lemma": "balcon",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "balcony"
    ],
@@ -123580,6 +122022,69 @@
    ],
    "tags": [
     "food"
+   ]
+  },
+  {
+   "id": "ro:saluta:verb",
+   "rank": 3719,
+   "lemma": "saluta",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A2",
+   "translations": [
+    "to greet",
+    "to say hello to",
+    "to salute"
+   ],
+   "explanation": "A saluta means to greet someone: to say hello, nod or wave. It takes a direct object (îl salut pe vecin \"I greet the neighbour\"). It is a group I verb without -ez: salut, saluți, salută; the first-person form salut is also the everyday greeting \"Hi!\".",
+   "confusions": null,
+   "mnemonic": "Like English salute, French saluer and Italian salutare.",
+   "pronunciation": {
+    "simple": "sa-loo-TA",
+    "ipa": "sa.luˈta"
+   },
+   "forms": {
+    "kind": "ro-verb",
+    "infinitive": "a saluta",
+    "group": "I",
+    "present": {
+     "sg1": "salut",
+     "sg2": "saluți",
+     "sg3": "salută",
+     "pl1": "salutăm",
+     "pl2": "salutați",
+     "pl3": "salută"
+    },
+    "conjunctive3": "să salute",
+    "participle": "salutat",
+    "imperative": {
+     "sg": "salută",
+     "pl": "salutați"
+    }
+   },
+   "examples": [
+    {
+     "text": "Salut colegii în fiecare dimineață.",
+     "en": "I greet my colleagues every morning.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Tom l-a salutat pe vecinul său.",
+     "en": "Tom said hello to his neighbour.",
+     "level": "A2",
+     "source": "tatoeba:12773076"
+    },
+    {
+     "text": "Când ne-am întâlnit pe stradă, profesorul m-a salutat cu mâna.",
+     "en": "When we met in the street, the teacher waved to me.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "politeness",
+    "communication"
    ]
   },
   {
@@ -125110,6 +123615,50 @@
    ]
   },
   {
+   "id": "ro:mie:num",
+   "rank": 4111,
+   "lemma": "mie",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "thousand"
+   ],
+   "explanation": "'Mie' is a thousand. Like 'sută', it is a feminine noun, so the counted noun follows with 'de': 'o mie de lei', 'două mii de euro', 'mii de oameni' (thousands of people). Years are said with it too: 'două mii douăzeci și șase' (2026).",
+   "confusions": "The same spelling is also the stressed dative of 'eu' (to me): 'Mie îmi place' (I like it), 'Și mie' (Me too).",
+   "mnemonic": "Latin 'mille', as in 'millennium'.",
+   "pronunciation": {
+    "simple": "MEE-eh",
+    "ipa": "ˈmi.e"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Telefonul costă o mie de lei.",
+     "en": "The phone costs a thousand lei.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Acest castel are peste o mie de ani.",
+     "en": "This castle is over a thousand years old.",
+     "level": "A2",
+     "source": "tatoeba:8961057"
+    },
+    {
+     "text": "Am economisit două mii de lei ca să plecăm în vacanță la vară.",
+     "en": "We've saved two thousand lei so that we can go on holiday in the summer.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
    "id": "ro:desena:verb",
    "rank": 4164,
    "lemma": "desena",
@@ -125628,12 +124177,119 @@
    ]
   },
   {
+   "id": "ro:nouă:num",
+   "rank": 4730,
+   "lemma": "nouă",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "nine"
+   ],
+   "explanation": "The number nine; it has one form for all genders: 'nouă ore', 'nouă frați'. Related numbers: nouăsprezece (19), nouăzeci (90), nouă sute (900). 'La nouă' means at nine o'clock.",
+   "confusions": "The same spelling is also the feminine of 'nou' (new): 'o mașină nouă' (a new car), and the dative 'nouă' (to us): 'Nouă ne place' (We like it).",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "NO-wuh",
+    "ipa": "ˈno.wə"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Unu, doi, trei, patru, cinci, șase, șapte, opt, nouă, zece.",
+     "en": "One, two, three, four, five, six, seven, eight, nine, ten.",
+     "level": "A1",
+     "source": "tatoeba:382293"
+    },
+    {
+     "text": "Lucrez de luni până vineri, de la nouă la cinci.",
+     "en": "I work Monday to Friday, from nine to five.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Magazinul se deschide la nouă, dar am ajuns mai devreme ca să găsesc un loc de parcare.",
+     "en": "The shop opens at nine, but I arrived earlier to find a parking space.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:proba:verb",
+   "rank": 4894,
+   "lemma": "proba",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A2",
+   "translations": [
+    "to try on",
+    "to test",
+    "to prove"
+   ],
+   "explanation": "In everyday life a proba mostly means to try on clothes or shoes in a shop; in formal language it can also mean to prove. It is a group I verb with -ez: probez, probezi, probează. The related noun is probă \"test, trial\", as in cabina de probă \"fitting room\".",
+   "confusions": "To try (to attempt) is a încerca, not a proba: Încerc să dorm \"I'm trying to sleep\", but Probez rochia \"I'm trying on the dress\". To prove in everyday speech is usually a dovedi.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "pro-BA",
+    "ipa": "proˈba"
+   },
+   "forms": {
+    "kind": "ro-verb",
+    "infinitive": "a proba",
+    "group": "I-ez",
+    "present": {
+     "sg1": "probez",
+     "sg2": "probezi",
+     "sg3": "probează",
+     "pl1": "probăm",
+     "pl2": "probați",
+     "pl3": "probează"
+    },
+    "conjunctive3": "să probeze",
+    "participle": "probat",
+    "imperative": {
+     "sg": "probează",
+     "pl": "probați"
+    }
+   },
+   "examples": [
+    {
+     "text": "Pot să probez rochia?",
+     "en": "Can I try on the dress?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "De ce nu probezi această rochie?",
+     "en": "Why don't you try on this dress?",
+     "level": "A2",
+     "source": "tatoeba:14029270"
+    },
+    {
+     "text": "Dacă probezi pantofii înainte să-i cumperi, nu vei avea surprize acasă.",
+     "en": "If you try on the shoes before you buy them, you won't get any surprises at home.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "clothing",
+    "shopping"
+   ]
+  },
+  {
    "id": "ro:cetățenie:noun",
    "rank": 4970,
    "lemma": "cetățenie",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "citizenship",
     "nationality"
@@ -127166,7 +125822,7 @@
    "lemma": "handbal",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "handball"
    ],
@@ -127217,7 +125873,7 @@
    "lemma": "volei",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "volleyball"
    ],
@@ -127268,7 +125924,7 @@
    "lemma": "fotbalist",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "footballer",
     "football player",
@@ -127377,7 +126033,7 @@
    "lemma": "girafă",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "giraffe"
    ],
@@ -127428,7 +126084,7 @@
    "lemma": "valută",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "foreign currency",
     "currency"
@@ -127481,7 +126137,7 @@
    "lemma": "viză",
    "stressed": null,
    "pos": "noun",
-   "level": "A1",
+   "level": "A2",
    "translations": [
     "visa"
    ],
@@ -129623,7 +128279,7 @@
    "lemma": "ciorbă",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "sour soup",
     "soup"
@@ -130893,7 +129549,7 @@
    "lemma": "tramvai",
    "stressed": null,
    "pos": "noun",
-   "level": "A2",
+   "level": "A1",
    "translations": [
     "tram",
     "streetcar"
@@ -132629,7 +131285,7 @@
    "lemma": "sirop",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "syrup",
     "cordial",
@@ -132998,7 +131654,7 @@
    "lemma": "sarma",
    "stressed": null,
    "pos": "noun",
-   "level": "B1",
+   "level": "A2",
    "translations": [
     "stuffed cabbage roll",
     "sarma"
@@ -133761,6 +132417,1143 @@
    "tags": [
     "work",
     "technology"
+   ]
+  },
+  {
+   "id": "ro:unsprezece:num",
+   "rank": 5333,
+   "lemma": "unsprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "eleven"
+   ],
+   "explanation": "The number 11, literally 'one on ten' (unu spre zece); all the teens are built this way. It has one form for all genders, and from 11 to 19 the noun follows directly without 'de': 'unsprezece ani'. In casual speech it is shortened to 'unșpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "OON-spreh-zeh-cheh",
+    "ipa": "ˈun.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Este deja unsprezece.",
+     "en": "It's already eleven.",
+     "level": "A1",
+     "source": "tatoeba:2536479"
+    },
+    {
+     "text": "Am o programare la medic la ora unsprezece.",
+     "en": "I have a doctor's appointment at eleven.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Dacă trenul nu întârzie, ajungem acasă pe la unsprezece.",
+     "en": "If the train isn't late, we'll be home at around eleven.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:doisprezece:num",
+   "rank": 5333,
+   "lemma": "doisprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "twelve"
+   ],
+   "explanation": "The number 12 (doi spre zece). Like 'doi/două' it agrees in gender: 'doisprezece' with masculine nouns ('doisprezece ani'), 'douăsprezece' with feminine and neuter nouns and for the time ('douăsprezece luni', 'ora douăsprezece'). The noun follows without 'de'; in speech you hear 'doișpe/douășpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "DOY-spreh-zeh-cheh",
+    "ipa": "ˈdoj.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Ania și Piotr au doisprezece ani.",
+     "en": "Ania and Piotr are twelve.",
+     "level": "A1",
+     "source": "tatoeba:923854"
+    },
+    {
+     "text": "Un an are douăsprezece luni.",
+     "en": "A year has twelve months.",
+     "level": "A2",
+     "source": "tatoeba:6573135"
+    },
+    {
+     "text": "Fiul meu are doar doisprezece ani, dar este deja mai înalt decât mine.",
+     "en": "My son is only twelve, but he's already taller than me.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:treisprezece:num",
+   "rank": 5333,
+   "lemma": "treisprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "thirteen"
+   ],
+   "explanation": "The number 13 (trei spre zece). It has one form for all genders, and the noun follows without 'de': 'treisprezece ani'. With the 24-hour clock, common in Romania, 'ora treisprezece' is 1 p.m.; in speech it is shortened to 'treișpe'.",
+   "confusions": "Do not mix up 'treisprezece' (13) and 'treizeci' (30).",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "TRAY-spreh-zeh-cheh",
+    "ipa": "ˈtrej.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Tom are doar treisprezece ani.",
+     "en": "Tom is only thirteen years old.",
+     "level": "A1",
+     "source": "tatoeba:9636152"
+    },
+    {
+     "text": "Autobuzul pleacă la ora treisprezece.",
+     "en": "The bus leaves at 1 p.m.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Biroul este închis între douăsprezece și treisprezece, când angajații au pauza de masă.",
+     "en": "The office is closed between twelve and one, when the staff have their lunch break.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:paisprezece:num",
+   "rank": 5333,
+   "lemma": "paisprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "fourteen"
+   ],
+   "explanation": "The number 14, a shortened 'patru spre zece'; the longer form 'patrusprezece' is also correct but less common. It has one form for all genders, and the noun follows without 'de': 'paisprezece zile'. In speech it becomes 'paișpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "PIE-spreh-zeh-cheh",
+    "ipa": "ˈpaj.spre.ze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Fiica mea are paisprezece ani.",
+     "en": "My daughter is fourteen.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Am stat paisprezece zile la mare.",
+     "en": "We spent fourteen days at the seaside.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Dacă vrei să returnezi produsul, ai la dispoziție paisprezece zile de la cumpărare.",
+     "en": "If you want to return the product, you have fourteen days from the purchase.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:cincisprezece:num",
+   "rank": 5333,
+   "lemma": "cincisprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "fifteen"
+   ],
+   "explanation": "The number 15 (cinci spre zece). It has one form for all genders, and the noun follows without 'de': 'cincisprezece minute'. The final 'i' of 'cinci' is hardly heard, and in speech the word is shortened to 'cinșpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "CHEENCH-spreh-zeh-cheh",
+    "ipa": "ˈt͡ʃint͡ʃʲ.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Fratele meu are cincisprezece ani.",
+     "en": "My brother is fifteen.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Stau în Germania până pe cincisprezece septembrie.",
+     "en": "I'm staying in Germany until the fifteenth of September.",
+     "level": "A2",
+     "source": "tatoeba:13929538"
+    },
+    {
+     "text": "Când lucram la o școală publică, aveam cincisprezece elevi în clasă.",
+     "en": "When I worked at a state school, I had fifteen pupils in my class.",
+     "level": "B1",
+     "source": "tatoeba:411851"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:șaisprezece:num",
+   "rank": 5333,
+   "lemma": "șaisprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "sixteen"
+   ],
+   "explanation": "The number 16, from 'șase spre zece', with 'șase' shortened to 'șai'. It has one form for all genders, and the noun follows without 'de': 'șaisprezece ani'. In speech it becomes 'șaișpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "SHY-spreh-zeh-cheh",
+    "ipa": "ˈʃaj.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Sora mea are șaisprezece ani.",
+     "en": "My sister is sixteen.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Emily a lăsat școala când avea șaisprezece ani.",
+     "en": "Emily left school at sixteen.",
+     "level": "A2",
+     "source": "tatoeba:2634921"
+    },
+    {
+     "text": "Fiica mea lucrează în vacanțe de când avea șaisprezece ani, ca să-și câștige banii de buzunar.",
+     "en": "My daughter has worked in the holidays since she was sixteen, to earn her own pocket money.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:șaptesprezece:num",
+   "rank": 5333,
+   "lemma": "șaptesprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "seventeen"
+   ],
+   "explanation": "The number 17 (șapte spre zece). It has one form for all genders, and the noun follows without 'de': 'șaptesprezece ani'. In speech it is shortened to 'șapteșpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "SHAP-teh-spreh-zeh-cheh",
+    "ipa": "ˈʃap.te.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Prietenul meu are șaptesprezece ani.",
+     "en": "My friend is seventeen.",
+     "level": "A1",
+     "source": "tatoeba:13728578"
+    },
+    {
+     "text": "Farmacia se închide la ora șaptesprezece.",
+     "en": "The pharmacy closes at 5 p.m.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Trenul spre Cluj pleacă de la linia șaptesprezece, așa că trebuie să ne grăbim.",
+     "en": "The train to Cluj leaves from platform seventeen, so we have to hurry.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:optsprezece:num",
+   "rank": 5333,
+   "lemma": "optsprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "eighteen"
+   ],
+   "explanation": "The number 18 (opt spre zece). It has one form for all genders, and the noun follows without 'de': 'optsprezece ani'. In Romania you come of age at eighteen; in speech the word is shortened to 'optșpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "OPT-spreh-zeh-cheh",
+    "ipa": "ˈopt.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Am optsprezece ani.",
+     "en": "I'm eighteen.",
+     "level": "A1",
+     "source": "tatoeba:9014837"
+    },
+    {
+     "text": "Magazinul este deschis până la ora optsprezece.",
+     "en": "The shop is open until 6 p.m.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Când el a împlinit optsprezece ani, și-a luat permisul de condus.",
+     "en": "When he turned eighteen, he got his driving licence.",
+     "level": "B1",
+     "source": "tatoeba:14122409"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:nouăsprezece:num",
+   "rank": 5333,
+   "lemma": "nouăsprezece",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "nineteen"
+   ],
+   "explanation": "The number 19 (nouă spre zece), the last of the teens. It has one form for all genders, and the noun follows without 'de': 'nouăsprezece ani'; from 20 on you need 'de' ('douăzeci de ani'). In speech it is shortened to 'nouășpe'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "NO-wuh-spreh-zeh-cheh",
+    "ipa": "ˈno.wə.spreˌze.t͡ʃe"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Fratele meu are nouăsprezece ani.",
+     "en": "My brother is nineteen.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Cursul de engleză începe la ora nouăsprezece.",
+     "en": "The English class starts at 7 p.m.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Am plecat de acasă când aveam nouăsprezece ani, ca să studiez la București.",
+     "en": "I left home when I was nineteen to study in Bucharest.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:patruzeci:num",
+   "rank": 5333,
+   "lemma": "patruzeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "forty"
+   ],
+   "explanation": "The number 40, literally 'four tens' (patru + zeci). From 20 upwards a noun needs 'de': 'patruzeci de ani' (forty years). The numbers after it are joined with 'și': 'patruzeci și doi' (42).",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "pa-troo-ZECH",
+    "ipa": "pa.truˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Eu am patruzeci de ani.",
+     "en": "I'm forty years old.",
+     "level": "A1",
+     "source": "tatoeba:3610759"
+    },
+    {
+     "text": "Drumul până la birou durează patruzeci de minute.",
+     "en": "The journey to the office takes forty minutes.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "El trebuie să aibă în jur de patruzeci de ani.",
+     "en": "He must be around forty.",
+     "level": "B1",
+     "source": "tatoeba:2705071"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:șaizeci:num",
+   "rank": 5333,
+   "lemma": "șaizeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "sixty"
+   ],
+   "explanation": "The number 60, from 'șase' (six) shortened to 'șai' + 'zeci', as in 'șaisprezece'. From 20 upwards a noun needs 'de': 'șaizeci de minute'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "shy-ZECH",
+    "ipa": "ʃajˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Sunt șaizeci de secunde într-un minut.",
+     "en": "There are sixty seconds in a minute.",
+     "level": "A1",
+     "source": "tatoeba:2804863"
+    },
+    {
+     "text": "Ea are aproape șaizeci de ani.",
+     "en": "She is almost sixty years old.",
+     "level": "A2",
+     "source": "tatoeba:6609873"
+    },
+    {
+     "text": "Bunicul ei și-a luat familia în Germania de Vest acum șaizeci de ani.",
+     "en": "Her grandfather took his family to West Germany sixty years ago.",
+     "level": "B1",
+     "source": "tatoeba:13959079"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:șaptezeci:num",
+   "rank": 5333,
+   "lemma": "șaptezeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "seventy"
+   ],
+   "explanation": "The number 70 (șapte + zeci). From 20 upwards a noun needs 'de', also after compound numbers: 'șaptezeci și patru de membri' (seventy-four members).",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "shap-teh-ZECH",
+    "ipa": "ˌʃap.teˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bunica mea are șaptezeci de ani.",
+     "en": "My grandmother is seventy.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Organizația are șaptezeci și patru de membri.",
+     "en": "The organization has seventy-four members.",
+     "level": "A2",
+     "source": "tatoeba:14032711"
+    },
+    {
+     "text": "Biletul de avion costă șaptezeci de euro dacă îl cumperi cu o lună înainte.",
+     "en": "The plane ticket costs seventy euros if you buy it a month in advance.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:optzeci:num",
+   "rank": 5333,
+   "lemma": "optzeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "eighty"
+   ],
+   "explanation": "The number 80 (opt + zeci). From 20 upwards a noun needs 'de': 'optzeci de lei'. 'Anii optzeci' means the eighties.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "opt-ZECH",
+    "ipa": "optˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Buni are optzeci de ani.",
+     "en": "My gran is eighty years old.",
+     "level": "A1",
+     "source": "tatoeba:8961882"
+    },
+    {
+     "text": "S-a născut în anii optzeci.",
+     "en": "He was born in the eighties.",
+     "level": "A2",
+     "source": "tatoeba:10452454"
+    },
+    {
+     "text": "Deși are optzeci de ani, vecina noastră merge în fiecare zi pe jos la piață.",
+     "en": "Although she is eighty, our neighbour walks to the market every day.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:nouăzeci:num",
+   "rank": 5333,
+   "lemma": "nouăzeci",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "ninety"
+   ],
+   "explanation": "The number 90 (nouă + zeci). From 20 upwards a noun needs 'de': 'nouăzeci de ani'. 'Anii nouăzeci' means the nineties.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "no-wuh-ZECH",
+    "ipa": "no.wəˈzet͡ʃʲ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bunicul nostru are nouăzeci de ani.",
+     "en": "Our grandfather is ninety years old.",
+     "level": "A1",
+     "source": "tatoeba:12125735"
+    },
+    {
+     "text": "Bunica mea împlinește nouăzeci de ani duminică.",
+     "en": "My grandmother turns ninety on Sunday.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Nu e deloc rar să trăiești peste nouăzeci de ani.",
+     "en": "It is not at all rare to live past ninety.",
+     "level": "B1",
+     "source": "tatoeba:2536395"
+    }
+   ],
+   "tags": [
+    "quantities"
+   ]
+  },
+  {
+   "id": "ro:român:adj",
+   "rank": 5333,
+   "lemma": "român",
+   "stressed": null,
+   "pos": "adj",
+   "level": "A1",
+   "translations": [
+    "Romanian"
+   ],
+   "explanation": "'Român' means Romanian and, as a noun, a Romanian man; a Romanian woman is 'o româncă'. The feminine 'română' is the language: 'limba română', 'vorbesc română' (or 'vorbesc românește'). It is written with a small letter, but the country is 'România'; 'â' is a vowel between 'i' and 'u', with the tongue pulled back.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ro-MIHN",
+    "ipa": "roˈmɨn"
+   },
+   "forms": {
+    "kind": "ro-adj",
+    "mSg": "român",
+    "fSg": "română",
+    "mPl": "români",
+    "fPl": "române"
+   },
+   "examples": [
+    {
+     "text": "Soțul meu este român.",
+     "en": "My husband is Romanian.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Cărțile mele sunt în limba română, ale ei sunt în engleză.",
+     "en": "My books are in Romanian; hers are in English.",
+     "level": "A2",
+     "source": "tatoeba:407961"
+    },
+    {
+     "text": "Mulți români lucrează în străinătate, dar se întorc acasă de Crăciun.",
+     "en": "Many Romanians work abroad, but they come home for Christmas.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "language",
+    "people"
+   ]
+  },
+  {
+   "id": "ro:românește:adv",
+   "rank": 5333,
+   "lemma": "românește",
+   "stressed": null,
+   "pos": "adv",
+   "level": "A1",
+   "translations": [
+    "in Romanian",
+    "Romanian (language)"
+   ],
+   "explanation": "'Românește' means 'in Romanian, the Romanian way' and is used mainly with 'a vorbi', 'a ști' and 'a spune': 'Vorbiți românește?' (Do you speak Romanian?). It means the same as 'în română'. Other languages form such adverbs with '-ește' too: 'englezește', 'franțuzește', 'nemțește'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ro-mih-NESH-teh",
+    "ipa": "ro.mɨˈneʃ.te"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Știi să vorbești românește?",
+     "en": "Can you speak Romanian?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Cum se spune românește?",
+     "en": "How do you say it in Romanian?",
+     "level": "A2",
+     "source": "tatoeba:12087393"
+    },
+    {
+     "text": "Deși locuiește aici de puțin timp, colegul meu italian vorbește deja românește destul de bine.",
+     "en": "Although he has only lived here for a short time, my Italian colleague already speaks Romanian quite well.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "language"
+   ]
+  },
+  {
+   "id": "ro:anotimp:noun",
+   "rank": 5333,
+   "lemma": "anotimp",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A1",
+   "translations": [
+    "season"
+   ],
+   "explanation": "One of the four seasons: primăvara, vara, toamna, iarna. Neuter: un anotimp, plural anotimpuri. For a sports or TV season Romanian uses 'sezon', not 'anotimp'.",
+   "confusions": null,
+   "mnemonic": "It is built from 'an' (year) + 'timp' (time): a 'time of the year'.",
+   "pronunciation": {
+    "simple": "a-no-TEEMP",
+    "ipa": "a.noˈtimp"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "n",
+    "sgIndef": "un anotimp",
+    "sgDef": "anotimpul",
+    "plIndef": "anotimpuri",
+    "plDef": "anotimpurile",
+    "genDatSgDef": "anotimpului",
+    "genDatPlDef": "anotimpurilor"
+   },
+   "examples": [
+    {
+     "text": "Anul are patru anotimpuri.",
+     "en": "The year has four seasons.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Primăvara este anotimpul iubirii.",
+     "en": "Spring is the season of love.",
+     "level": "A2",
+     "source": "tatoeba:12021966"
+    },
+    {
+     "text": "Îmi place să locuiesc aici, pentru că fiecare anotimp are frumusețea lui.",
+     "en": "I like living here, because every season has its own beauty.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "time",
+    "nature"
+   ]
+  },
+  {
+   "id": "ro:vânzătoare:noun",
+   "rank": 5333,
+   "lemma": "vânzătoare",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "saleswoman",
+    "shop assistant (woman)"
+   ],
+   "explanation": "A woman who sells in a shop or at a market, the feminine of 'vânzător' (from 'a vinde', to sell). Feminine, with the same form in the singular and plural: o vânzătoare, două vânzătoare; with the article vânzătoarea, vânzătoarele. The 'â' is a vowel between 'i' and 'u', with the tongue pulled back.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "vihn-zuh-TWAH-reh",
+    "ipa": "vɨn.zəˈto̯a.re"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o vânzătoare",
+    "sgDef": "vânzătoarea",
+    "plIndef": "vânzătoare",
+    "plDef": "vânzătoarele",
+    "genDatSgDef": "vânzătoarei",
+    "genDatPlDef": "vânzătoarelor"
+   },
+   "examples": [
+    {
+     "text": "Vânzătoarea este foarte amabilă.",
+     "en": "The shop assistant is very friendly.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Vânzătoarea ne-a spus că pantofii nu mai sunt pe stoc.",
+     "en": "The shop assistant told us the shoes are out of stock.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Am întrebat-o pe vânzătoare dacă pot plăti cu cardul, pentru că nu aveam bani la mine.",
+     "en": "I asked the shop assistant if I could pay by card, because I had no cash on me.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "shopping",
+    "work"
+   ]
+  },
+  {
+   "id": "ro:turist:noun",
+   "rank": 5333,
+   "lemma": "turist",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "tourist"
+   ],
+   "explanation": "A tourist, as in English. Masculine: un turist, turistul, plural turiști (st becomes șt); a woman is 'o turistă'. The adjective is 'turistic': 'o zonă turistică' (a tourist area).",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "too-REEST",
+    "ipa": "tuˈrist"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "m",
+    "sgIndef": "un turist",
+    "sgDef": "turistul",
+    "plIndef": "turiști",
+    "plDef": "turiștii",
+    "genDatSgDef": "turistului",
+    "genDatPlDef": "turiștilor"
+   },
+   "examples": [
+    {
+     "text": "Nu sunt de aici, sunt turist.",
+     "en": "I'm not from here, I'm a tourist.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "În fiecare an, milioane de turiști vin să viziteze acest loc.",
+     "en": "Every year, millions of tourists come to visit this place.",
+     "level": "A2",
+     "source": "tatoeba:10815427"
+    },
+    {
+     "text": "Vara, centrul vechi este plin de turiști, așa că prefer să ies seara târziu.",
+     "en": "In summer the old town is full of tourists, so I prefer to go out late in the evening.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "ro:mărțișor:noun",
+   "rank": 5333,
+   "lemma": "mărțișor",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "March charm",
+    "spring token given on 1 March"
+   ],
+   "explanation": "A 'mărțișor' is a small charm on a red-and-white string that people give, mainly to women and girls, on 1 March to welcome spring. It is worn on clothing for some days or the whole month. Neuter: un mărțișor, plural mărțișoare; the name comes from 'martie' (March).",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "mur-tsee-SHOR",
+    "ipa": "mər.t͡siˈʃor"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "n",
+    "sgIndef": "un mărțișor",
+    "sgDef": "mărțișorul",
+    "plIndef": "mărțișoare",
+    "plDef": "mărțișoarele",
+    "genDatSgDef": "mărțișorului",
+    "genDatPlDef": "mărțișoarelor"
+   },
+   "examples": [
+    {
+     "text": "Am cumpărat un mărțișor pentru mama.",
+     "en": "I bought a March charm for my mother.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "La întâi martie, colegii ne-au dăruit mărțișoare.",
+     "en": "On the first of March, our colleagues gave us spring charms.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Mulți oameni poartă mărțișorul până la sfârșitul lunii martie, apoi îl agață de un pom înflorit.",
+     "en": "Many people wear their March charm until the end of March, then hang it on a tree in blossom.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "id": "ro:librărie:noun",
+   "rank": 5333,
+   "lemma": "librărie",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "bookshop",
+    "bookstore"
+   ],
+   "explanation": "A shop that sells books, like French 'librairie' and Italian 'libreria'. Feminine: o librărie, librăria, plural librării; 'la librărie' means at or to the bookshop.",
+   "confusions": "False friend: 'librărie' is a bookshop, not a library. A library is 'bibliotecă'.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "lee-bruh-REE-eh",
+    "ipa": "li.brəˈri.e"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o librărie",
+    "sgDef": "librăria",
+    "plIndef": "librării",
+    "plDef": "librăriile",
+    "genDatSgDef": "librăriei",
+    "genDatPlDef": "librăriilor"
+   },
+   "examples": [
+    {
+     "text": "Mă duc des la librărie.",
+     "en": "I often go to the bookshop.",
+     "level": "A1",
+     "source": "tatoeba:1138131"
+    },
+    {
+     "text": "Am cumpărat câteva cărți de la librărie.",
+     "en": "I bought a few books at the bookshop.",
+     "level": "A2",
+     "source": "tatoeba:4421721"
+    },
+    {
+     "text": "Am trecut pe la librărie și mi-am cumpărat o carte interesantă.",
+     "en": "I dropped by the bookshop and bought myself an interesting book.",
+     "level": "B1",
+     "source": "tatoeba:405841"
+    }
+   ],
+   "tags": [
+    "shopping",
+    "city"
+   ]
+  },
+  {
+   "id": "ro:aplicație:noun",
+   "rank": 5333,
+   "lemma": "aplicație",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A2",
+   "translations": [
+    "app",
+    "application"
+   ],
+   "explanation": "Today aplicație most often means an app on a phone or computer; it can also mean the practical application of something. It is feminine with the enclitic article: aplicația \"the app\", plural aplicații. Like many words in -ție, it matches English and French -tion (application).",
+   "confusions": "A job application is not usually aplicație but cerere or candidatură, although aplicație is heard in this sense under English influence.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "a-plee-KA-tsee-eh",
+    "ipa": "a.pliˈka.t͡si.e"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o aplicație",
+    "sgDef": "aplicația",
+    "plIndef": "aplicații",
+    "plDef": "aplicațiile",
+    "genDatSgDef": "aplicației",
+    "genDatPlDef": "aplicațiilor"
+   },
+   "examples": [
+    {
+     "text": "Am o aplicație nouă pe telefon.",
+     "en": "I have a new app on my phone.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "I-ai putea arăta lui Tom cum să folosească aplicația asta?",
+     "en": "Could you show Tom how to use this app?",
+     "level": "A2",
+     "source": "tatoeba:5232613"
+    },
+    {
+     "text": "Cu ajutorul acestei aplicații, veți putea sincroniza fotografiile și muzica între aparatele dumneavoastră.",
+     "en": "This app will let you sync your photos and music between all your devices.",
+     "level": "B1",
+     "source": "tatoeba:1137565"
+    }
+   ],
+   "tags": [
+    "technology"
+   ]
+  },
+  {
+   "id": "ro:încălzi:verb",
+   "rank": 5333,
+   "lemma": "încălzi",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A2",
+   "translations": [
+    "to warm",
+    "to heat up"
+   ],
+   "explanation": "A încălzi means to make something warm: food, water, a room. The reflexive a se încălzi means to get warmer, to warm oneself, or (in sport) to warm up. It is a group IV verb with -esc: încălzesc, încălzește; the initial î is a sound between \"i\" and \"u\", with the tongue pulled back.",
+   "confusions": null,
+   "mnemonic": "It is built from în + cald \"warm\": literally \"to make warm\".",
+   "pronunciation": {
+    "simple": "ihn-kuhl-ZEE",
+    "ipa": "ɨn.kəlˈzi"
+   },
+   "forms": {
+    "kind": "ro-verb",
+    "infinitive": "a încălzi",
+    "group": "IV-esc",
+    "present": {
+     "sg1": "încălzesc",
+     "sg2": "încălzești",
+     "sg3": "încălzește",
+     "pl1": "încălzim",
+     "pl2": "încălziți",
+     "pl3": "încălzesc"
+    },
+    "conjunctive3": "să încălzească",
+    "participle": "încălzit",
+    "imperative": {
+     "sg": "încălzește",
+     "pl": "încălziți"
+    }
+   },
+   "examples": [
+    {
+     "text": "Ea încălzește apa.",
+     "en": "She's heating the water.",
+     "level": "A1",
+     "source": "tatoeba:6605028"
+    },
+    {
+     "text": "Poți încălzi asta?",
+     "en": "Can you heat this up?",
+     "level": "A2",
+     "source": "tatoeba:13626588"
+    },
+    {
+     "text": "Tom și Mary s-au încălzit lângă foc.",
+     "en": "Tom and Mary warmed themselves by the fire.",
+     "level": "B1",
+     "source": "tatoeba:6981806"
+    }
+   ],
+   "tags": [
+    "home",
+    "food"
+   ]
+  },
+  {
+   "id": "ro:reclamație:noun",
+   "rank": 5333,
+   "lemma": "reclamație",
+   "stressed": null,
+   "pos": "noun",
+   "level": "B1",
+   "translations": [
+    "complaint"
+   ],
+   "explanation": "A reclamație is a formal complaint, for example about a product, a service or a bill; you a face o reclamație \"make a complaint\". It is feminine: reclamația, plural reclamații. The related verb is a reclama \"to complain about, to claim\".",
+   "confusions": "Do not confuse it with reclamă \"advertisement\". A complaint to the police or a court is usually a plângere, and to complain in general is a se plânge.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "reh-kla-MA-tsee-eh",
+    "ipa": "re.klaˈma.t͡si.e"
+   },
+   "forms": {
+    "kind": "ro-noun",
+    "gender": "f",
+    "sgIndef": "o reclamație",
+    "sgDef": "reclamația",
+    "plIndef": "reclamații",
+    "plDef": "reclamațiile",
+    "genDatSgDef": "reclamației",
+    "genDatPlDef": "reclamațiilor"
+   },
+   "examples": [
+    {
+     "text": "Am o reclamație.",
+     "en": "I have a complaint.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Ai o reclamație de făcut?",
+     "en": "Do you have a complaint to make?",
+     "level": "A2",
+     "source": "tatoeba:5200489"
+    },
+    {
+     "text": "Dacă produsul nu funcționează, puteți face o reclamație la magazin.",
+     "en": "If the product doesn't work, you can make a complaint at the shop.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "shopping",
+    "officialdom"
    ]
   }
  ],
@@ -136688,6 +136481,154 @@
   {
    "id": "ro:lansare:noun",
    "reason": "Retired in curation: narrow or marginal for A1–B1 compared with the core words added."
+  },
+  {
+   "id": "ro:complex:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:aprobare:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:strădui:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:nod:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:disperare:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:dispariție:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:revoluție:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:familiar:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:surprinzător:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:abține:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:întregime:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:interna:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:deșert:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:gândac:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:deces:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:dinspre:prep",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:dos:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:panou:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:admite:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:eficient:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:efectua:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:deranj:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:oțel:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:prezervativ:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:slăbiciune:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:inteligență:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:atingere:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:străluci:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:mări:verb",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:imobiliar:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:tehnic:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:nedrept:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:industrie:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:științific:adj",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:nerăbdare:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:etapă:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
+  },
+  {
+   "id": "ro:ciclu:noun",
+   "reason": "retired in the December 2026 rebalancing: rare B1 word, not used by any lesson, text or test; its place went to a core word"
   }
  ]
 }
