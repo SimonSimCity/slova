@@ -3,6 +3,7 @@
 import { useRoute } from "./lib/router.ts";
 import { CourseProvider } from "./lib/course.tsx";
 import { TabBar, Toaster } from "./ui/kit.tsx";
+import { UpdateBanner } from "./ui/UpdateBanner.tsx";
 import Today from "./screens/Today.tsx";
 import Learn from "./screens/Learn.tsx";
 import Study from "./screens/Study.tsx";
@@ -81,6 +82,7 @@ export function App() {
         {!full && <TabBar />}
       </CourseProvider>
       <Toaster />
+      <UpdateBanner />
     </div>
   );
 }

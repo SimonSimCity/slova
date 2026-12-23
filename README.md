@@ -14,6 +14,8 @@ npm run build     # production build in dist/: a static site, any host works
 npm run preview   # serves dist/ on the local network
 ```
 
+Every push to `main` builds the app and deploys it to GitHub Pages ([.github/workflows/pages.yml](.github/workflows/pages.yml)): https://simonsimcity.github.io/slova/. An open app checks for a new version at start and every hour and shows "New version · Reload"; progress is untouched by updates (it is stored per card id, so editing a card keeps it).
+
 React, Vite and vite-plugin-pwa; the code is in [app/src](app/src). Everything runs in the browser: the course content is loaded from `data/<course>.json` (made from `content/courses/` by [tools/build-app-data.ts](tools/build-app-data.ts)) and cached for offline use, and progress is stored on the device in IndexedDB. There is no account and no server; *Settings → Data* exports and imports a backup file (merge or replace), which is also the way to move progress to another device.
 
 - **Today / Learn:** the day's reviews and new words (default 10 new per day per course, from the current level first), streak, daily goal, word of the day, progress per level. "Keep going" adds 5 more new words.
@@ -124,5 +126,4 @@ For personal use.
 
 ## Next steps
 
-1. Put the app online (a static host with HTTPS, so phones can install it and use it offline).
-2. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.
+1. Russian locative forms in -у́ (*в лесу́*) and participles on the cards, so drills and the vocabulary check can cover them.

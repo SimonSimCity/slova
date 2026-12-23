@@ -11,7 +11,8 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: "autoUpdate",
+      // A new version waits until the learner reloads (banner in the app), so a study session is never cut off.
+      registerType: "prompt",
       includeAssets: ["icons/*.svg", "icons/*.png"],
       manifest: {
         name: "Slova & Cuvinte",
