@@ -1,5 +1,7 @@
-// Text helpers for the two target languages: normalising, tokenising and checking typed answers.
+// Text helpers for the target languages: normalising, tokenising and checking typed answers. The rules of each
+// language (folded letters, particles) are in content/languages/.
 
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import type { CourseId } from "../../../content/schema.ts";
 
 const STRESS = /[́̀]/g;
@@ -7,18 +9,12 @@ export const stripStress = (s: string) => s.replace(STRESS, "");
 
 /** The key reading-text links use: lower case, no stress marks, ё as е, Romanian comma-below letters. */
 export function fold(course: CourseId, s: string): string {
-  let out = stripStress(s.normalize("NFC")).toLowerCase();
-  if (course === "ru") out = out.replaceAll("ё", "е");
-  else out = out.replaceAll("ş", "ș").replaceAll("ţ", "ț");
-  return out;
+  const lang = LANGUAGES[course];
+  return lang.fold(lang.lower(stripStress(s.normalize("NFC"))));
 }
 
 /** fold() without diacritics, for answers typed on a keyboard without ă â î ș ț. */
-export function foldLoose(course: CourseId, s: string): string {
-  const f = fold(course, s);
-  if (course === "ru") return f;
-  return f.replace(/[ăâ]/g, "a").replaceAll("î", "i").replaceAll("ș", "s").replaceAll("ț", "t");
-}
+export const foldLoose = (course: CourseId, s: string) => LANGUAGES[course].foldLoose(fold(course, s));
 
 /** A word token: letters and combining marks, joined by hyphens or apostrophes (по-ру́сски, într-un, s-a). */
 const WORD = /[\p{L}\p{M}]+(?:[-'’][\p{L}\p{M}]+)*/gu;
@@ -94,12 +90,12 @@ export function wrongLetters(course: CourseId, expected: string, typed: string):
   return wrong;
 }
 
-const RO_ARTICLES = ["un", "o", "niște", "nişte", "niste"];
+/** A regex for a leading particle ("o carte" → "o", "carte"); null for a language without particles. */
+export const particleRe = (particles: string[] | undefined) => (particles ? new RegExp(`^(${particles.join("|")})\\s+(.+)$`) : null);
 
 /** Splits a leading article or particle off a Romanian answer: "o carte" → ["o", "carte"], "a merge" → ["a", "merge"]. */
 function splitParticle(course: CourseId, s: string): [string | null, string] {
-  if (course !== "ro") return [null, s];
-  const m = s.match(/^(un|o|niște|nişte|niste|a|să|sa)\s+(.+)$/);
+  const m = particleRe(LANGUAGES[course].particles?.answer)?.exec(s);
   return m ? [m[1], m[2]] : [null, s];
 }
 
@@ -124,6 +120,7 @@ export type Verdict = {
 export function checkAnswer(course: CourseId, input: string, accepted: string[]): Verdict {
   const typed = clean(course, input);
   const canonical = accepted[0];
+  const articles = LANGUAGES[course].particles?.articles ?? [];
   if (!typed) return { result: "wrong", expected: canonical, note: null };
   const [tp, tw] = splitParticle(course, typed);
   let best: Verdict | null = null;
@@ -134,23 +131,22 @@ export function checkAnswer(course: CourseId, input: string, accepted: string[])
   // A wrong Romanian article ("un carte") is its own verdict, even when a bare form ("carte") is also accepted.
   const wrongArticle =
     tp &&
-    RO_ARTICLES.includes(tp) &&
+    articles.includes(tp) &&
     accepted.some((a) => {
       const [ep, ew] = splitParticle(course, clean(course, a));
-      return ep && RO_ARTICLES.includes(ep) && ep !== tp && foldLoose(course, ew) === foldLoose(course, tw);
+      return ep && articles.includes(ep) && ep !== tp && foldLoose(course, ew) === foldLoose(course, tw);
     }) &&
     !accepted.some((a) => splitParticle(course, clean(course, a))[0] === tp);
   for (const a of accepted) {
     const exp = clean(course, a);
     const [ep, ew] = splitParticle(course, exp);
-    if (wrongArticle && ep !== tp && !(ep && RO_ARTICLES.includes(ep))) continue;
+    if (wrongArticle && ep !== tp && !(ep && articles.includes(ep))) continue;
     const forms = new Set([exp, ew]);
     if (forms.has(typed) || (tp && ep && tp === ep && tw === ew)) {
-      const yo = course === "ru" && /ё/.test(stripStress(a).toLowerCase()) && !/ё/.test(input.toLowerCase());
-      consider({ result: "correct", expected: a, note: yo ? `Written with ё: ${stripStress(a)}` : null });
+      consider({ result: "correct", expected: a, note: LANGUAGES[course].answerNote?.(a, input) ?? null });
       continue;
     }
-    if (tp && ep && tp !== ep && foldLoose(course, tw) === foldLoose(course, ew) && RO_ARTICLES.includes(tp) && RO_ARTICLES.includes(ep)) {
+    if (tp && ep && tp !== ep && foldLoose(course, tw) === foldLoose(course, ew) && articles.includes(tp) && articles.includes(ep)) {
       consider({ result: "article", expected: a, note: `Right word, wrong article: ${a}` });
       continue;
     }

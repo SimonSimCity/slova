@@ -233,7 +233,7 @@ function LookupView({ course, look }: { course: Course; look: Lookup }) {
             const w = course.byId.get(wid)!;
             return (
               <div key={wid} className="stack" style={{ gap: 8, borderTop: i ? "1px solid var(--border)" : undefined, paddingTop: i ? 12 : 0 }}>
-                <WordMeta w={w} />
+                <WordMeta course={c} w={w} />
                 <WordHead course={c} w={w} big={false} />
                 <button className="btn sm outline" style={{ alignSelf: "flex-start" }} onClick={() => navigate(`/word/${encodeURIComponent(w.id)}`)}>
                   Open card <Icon name="chevron" size={16} />

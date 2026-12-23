@@ -32,6 +32,10 @@
   --accent: #2459c2;
   --accent-soft: #e0e8f8;
 }
+:root[data-course="tr"] {
+  --accent: #0b7f78;
+  --accent-soft: #d8eeeb;
+}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #111215;
@@ -63,6 +67,11 @@
     --accent-soft: #1e2a45;
     --on-accent: #0a1430;
   }
+  :root:not([data-theme="light"])[data-course="tr"] {
+    --accent: #4fd1c5;
+    --accent-soft: #163532;
+    --on-accent: #04201d;
+  }
 }
 :root[data-theme="dark"] {
   --bg: #111215;
@@ -93,6 +102,11 @@
   --accent: #7ea6ff;
   --accent-soft: #1e2a45;
   --on-accent: #0a1430;
+}
+:root[data-theme="dark"][data-course="tr"] {
+  --accent: #4fd1c5;
+  --accent-soft: #163532;
+  --on-accent: #04201d;
 }
 
 * { box-sizing: border-box; }
@@ -344,3 +358,8 @@ textarea.input { min-height: 200px; resize: vertical; line-height: 1.5; font-siz
 .update-banner { position: fixed; left: 50%; top: calc(10px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 70; background: var(--text); color: var(--bg); border-radius: 999px; padding: 6px 6px 6px 16px; display: flex; align-items: center; gap: 10px; font-size: 0.9rem; box-shadow: 0 4px 20px rgb(0 0 0 / 0.2); animation: fade 0.2s; white-space: nowrap; }
 .update-banner button { border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 650; background: var(--accent); color: var(--on-accent); }
 .update-banner button.later { background: transparent; color: inherit; opacity: 0.7; padding: 6px 8px; }
+
+/* The course picker shows each course in its own colour. */
+.course-dot { width: 12px; height: 12px; border-radius: 99px; flex: none; background: #c23b2b; }
+[data-course="ro"] > .course-dot { background: #2459c2; }
+[data-course="tr"] > .course-dot { background: #0b7f78; }

@@ -1,6 +1,7 @@
 // Running a mock test: one section after another, no feedback until the end, then the result and a review.
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import { useCourse } from "../lib/course.tsx";
 import { rng, shuffle, type CourseId, type Level, type LevelTest } from "../lib/content.ts";
 import { db } from "../lib/db.ts";
@@ -110,7 +111,7 @@ function Run({ course, test, sections }: { course: CourseId; test: LevelTest; se
             {sectionCount(test, step.section)} {step.section === "reading" ? "texts" : step.section === "writing" || step.section === "speaking" ? "tasks" : "items"}
           </p>
           <p style={{ margin: 0 }}>{INTRO[step.section]}</p>
-          {step.section === "listening" && tts !== "ready" && <div className="banner">No {course === "ru" ? "Russian" : "Romanian"} voice on this device: you'll see the transcript instead.</div>}
+          {step.section === "listening" && tts !== "ready" && <div className="banner">No {LANGUAGES[course].name} voice on this device: you'll see the transcript instead.</div>}
         </div>
         <div className="footer-bar">
           <button className="btn primary" onClick={next}>

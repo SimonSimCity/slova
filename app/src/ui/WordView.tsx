@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import { display, POS_LABEL, type CourseId, type Forms, type WordEntry } from "../lib/content.ts";
+import { APP_LANGUAGES } from "../lib/lang/index.ts";
 import { Inline, LevelBadge, Speak } from "./kit.tsx";
 
 export function WordHead({ course, w, big = true }: { course: CourseId; w: WordEntry; big?: boolean }) {
@@ -9,9 +10,9 @@ export function WordHead({ course, w, big = true }: { course: CourseId; w: WordE
     <div className="stack" style={{ gap: 4 }}>
       <div className="row" style={{ gap: 6 }}>
         <span className={big ? "" : ""} style={{ fontSize: big ? "2rem" : "1.4rem", fontWeight: 700, lineHeight: 1.15, overflowWrap: "anywhere" }} lang={course}>
-          {display(w)}
+          {display(course, w)}
         </span>
-        <Speak course={course} text={display(w)} size={22} />
+        <Speak course={course} text={display(course, w)} size={22} />
       </div>
       <div className="muted small">
         [{w.pronunciation.simple}]{w.pronunciation.ipa ? <> · /{w.pronunciation.ipa}/</> : null}
@@ -21,112 +22,22 @@ export function WordHead({ course, w, big = true }: { course: CourseId; w: WordE
   );
 }
 
-export function WordMeta({ w, children }: { w: WordEntry; children?: ReactNode }) {
+export function WordMeta({ course, w, children }: { course: CourseId; w: WordEntry; children?: ReactNode }) {
+  const meta = APP_LANGUAGES[course].meta(w.forms);
   return (
     <div className="row small muted" style={{ gap: 8 }}>
       <LevelBadge level={w.level} />
       <span>{POS_LABEL[w.pos]}</span>
-      {w.forms.kind === "ru-verb" && <span>· {w.forms.aspect === "impf" ? "imperfective" : w.forms.aspect === "pf" ? "perfective" : "both aspects"}</span>}
-      {(w.forms.kind === "ru-noun" || w.forms.kind === "ro-noun") && <span>· {GENDER[w.forms.gender]}</span>}
+      {meta && <span>· {meta}</span>}
       {children}
     </div>
   );
 }
 
-const GENDER: Record<string, string> = { m: "masculine", f: "feminine", n: "neuter", common: "common gender" };
-const RU_CASES: [string, string][] = [
-  ["nom", "Nominative"],
-  ["gen", "Genitive"],
-  ["dat", "Dative"],
-  ["acc", "Accusative"],
-  ["ins", "Instrumental"],
-  ["prep", "Prepositional"],
-];
-const PERSONS: [string, string, string][] = [
-  ["sg1", "я", "eu"],
-  ["sg2", "ты", "tu"],
-  ["sg3", "он / она́", "el / ea"],
-  ["pl1", "мы", "noi"],
-  ["pl2", "вы", "voi"],
-  ["pl3", "они́", "ei / ele"],
-];
-
-/** The inflection table of a card, laid out per kind. */
+/** The inflection table of a card, laid out per kind by the course's language (lib/lang/). */
 export function FormsTable({ course, forms }: { course: CourseId; forms: Forms }) {
-  const T = ({ head, rows }: { head?: string[]; rows: (string | null | undefined)[][] }) => (
-    <table className="forms-table" lang={course}>
-      {head && (
-        <thead>
-          <tr>
-            {head.map((h, i) => (
-              <th key={i}>{h}</th>
-            ))}
-          </tr>
-        </thead>
-      )}
-      <tbody>
-        {rows
-          .filter((r) => r.slice(1).some((c) => c))
-          .map((r, i) => (
-            <tr key={i}>
-              {r.map((c, j) => (j === 0 ? <th key={j}>{c}</th> : <td key={j}>{c ?? "—"}</td>))}
-            </tr>
-          ))}
-      </tbody>
-    </table>
-  );
-  switch (forms.kind) {
-    case "ru-noun":
-      if (forms.indeclinable) return <p className="muted small">Indeclinable: the same form in every case.</p>;
-      return <T head={["", "Singular", "Plural"]} rows={RU_CASES.map(([k, l]) => [l, forms.singular?.[k as "nom"], forms.plural?.[k as "nom"]])} />;
-    case "ru-verb":
-      return (
-        <div className="stack">
-          <T head={["", forms.aspect === "pf" ? "Future" : "Present"]} rows={PERSONS.map(([k, ru]) => [ru, forms.nonPast[k as "sg1"]])} />
-          <T head={["", "Past"]} rows={[["он", forms.past.m], ["она́", forms.past.f], ["оно́", forms.past.n], ["они́", forms.past.pl]]} />
-          {forms.imperative && <T rows={[["Imperative", `${forms.imperative.sg}, ${forms.imperative.pl}`]]} />}
-          {(forms.aspectPartner || forms.government) && (
-            <T rows={[["Aspect partner", forms.aspectPartner], ["Takes", forms.government]]} />
-          )}
-        </div>
-      );
-    case "ru-adj":
-      return (
-        <div className="stack">
-          <T head={["", "Masc.", "Fem.", "Neut.", "Plural"]} rows={[["Long", forms.long.m, forms.long.f, forms.long.n, forms.long.pl], ...(forms.short ? [["Short", forms.short.m, forms.short.f, forms.short.n, forms.short.pl]] : [])]} />
-          {forms.comparative && <T rows={[["Comparative", forms.comparative]]} />}
-        </div>
-      );
-    case "ro-noun":
-      return (
-        <T
-          head={["", "Indefinite", "Definite"]}
-          rows={[
-            ["Singular", forms.sgIndef, forms.sgDef],
-            ["Plural", forms.plIndef, forms.plDef],
-            ["Gen./dat.", null, [forms.genDatSgDef, forms.genDatPlDef].filter(Boolean).join(", ") || null],
-          ]}
-        />
-      );
-    case "ro-verb":
-      return (
-        <div className="stack">
-          <T head={["", "Present"]} rows={PERSONS.map(([k, , ro]) => [ro, forms.present[k as "sg1"]])} />
-          <T
-            rows={[
-              ["Group", forms.group],
-              ["Subjunctive", forms.conjunctive3],
-              ["Participle", forms.participle],
-              ["Imperative", forms.imperative ? `${forms.imperative.sg}, ${forms.imperative.pl}` : null],
-            ]}
-          />
-        </div>
-      );
-    case "ro-adj":
-      return <T head={["", "Masculine", "Feminine"]} rows={[["Singular", forms.mSg, forms.fSg], ["Plural", forms.mPl, forms.fPl]]} />;
-    default:
-      return null;
-  }
+  const Table = APP_LANGUAGES[course].FormsTable;
+  return <Table forms={forms} />;
 }
 
 export function WordBody({ course, w, examples = 3 }: { course: CourseId; w: WordEntry; examples?: number }) {

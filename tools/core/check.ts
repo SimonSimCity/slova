@@ -4,8 +4,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { entrySchemaFor, LEVELS, type CourseId, type Level, type WordEntry } from "../../content/schema.ts";
 import { buildDir, wordId } from "../lib.ts";
-import { checkRoSpelling, checkRuStress, foreignLettersInEnglish, mixedScriptWords, ruWords, stripStress } from "../text.ts";
-import { cleanRu, key } from "./wiktionary.ts";
+import { LANGUAGES } from "../../content/languages/index.ts";
+import { TOOLS, type CheckContext, type Dict } from "../languages/index.ts";
+import { key } from "./wiktionary.ts";
 
 export type Issue = { id: string; msg: string };
 
@@ -22,7 +23,7 @@ const EXPECTED_FORMS: Record<string, string> = { noun: "noun", verb: "verb", adj
 
 // ---------- Wiktionary spelling dictionary (content/build/<course>/dict.tsv) ----------
 
-const dicts = new Map<CourseId, Map<string, string[]> | null>();
+const dicts = new Map<CourseId, Dict | null>();
 export function dictFor(course: CourseId) {
   if (!dicts.has(course)) {
     const file = path.join(buildDir(course), "dict.tsv");
@@ -34,48 +35,27 @@ export function dictFor(course: CourseId) {
   return dicts.get(course)!;
 }
 
-const RU_STRESS_KNOWN = (w: string) => /́|ё/.test(w) || (w.match(/[аеёиоуыэюя]/g) ?? []).length <= 1;
-
-// Romanian clitics and enclitic articles that Wiktionary's tables do not spell out on their own.
-const RO_CLITICS = new Set(["mi", "ți", "i", "ne", "vă", "le", "l", "o", "s", "m", "te", "se", "mă", "îl", "îi", "nu", "și", "să", "n", "într", "dintr", "printr"]);
-const RO_ARTICLES = ["urilor", "urile", "ului", "ilor", "ile", "lor", "lui", "ul", "le", "ii", "a", "i", "l"];
-
-/** Romanian word not in the dictionary as written: hyphen compounds (sună-mă, avut-o) and articled nouns (liftul, plecarea). */
-function roKnown(dict: Map<string, string[]>, w: string): boolean {
-  const has = (s: string) => dict.has(key("ro", s)) || RO_CLITICS.has(s.toLowerCase());
-  if (has(w)) return true;
-  // A gerund before a clitic takes -u: gândindu-ne, așteptându-l.
-  if (/(ând|ind)u$/.test(w) && has(w.slice(0, -1))) return true;
-  // Past participles agree like adjectives; Wiktionary often lists only the masculine (mutat → mutată, mutați, mutate).
-  const participle = w.match(/^(.+[ts])(ă|e)$/) ?? w.match(/^(.+)(ți|și)$/);
-  if (participle && has(participle[2] === "ți" ? `${participle[1]}t` : participle[2] === "și" ? `${participle[1]}s` : participle[1])) return true;
-  if (w.includes("-")) return w.split("-").every((p) => !p || roKnown(dict, p));
-  return RO_ARTICLES.some((a) => w.length > a.length + 2 && w.endsWith(a) && (has(w.slice(0, -a.length)) || has(w.slice(0, -a.length) + "e") || has(w.slice(0, -a.length) + "ă")));
-}
-
 /** Words of a sentence that Wiktionary does not know, or (Russian) whose stress Wiktionary gives differently. */
 export function dictionaryIssues(course: CourseId, text: string): { unknown: string[]; stress: string[] } {
   const dict = dictFor(course);
+  const lang = TOOLS[course];
   const out = { unknown: [] as string[], stress: [] as string[] };
   if (!dict) return out;
   for (const w of text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? []) {
     if (w[0] !== w[0].toLowerCase()) continue; // names, and sentence starts (too many names among them)
     const variants = dict.get(key(course, w));
     if (!variants) {
-      // Regular Russian comparatives (холодне́е) are missing from Wiktionary's tables: accept them for known adjectives.
-      const ruComparative = course === "ru" && /ее$/.test(key(course, w)) && ["ый", "ий", "ой"].some((e) => dict.has(key(course, w).slice(0, -2) + e));
-      if (!(course === "ro" && roKnown(dict, w)) && !ruComparative) out.unknown.push(w);
+      if (!lang.knownForm?.(dict, w)) out.unknown.push(w);
       continue;
     }
-    if (course !== "ru") continue;
-    const written = cleanRu(w);
-    const known = variants.filter(RU_STRESS_KNOWN);
-    // A comparative in -е́е can share its letters with a neuter adjective form (свеже́е / све́жее).
-    const comparative = written.endsWith("е́е") && ["ый", "ий"].some((e) => dict.has(key(course, w).slice(0, -2) + e));
-    if (known.length && RU_STRESS_KNOWN(written) && !known.includes(written) && !comparative) out.stress.push(`"${w}" (Wiktionary: ${known.join(", ")})`);
+    const stress = lang.stressIssue?.(dict, w, variants);
+    if (stress) out.stress.push(stress);
   }
   return out;
 }
+
+/** The dictionary and its check, for a language's own checks. */
+export const checkContext = (course: CourseId): CheckContext => ({ dict: dictFor(course), dictionaryIssues: (text) => dictionaryIssues(course, text) });
 
 // ---------- entry checks ----------
 
@@ -101,10 +81,10 @@ export function checkEntry(course: CourseId, e: WordEntry, errors: Issue[], warn
   if (!want && kind !== "none") err(`pos ${e.pos} should have forms "none", got "${kind}"`);
   if (e.explanation.length < 40 || e.explanation.length > 600) warn(`explanation is ${e.explanation.length} characters`);
   if (!e.pronunciation.ipa) err("IPA missing");
-  for (const t of [...e.translations, ...e.examples.map((x) => x.en)]) if (foreignLettersInEnglish(course, t)) warn(`English text contains ${course} letters: "${t}"`);
+  for (const t of [...e.translations, ...e.examples.map((x) => x.en)]) if (LANGUAGES[course].hasOwnLetters(t)) warn(`English text contains ${course} letters: "${t}"`);
 
   // Headword appears in each example (in some form)
-  const known = new Set([e.lemma, ...formStrings(e.forms)].flatMap((f) => key(course, f).split(/\s+/)).filter((w) => w.length > 1 || f1(w)));
+  const known = new Set([e.lemma, ...formStrings(e.forms)].flatMap((f) => key(course, f).split(/\s+/)).filter((w) => w.length > 1 || TOOLS[course].oneLetterWords.test(w)));
   const stem = key(course, e.lemma).slice(0, Math.max(3, e.lemma.length - 3));
   // Pronouns, numerals and determiners inflect irregularly (я → мне, два → две, cel → cea) and have no form table,
   // so the check would only produce false alarms.
@@ -113,7 +93,8 @@ export function checkEntry(course: CourseId, e: WordEntry, errors: Issue[], warn
       const whole = (key(course, ex.text).match(/[\p{L}-]+/gu) ?? []) as string[];
       const words = [...whole, ...whole.flatMap((w) => (w.includes("-") ? w.split("-") : []))]; // iartă-mă, leagă-ți
       const lemmaWords = key(course, e.lemma).split(/\s+/);
-      const hit = lemmaWords.length > 1 ? key(course, ex.text).includes(lemmaWords[0]) : words.some((w) => known.has(w) || w.startsWith(stem));
+      const stems = TOOLS[course].headwordStems?.(e) ?? [stem];
+      const hit = lemmaWords.length > 1 ? key(course, ex.text).includes(lemmaWords[0]) : words.some((w) => known.has(w) || stems.some((s) => w.startsWith(s)));
       if (!hit) warn(`${ex.level} example may not contain the headword: "${ex.text}"`);
     }
   }
@@ -121,34 +102,12 @@ export function checkEntry(course: CourseId, e: WordEntry, errors: Issue[], warn
   // Spelling against Wiktionary
   for (const ex of e.examples) {
     const { unknown, stress } = dictionaryIssues(course, ex.text);
-    if (unknown.length) warn(`${ex.level} example: words not in Wiktionary (typo? ${course === "ro" ? "diacritics?" : "ё?"}): ${unknown.join(", ")}`);
+    if (unknown.length) warn(`${ex.level} example: words not in Wiktionary (typo? ${TOOLS[course].typoHint}): ${unknown.join(", ")}`);
     for (const s of stress) err(`${ex.level} example: stress of ${s}`);
   }
 
-  if (course === "ru") {
-    if (e.lemma.includes("́")) err("lemma contains a stress mark");
-    if (!e.stressed) err("stressed form missing");
-    else if (stripStress(e.stressed) !== e.lemma) err(`stressed "${e.stressed}" does not match lemma "${e.lemma}"`);
-    const target = [e.lemma, e.stressed ?? "", ...formStrings(e.forms), ...e.examples.map((x) => x.text)];
-    for (const t of target) for (const w of mixedScriptWords(t)) err(`Latin letters inside Cyrillic word "${w}"`);
-    // Words Wiktionary itself writes without stress (proclitics like из-за) may stay unmarked.
-    const dict = dictFor(course);
-    const unmarkedInDict = (w: string) => dict?.get(key(course, w))?.some((v) => v === w.toLowerCase()) ?? false;
-    for (const ex of e.examples) {
-      for (const w of ruWords(ex.text)) {
-        const problem = checkRuStress(w);
-        if (problem && !(problem === "missing stress mark" && unmarkedInDict(w))) err(`${ex.level} example: "${w}": ${problem}`);
-      }
-    }
-    if (e.forms.kind === "ru-verb" && e.forms.government) for (const w of ruWords(e.forms.government)) if (checkRuStress(w)) err(`government: "${w}": ${checkRuStress(w)}`);
-  } else {
-    if (e.stressed !== null) err("stressed must be null for Romanian");
-    for (const t of [e.lemma, ...formStrings(e.forms), ...e.examples.map((x) => x.text)]) for (const msg of checkRoSpelling(t)) (msg.startsWith("cedilla") ? err : warn)(msg);
-  }
+  TOOLS[course].checkEntry(e, { ...checkContext(course), forms: formStrings(e.forms), err, warn });
 }
-
-/** Single-letter words that are real words and may count as a form (Russian в/с/к/я, Romanian o/a/e). */
-const f1 = (w: string) => /^[вскяоаеиу]$/u.test(w) || /^[oaeiș]$/u.test(w);
 
 /** Checks a list of entries, including duplicates across entries. */
 export function checkEntries(course: CourseId, entries: WordEntry[]) {

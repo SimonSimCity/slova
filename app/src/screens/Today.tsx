@@ -98,9 +98,9 @@ function WordOfTheDay({ course }: { course: Course }) {
       >
         <div className="row" style={{ justifyContent: "center", gap: 4 }}>
           <span className="w" lang={course.course}>
-            {display(word)}
+            {display(course.course, word)}
           </span>
-          <Speak course={course.course} text={display(word)} />
+          <Speak course={course.course} text={display(course.course, word)} />
         </div>
         {revealed ? (
           <>

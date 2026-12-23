@@ -5,7 +5,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { COURSES, READING_GUIDE } from "../../content/courses.ts";
+import { READING_GUIDE } from "../../content/courses.ts";
+import { LANGUAGES } from "../../content/languages/index.ts";
 import {
   GlossEntry,
   LEVELS,
@@ -71,7 +72,7 @@ export const readingAnswerSchema = z.object({
 type ReadingAnswer = z.infer<typeof readingAnswerSchema>;
 
 export const readingInstructions = (course: CourseId) =>
-  `${READING_GUIDE}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for texts, the rules on stress marks and spelling apply to every target-language word you write: sentences, speakers, names, title, glossary, questions and options.\n\n${COURSES[course].styleGuide}`;
+  `${READING_GUIDE}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for texts, the rules on stress marks and spelling apply to every target-language word you write: sentences, speakers, names, title, glossary, questions and options.\n\n${LANGUAGES[course].styleGuide}`;
 
 export function readingTask(course: CourseId, t: PlannedText) {
   const lessons = loadSyllabus(course).lessons;

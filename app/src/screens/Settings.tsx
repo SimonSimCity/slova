@@ -10,7 +10,7 @@ import { Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import "./home-words.css";
 
-const SAMPLE: Record<CourseId, string> = { ru: "Здра́вствуйте! Как у вас дела́?", ro: "Bună ziua! Ce mai faceți?" };
+const SAMPLE: Record<CourseId, string> = { ru: "Здра́вствуйте! Как у вас дела́?", ro: "Bună ziua! Ce mai faceți?", tr: "Merhaba! Nasılsınız?" };
 
 function Row({ label, sub, children }: { label: ReactNode; sub?: ReactNode; children?: ReactNode }) {
   return (
@@ -289,7 +289,7 @@ function DataSection() {
             )}
           </Row>
         )}
-        <Row label={<span className="danger">Reset progress</span>} sub="Deletes all card progress, reviews, lesson and test results for both courses. Settings stay.">
+        <Row label={<span className="danger">Reset progress</span>} sub="Deletes all card progress, reviews, lesson and test results for all courses. Settings stay.">
           <button className="btn sm danger" onClick={() => setResetOpen(true)}>
             Reset
           </button>
@@ -328,7 +328,7 @@ function ResetSheet({ onClose }: { onClose: () => void }) {
     <Sheet onClose={onClose}>
       <div className="stack">
         <h2>Reset progress?</h2>
-        <p className="small">All words become new again, and lesson, text and test results are deleted, for both courses. This can't be undone. Export a backup first if you might want it back.</p>
+        <p className="small">All words become new again, and lesson, text and test results are deleted, for all courses. This can't be undone. Export a backup first if you might want it back.</p>
         <label className="row small" style={{ cursor: "pointer" }}>
           <input type="checkbox" checked={ok} onChange={() => setOk(!ok)} /> I understand
         </label>
@@ -360,7 +360,7 @@ function About() {
       <div className="section-title">About</div>
       <div className="card small stack" style={{ gap: 6 }}>
         <div>
-          <strong>Slova & Cuvinte</strong>: Russian and Romanian for English speakers, A1 to B1.
+          <strong>Slova & Cuvinte</strong>: {COURSES.map((c) => c.name).join(", ").replace(/, ([^,]*)$/, " and $1")} for English speakers, A1 to B1.
         </div>
         <div className="muted">
           {course.name}: {course.words.length.toLocaleString("en")} words, {course.lessons.length} grammar lessons, {course.texts.length} reading texts, {course.tests.length} mock tests.

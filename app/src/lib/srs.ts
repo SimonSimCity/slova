@@ -3,6 +3,7 @@
 import { fsrs, Rating, State, type Card, type Grade } from "ts-fsrs";
 import { db, endOfDay, newState, startOfDay, type ReviewState } from "./db.ts";
 import { display, formAt, LEVELS, shuffle, type Course, type CourseId, type WordEntry } from "./content.ts";
+import { APP_LANGUAGES } from "./lang/index.ts";
 import { getSettings, type Mode } from "./settings.ts";
 import { fold, words } from "./text.ts";
 
@@ -226,20 +227,20 @@ function build(course: Course, w: WordEntry, mode: Mode): Quiz | null {
       if (opts.length < 3) return null;
       const options = shuffle([w.translations[0], ...opts]);
       const answer = options.indexOf(w.translations[0]);
-      return mode === "choice" ? { mode, prompt: display(w), options, answer, audio: true } : { mode, options, answer };
+      return mode === "choice" ? { mode, prompt: display(course.course, w), options, answer, audio: true } : { mode, options, answer };
     }
     case "type":
-      return { mode: "type", prompt: w.translations.join("; "), accepted: accepted(w) };
+      return { mode: "type", prompt: w.translations.join("; "), accepted: accepted(course.course, w) };
     case "cloze":
       return cloze(course, w);
     case "forms":
-      return formsQuiz(w);
+      return formsQuiz(course.course, w);
   }
 }
 
 /** Accepted typed answers for a card: the display form and the bare lemma. */
-export function accepted(w: WordEntry): string[] {
-  return [...new Set([display(w), w.stressed ?? w.lemma, w.lemma])];
+export function accepted(course: CourseId, w: WordEntry): string[] {
+  return [...new Set([display(course, w), w.stressed ?? w.lemma, w.lemma])];
 }
 
 function distractors(course: Course, w: WordEntry): string[] {
@@ -267,54 +268,14 @@ function cloze(course: Course, w: WordEntry): Quiz | null {
   return null;
 }
 
-/** Forms worth asking for, per kind of table: [path, label, frame]. */
-const FORM_QUESTIONS: Record<string, [string, string, string | null][]> = {
-  "ru-noun": [
-    ["singular.gen", "genitive singular", "нет ___"],
-    ["singular.prep", "prepositional singular", "в / о ___"],
-    ["plural.nom", "nominative plural", null],
-    ["singular.ins", "instrumental singular", "с ___"],
-    ["plural.gen", "genitive plural", "мно́го ___"],
-  ],
-  "ru-verb": [
-    ["nonPast.sg1", "1st person singular", "я ___"],
-    ["nonPast.sg2", "2nd person singular", "ты ___"],
-    ["nonPast.pl3", "3rd person plural", "они́ ___"],
-    ["past.f", "past, feminine", "она́ ___"],
-    ["imperative.sg", "imperative (ты)", null],
-  ],
-  "ru-adj": [
-    ["long.f", "feminine", null],
-    ["long.n", "neuter", null],
-    ["long.pl", "plural", null],
-    ["short.m", "short form, masculine", null],
-  ],
-  "ro-noun": [
-    ["sgDef", "singular with the definite article", null],
-    ["plIndef", "plural", "două ___"],
-    ["plDef", "plural with the definite article", null],
-  ],
-  "ro-verb": [
-    ["present.sg1", "present, 1st person singular", "eu ___"],
-    ["present.sg3", "present, 3rd person singular", "el / ea ___"],
-    ["present.pl1", "present, 1st person plural", "noi ___"],
-    ["participle", "past participle", "am ___"],
-    ["conjunctive3", "subjunctive, 3rd person", null],
-  ],
-  "ro-adj": [
-    ["fSg", "feminine singular", null],
-    ["mPl", "masculine plural", null],
-    ["fPl", "feminine plural", null],
-  ],
-};
-
-function formsQuiz(w: WordEntry): Quiz | null {
-  const qs = FORM_QUESTIONS[w.forms.kind];
+/** Asks for one of the forms worth asking for (per kind of table, lib/lang/). */
+function formsQuiz(course: CourseId, w: WordEntry): Quiz | null {
+  const qs = APP_LANGUAGES[course].formQuestions[w.forms.kind];
   if (!qs) return null;
-  const base = fold("ru", display(w));
+  const base = fold(course, display(course, w));
   for (const [path, label, frame] of shuffle(qs)) {
     const v = formAt(w.forms, path);
-    if (!v || v === "—" || fold("ru", v) === base) continue;
+    if (!v || v === "—" || fold(course, v) === base) continue;
     return { mode: "forms", label, frame, accepted: [v] };
   }
   return null;

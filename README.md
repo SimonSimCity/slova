@@ -1,8 +1,8 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# Learn Russian & Romanian
+# Learn Russian, Romanian & Turkish
 
-A vocabulary trainer in the style of Nordlys: one app, two courses (Russian and Romanian), both taught in English, levels A1 to B1, 2,500 words per course.
+A vocabulary trainer in the style of Nordlys: one app, three courses (Russian, Romanian and Turkish, the last still being written), all taught in English, levels A1 to B1, 2,500 words per course. A course appears in the app once all its content exists.
 
 This repo holds the **app** ("Slova & Cuvinte", an installable web app that works offline) and the **content pipeline** behind it: word cards, grammar lessons, reading texts and mock tests.
 
@@ -26,7 +26,7 @@ React, Vite and vite-plugin-pwa; the code is in [app/src](app/src). Everything r
 - **Tests:** the mock test per level, any combination of sections, scored at the end with an answer review; writing and speaking are self-assessed against the model answer and checklist.
 - **Statistics, settings:** heatmap, words by status, accuracy, the reviews due in the next 14 days; daily limits, quiz types, flashcard direction, voice and speed, light/dark theme, on-screen Cyrillic keyboard.
 
-Speech uses the device's voices (Web Speech API). If a phone has no Russian or Romanian voice, install one: iOS *Settings → Accessibility → Spoken Content → Voices*, Android *Settings → Text-to-speech*. "Can't listen now" pauses listening tasks for 30 minutes. The font is Noto Sans (bundled), because system fonts misplace the Russian stress marks.
+Speech uses the device's voices (Web Speech API). If a phone has no voice for the language, install one: iOS *Settings → Accessibility → Spoken Content → Voices*, Android *Settings → Text-to-speech*. "Can't listen now" pauses listening tasks for 30 minutes. The font is Noto Sans (bundled), because system fonts misplace the Russian stress marks.
 
 ## How the content is made
 
@@ -45,7 +45,7 @@ npm run build:lexicon     # ~30 s per language → content/build/<course>/lexico
 npm run validate          # checks content/courses/<course>/words.json
 ```
 
-`build:lexicon` covers, for the top 2,500 lemmas: Russian 96% inflection tables, 100% IPA, 99% with 3+ Tatoeba sentences; Romanian 94% tables, 61% IPA, 79% with 3+ Tatoeba sentences. Where data is missing the worker fills it in and the checker requires it.
+`build:lexicon` covers, for the top 2,500 lemmas: Russian 96% inflection tables, 100% IPA, 99% with 3+ Tatoeba sentences; Romanian 94% tables, 61% IPA, 79% with 3+ Tatoeba sentences; Turkish 94% tables, 77% IPA, 97% with 3+ Tatoeba sentences. Where data is missing the worker fills it in and the checker requires it.
 
 ## Sessions
 
@@ -65,11 +65,11 @@ A job file holds the drafts and the task; instructions and answer schema are sha
 
 ## Core words and curation
 
-Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000. Writing the reading texts and tests showed more gaps (numbers 11-90, Russian ordinals, Romanian *nimic* and *român*, feminine job nouns, everyday words such as *да́ча*, *экску́рсия*, *anotimp*, *librărie*): they were added to `core.txt` in a second pass, everyday words the A1 texts needed (*библиоте́ка*, *остано́вка*, *muzeu*, *stație*) moved up to A1, and rare B1 words that no lesson, text or test uses were retired. Romanian ordinals (*al doilea*, *a treia*) count as forms of the numbers.
+Subtitles over-represent film vocabulary (crime, military, fantasy, slang) and under-count everyday words: months, colours, food, shops. `content/courses/<course>/core.txt` lists the everyday words from the official level descriptions (Romanian: the lexical inventories of *Descrierea minimală a limbii române*, UBB Cluj 2016; Turkish: there is no official word list per level, so A1 and A2 come from the expert-levelled target word lists of Ünal 2019, an MA thesis at Marmara University, and B1 from frequency alone; Russian: the TRKI elementary/basic topics, checked against the TRKI-2 lexical minimum, Zlatoust 2014). `build:lexicon` keeps them whatever their frequency, and `npm run jobs -- session --core` prepares jobs for the ones without a card. For each core word added, curation retires a weaker card (recorded in `dropped` with the reason) and rebalances the levels to 520 / 980 / 1,000. Writing the reading texts and tests showed more gaps (numbers 11-90, Russian ordinals, Romanian *nimic* and *român*, feminine job nouns, everyday words such as *да́ча*, *экску́рсия*, *anotimp*, *librărie*): they were added to `core.txt` in a second pass, everyday words the A1 texts needed (*библиоте́ка*, *остано́вка*, *muzeu*, *stație*) moved up to A1, and rare B1 words that no lesson, text or test uses were retired. Romanian ordinals (*al doilea*, *a treia*) count as forms of the numbers.
 
 ## Grammar lessons
 
-`content/courses/<course>/grammar-syllabus.json` lists the lessons per level with the points each covers, taken from the official level descriptions: for Romanian the grammar inventories (*Clase gramaticale*) of the *Descrierea minimală* (33 lessons), for Russian the grammar of the TRKI standards for the elementary, basic and first levels (36 lessons; the standard texts were not reachable for download, so the points follow their published contents).
+`content/courses/<course>/grammar-syllabus.json` lists the lessons per level with the points each covers, taken from the official level descriptions: for Romanian the grammar inventories (*Clase gramaticale*) of the *Descrierea minimală* (33 lessons), for Turkish the grammar list per level of *Türkçenin Yabancı Dil Olarak Öğretimi Programı* (Türkiye Maarif Vakfı with MEB, 2020; 35 lessons), for Russian the grammar of the TRKI standards for the elementary, basic and first levels (36 lessons; the standard texts were not reachable for download, so the points follow their published contents).
 
 A lesson (`content/courses/<course>/grammar.json`, format in [content/schema.ts](content/schema.ts)) has 3-6 sections (explanation, table, examples), a summary, 10-12 exercises (fill the gap, multiple choice) and up to three form drills. Drills hold no words: the app fills them from the inflection tables of the word cards at or below the lesson's level, so practice comes from Wiktionary data.
 
@@ -85,9 +85,9 @@ npm run jobs -- word ru книга                            # a word card's le
 
 ## Reading texts and tests
 
-`content/courses/<course>/reading-plan.json` lists 30 reading texts per course, 10 per level: dialogues, stories, messages, emails, notices and short articles on the everyday situations of the official level descriptions (TRKI topics; the communication domains of the *Descrierea minimală*), each with the grammar lessons it practises. There is no open source of graded texts for these languages, so subagents write them, with a sentence-by-sentence English translation, a glossary and 3-5 comprehension questions (`texts.json`). The checker requires every word above the text's level or outside the course to be glossed and keeps the glossary short, so a text is readable with the cards learned so far; when a text is merged, each written form is linked to the word cards it can belong to, so the app can open the card on a tap.
+`content/courses/<course>/reading-plan.json` lists 30 reading texts per course, 10 per level: dialogues, stories, messages, emails, notices and short articles on the everyday situations of the official level descriptions (TRKI topics; the communication domains of the *Descrierea minimală*; the themes of the Maarif programme), each with the grammar lessons it practises. There is no open source of graded texts for these languages, so subagents write them, with a sentence-by-sentence English translation, a glossary and 3-5 comprehension questions (`texts.json`). The checker requires every word above the text's level or outside the course to be glossed and keeps the glossary short, so a text is readable with the cards learned so far; when a text is merged, each written form is linked to the word cards it can belong to, so the app can open the card on a tap.
 
-`tests.json` holds one mock test per level, built like the official exams (TRKI subtests; the skills of the Romanian certificates): 20 vocabulary and grammar items linked to the lesson they test, 5 short reading texts, 10 listening items (read aloud by the app's text-to-speech) and writing and speaking tasks with a model answer and a checklist for self-assessment.
+`tests.json` holds one mock test per level, built like the official exams (TRKI subtests; the skills of the Romanian certificates; MEB's Türkçe Dil Yeterlikleri Sınavı, which grades A1 to B1): 20 vocabulary and grammar items linked to the lesson they test, 5 short reading texts, 10 listening items (read aloud by the app's text-to-speech) and writing and speaking tasks with a model answer and a checklist for self-assessment.
 
 In Claude Code, run `/reading-session`; the building blocks:
 
@@ -103,12 +103,14 @@ npm run jobs -- vocab ru A1 'Я рабо́таю в бухгалте́рии.'  
 - Tatoeba examples are copied exactly (only stress marks and diacritics may change); three examples, A1, A2, B1, each containing the headword (warning).
 - **Russian:** every multi-syllable word in the examples has a stress mark, and the stress matches one Wiktionary gives for that word form; no Latin look-alike letters.
 - **Romanian:** no cedilla ş/ţ; î/â placement; words Wiktionary does not know (typos, missing diacritics) are reported as warnings.
+- **Turkish:** verb tables must match the regular forms (built by rule in [content/languages/tr-morph.ts](content/languages/tr-morph.ts): vowel harmony, softening, ye/de); a word no table lists is accepted if taking off suffixes that follow vowel harmony (case, possessive, copula, -ki, -mA …) leads to a known word (evdeyim → evde, kitaplarımızdan → kitap), so harmony mistakes (evlar) still show up.
 - No target-language letters in English fields; no example sentence used twice in a course.
 
 ## Files
 
 - [content/schema.ts](content/schema.ts): the data format (Zod), shared by pipeline, checker and, later, the app.
-- [content/courses.ts](content/courses.ts): per-course settings, data sources and the rules given to the workers.
+- [content/courses.ts](content/courses.ts): data sources and the rules given to the workers.
+- [content/languages/](content/languages/): one module per target language: course settings, its rules for the workers and its text rules (lower case, letters a lookup folds, script), shared by pipeline and app. [tools/languages/](tools/languages/) and [app/src/lib/lang/](app/src/lib/lang/) hold the language's parts for the pipeline (Wiktionary tables, spelling and stress checks) and for the app (card display, forms tables, form quizzes).
 - `content/courses/<course>/words.json`: the course vocabulary, plus the lemmas that were reviewed and dropped.
 - `content/courses/<course>/grammar-syllabus.json` and `grammar.json`: the grammar syllabus and the written lessons.
 - `content/courses/<course>/reading-plan.json`, `texts.json` and `tests.json`: the reading plan, the reading texts and the mock tests.

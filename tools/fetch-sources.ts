@@ -10,7 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
-import { COURSES } from "../content/courses.ts";
+import { LANGUAGES } from "../content/languages/index.ts";
 import { coursesFromArgs, parseArgs, sourcesDir } from "./lib.ts";
 
 const { flags, rest } = parseArgs();
@@ -30,7 +30,7 @@ async function download(url: string, file: string) {
 const dir = sourcesDir();
 await download(`${TATOEBA}/eng/eng_sentences.tsv.bz2`, path.join(dir, "tatoeba", "eng_sentences.tsv.bz2"));
 for (const course of coursesFromArgs(rest)) {
-  const c = COURSES[course];
+  const c = LANGUAGES[course];
   console.log(`${course}:`);
   await download(c.frequencyUrl, path.join(dir, `${course}_50k.txt`));
   await download(c.wiktionaryUrl, path.join(dir, "kaikki", `${course}.jsonl`));

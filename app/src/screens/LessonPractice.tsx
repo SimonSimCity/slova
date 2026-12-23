@@ -38,7 +38,7 @@ function buildItems(course: Course, lesson: GrammarLesson): Item[] {
       return !!v && v !== "—";
     });
     for (const w of shuffle(pool).slice(0, 3))
-      items.push({ kind: "drill", prompt: d.prompt, word: display(w), meaning: w.translations[0], frame: d.frame, accepted: [formAt(w.forms, d.form)!] });
+      items.push({ kind: "drill", prompt: d.prompt, word: display(course.course, w), meaning: w.translations[0], frame: d.frame, accepted: [formAt(w.forms, d.form)!] });
   }
   return shuffle(items);
 }

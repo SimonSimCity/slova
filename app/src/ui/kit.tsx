@@ -5,7 +5,9 @@ import { Icon, type IconName } from "./Icon.tsx";
 import { back, navigate, useRoute } from "../lib/router.ts";
 import { parseInline, parseMarkdown } from "../lib/text.ts";
 import { say, useTts } from "../lib/tts.ts";
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import { COURSES, type CourseId, type Level } from "../lib/content.ts";
+import { APP_LANGUAGES } from "../lib/lang/index.ts";
 import { updateSettings, useSettings } from "../lib/settings.ts";
 
 export function TopBar({ title, big, onBack, close, actions, children }: { title?: ReactNode; big?: boolean; onBack?: (() => void) | true; close?: () => void; actions?: ReactNode; children?: ReactNode }) {
@@ -45,14 +47,43 @@ export function HomeActions() {
 
 export function CourseSwitch() {
   const s = useSettings();
-  const other = COURSES.find((c) => c.id !== s.course)!;
-  const mine = COURSES.find((c) => c.id === s.course)!;
+  const [open, setOpen] = useState(false);
+  const mine = COURSES.find((c) => c.id === s.course) ?? COURSES[0];
+  if (!mine) return null;
+  // Two courses: one tap switches. More: a sheet to choose from.
+  const other = COURSES.length === 2 ? COURSES.find((c) => c.id !== mine.id)! : null;
   return (
-    <button className="course-chip" title={`Switch to ${other.name}`} onClick={() => updateSettings({ course: other.id })}>
-      <span className="dot" />
-      {mine.native}
-      <Icon name="swap" size={16} />
-    </button>
+    <>
+      <button className="course-chip" title={other ? `Switch to ${other.name}` : "Choose a course"} onClick={() => (other ? updateSettings({ course: other.id }) : setOpen(true))}>
+        <span className="dot" />
+        {mine.native}
+        <Icon name="swap" size={16} />
+      </button>
+      {open && (
+        <Sheet onClose={() => setOpen(false)}>
+          <h2 style={{ marginBottom: 10 }}>Course</h2>
+          <div className="list">
+            {COURSES.map((c) => (
+              <button
+                key={c.id}
+                className="list-item"
+                data-course={c.id}
+                onClick={() => {
+                  updateSettings({ course: c.id });
+                  setOpen(false);
+                }}
+              >
+                <span className="course-dot" />
+                <span className="main">
+                  {c.native} <span className="muted small">· {c.name}</span>
+                </span>
+                {c.id === mine.id && <Icon name="check" />}
+              </button>
+            ))}
+          </div>
+        </Sheet>
+      )}
+    </>
   );
 }
 
@@ -213,17 +244,15 @@ export function Toaster() {
 
 // ---------- Answer input with the letters a keyboard may lack ----------
 
-const RO_LETTERS = ["ă", "â", "î", "ș", "ț"];
-const RU_ROWS = ["йцукенгшщзхъ", "фывапролджэ", "ячсмитьбюё"];
-
-/** Text field for answers in the course language: Romanian diacritic buttons, optional Cyrillic keyboard. */
+/** Text field for answers in the course language: letter buttons (Romanian diacritics), optional on-screen keyboard (Cyrillic). */
 export function AnswerInput({ course, value, onChange, onSubmit, state, disabled, placeholder, autoFocus = true }: { course: CourseId; value: string; onChange: (v: string) => void; onSubmit: () => void; state?: "right" | "wrong" | "near" | null; disabled?: boolean; placeholder?: string; autoFocus?: boolean }) {
   const ref = useRef<HTMLInputElement>(null);
   const s = useSettings();
   const [kbd, setKbd] = useState(s.cyrillicKeyboard);
+  const { letters, keyboard } = LANGUAGES[course];
   useEffect(() => {
-    if (autoFocus && !disabled && !(course === "ru" && kbd)) ref.current?.focus({ preventScroll: true });
-  }, [autoFocus, disabled, course, kbd]);
+    if (autoFocus && !disabled && !(keyboard && kbd)) ref.current?.focus({ preventScroll: true });
+  }, [autoFocus, disabled, keyboard, kbd]);
   const insert = (ch: string) => {
     const el = ref.current;
     if (!el) return onChange(value + ch);
@@ -243,13 +272,13 @@ export function AnswerInput({ course, value, onChange, onSubmit, state, disabled
           className={"input" + (state ? " " + state : "")}
           value={value}
           disabled={disabled}
-          placeholder={placeholder ?? (course === "ru" ? "по-русски…" : "în română…")}
+          placeholder={placeholder ?? APP_LANGUAGES[course].placeholder}
           lang={course}
           autoCapitalize="off"
           autoCorrect="off"
           autoComplete="off"
           spellCheck={false}
-          inputMode={course === "ru" && kbd ? "none" : "text"}
+          inputMode={keyboard && kbd ? "none" : "text"}
           onChange={(e) => onChange(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === "Enter") {
@@ -258,7 +287,7 @@ export function AnswerInput({ course, value, onChange, onSubmit, state, disabled
             }
           }}
         />
-        {course === "ru" && (
+        {keyboard && (
           <button
             className={"icon-btn" + (kbd ? " on" : "")}
             aria-label="On-screen keyboard"
@@ -271,25 +300,25 @@ export function AnswerInput({ course, value, onChange, onSubmit, state, disabled
           </button>
         )}
       </div>
-      {!disabled && course === "ro" && (
+      {!disabled && letters && (
         <div className="letters">
-          {RO_LETTERS.map((l) => (
+          {letters.map((l) => (
             <button key={l} onMouseDown={(e) => e.preventDefault()} onClick={() => insert(l)}>
               {l}
             </button>
           ))}
         </div>
       )}
-      {!disabled && course === "ru" && kbd && (
+      {!disabled && keyboard && kbd && (
         <div className="kbd">
-          {RU_ROWS.map((r, i) => (
+          {keyboard.map((r, i) => (
             <div className="krow" key={i}>
               {[...r].map((l) => (
                 <button key={l} onMouseDown={(e) => e.preventDefault()} onClick={() => insert(l)}>
                   {l}
                 </button>
               ))}
-              {i === 2 && (
+              {i === keyboard.length - 1 && (
                 <button className="wide" onMouseDown={(e) => e.preventDefault()} onClick={() => onChange(value.slice(0, -1))}>
                   ⌫
                 </button>

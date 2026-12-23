@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useCourse } from "../lib/course.tsx";
 import { display, type Course, type WordEntry } from "../lib/content.ts";
 import { db, setFlags, type ReviewState } from "../lib/db.ts";
+import { APP_LANGUAGES } from "../lib/lang/index.ts";
 import { back } from "../lib/router.ts";
 import { buildQueue, formatInterval, getState, isDifficult, makeQuiz, markIntroduced, plan, preview, Rating, requeuePosition, review, type Grade, type Quiz, type QueueItem } from "../lib/srs.ts";
 import { checkAnswer, fold, wrongLetters, type Verdict } from "../lib/text.ts";
@@ -146,7 +147,7 @@ function StudyCard({ course, item, extra, progress, onClose, onIntroDone, onRate
       {details && (
         <Sheet onClose={() => setDetails(false)}>
           <div className="stack" style={{ gap: 14 }}>
-            <WordMeta w={w} />
+            <WordMeta course={course.course} w={w} />
             <WordHead course={course.course} w={w} />
             <WordBody course={course.course} w={w} />
           </div>
@@ -173,7 +174,7 @@ function StudyCard({ course, item, extra, progress, onClose, onIntroDone, onRate
 
 function Intro({ course, w, state, onDone }: { course: Course; w: WordEntry; state: ReviewState; onDone: (known: boolean) => void }) {
   useEffect(() => {
-    void say(course.course, display(w));
+    void say(course.course, display(course.course, w));
   }, [course.course, w]);
   useKeys({ Enter: () => go() });
   const go = async () => {
@@ -188,7 +189,7 @@ function Intro({ course, w, state, onDone }: { course: Course; w: WordEntry; sta
             New word
           </span>
         </div>
-        <WordMeta w={w} />
+        <WordMeta course={course.course} w={w} />
         <WordHead course={course.course} w={w} />
         <WordBody course={course.course} w={w} examples={2} />
       </div>
@@ -262,7 +263,7 @@ function QuizCard({ course, w, state, extra, onRated, onDetails }: { course: Cou
           <div className="stack" style={{ gap: 12 }}>
             {quiz.mode !== "flash" && (
               <div className="card tight">
-                <WordMeta w={w} />
+                <WordMeta course={course.course} w={w} />
                 <div style={{ marginTop: 8 }}>
                   <WordHead course={course.course} w={w} big={false} />
                 </div>
@@ -328,7 +329,7 @@ function QuizBody({ course, w, quiz, outcome, flipped, onFlip, onFinish, onSkipL
       return (
         <Typed course={course} w={w} accepted={quiz.accepted} outcome={outcome} onFinish={onFinish} kicker="Translate">
           <div className="en">{quiz.prompt}</div>
-          <div className="muted small">{w.pos === "verb" && c === "ro" ? "verb (with or without “a”)" : w.pos}</div>
+          <div className="muted small">{APP_LANGUAGES[c].posHint?.[w.pos] ?? w.pos}</div>
         </Typed>
       );
     case "cloze":
@@ -341,7 +342,7 @@ function QuizBody({ course, w, quiz, outcome, flipped, onFlip, onFinish, onSkipL
           </div>
           <div className="muted">{quiz.en}</div>
           <div className="muted small">
-            {w.translations[0]} · {display(w)[0]}…
+            {w.translations[0]} · {display(c, w)[0]}…
           </div>
         </Typed>
       );
@@ -349,7 +350,7 @@ function QuizBody({ course, w, quiz, outcome, flipped, onFlip, onFinish, onSkipL
       return (
         <Typed course={course} w={w} accepted={quiz.accepted} outcome={outcome} onFinish={onFinish} kicker="Word form">
           <div className="word md" lang={c}>
-            {display(w)}
+            {display(c, w)}
           </div>
           <div className="muted">{w.translations[0]}</div>
           <div style={{ fontWeight: 650 }}>→ {quiz.label}</div>
@@ -366,10 +367,10 @@ function QuizBody({ course, w, quiz, outcome, flipped, onFlip, onFinish, onSkipL
 function Flash({ course, w, direction, flipped, onFlip }: { course: Course; w: WordEntry; direction: "toEn" | "fromEn"; flipped: boolean; onFlip: () => void }) {
   const c = course.course;
   useEffect(() => {
-    if (direction === "toEn") void say(c, display(w));
+    if (direction === "toEn") void say(c, display(c, w));
   }, [c, w, direction]);
   useEffect(() => {
-    if (flipped && direction === "fromEn") void say(c, display(w));
+    if (flipped && direction === "fromEn") void say(c, display(c, w));
   }, [flipped, c, w, direction]);
   useKeys(flipped ? {} : { Space: onFlip, Enter: onFlip });
   return (
@@ -379,7 +380,7 @@ function Flash({ course, w, direction, flipped, onFlip }: { course: Course; w: W
           <div className="kicker">{direction === "toEn" ? "What does it mean?" : `Say it in ${course.name}`}</div>
           {direction === "toEn" ? (
             <div className="word" lang={c}>
-              {display(w)}
+              {display(c, w)}
             </div>
           ) : (
             <>
@@ -392,7 +393,7 @@ function Flash({ course, w, direction, flipped, onFlip }: { course: Course; w: W
       </button>
       {flipped && (
         <div className="stack" style={{ gap: 14 }}>
-          <WordMeta w={w} />
+          <WordMeta course={c} w={w} />
           <WordHead course={c} w={w} />
           <WordBody course={c} w={w} examples={2} />
         </div>
@@ -405,7 +406,7 @@ function Choice({ course, w, quiz, outcome, onFinish, onSkipListening }: { cours
   const c = course.course;
   const listen = quiz.mode === "listen";
   useEffect(() => {
-    void say(c, display(w));
+    void say(c, display(c, w));
   }, [c, w]);
   const pick = (i: number) => {
     if (outcome) return;
@@ -418,24 +419,24 @@ function Choice({ course, w, quiz, outcome, onFinish, onSkipListening }: { cours
         <div className="kicker">{listen ? "What do you hear?" : "What does it mean?"}</div>
         {listen ? (
           <>
-            <button className="big-play" aria-label="Play" onClick={() => say(c, display(w))}>
+            <button className="big-play" aria-label="Play" onClick={() => say(c, display(c, w))}>
               <Icon name="speaker" />
             </button>
-            <button className="btn ghost sm" onClick={() => say(c, display(w), { rate: 0.7 })}>
+            <button className="btn ghost sm" onClick={() => say(c, display(c, w), { rate: 0.7 })}>
               <Icon name="turtle" /> Slower
             </button>
             {outcome && (
               <div className="word md" lang={c}>
-                {display(w)}
+                {display(c, w)}
               </div>
             )}
           </>
         ) : (
           <div className="row" style={{ justifyContent: "center" }}>
             <div className="word" lang={c}>
-              {display(w)}
+              {display(c, w)}
             </div>
-            <Speak course={c} text={display(w)} />
+            <Speak course={c} text={display(c, w)} />
           </div>
         )}
       </div>
@@ -485,7 +486,7 @@ function Typed({ course, w, accepted, outcome, onFinish, kicker, children }: { c
       // Another card that also fits the prompt: let the learner try again.
       const other = course.formIndex.get(fold(c, value.trim()))?.map((id) => course.byId.get(id)!).find((x) => x.id !== w.id && x.translations.some((t) => w.translations.includes(t)));
       if (other && !hint) {
-        setHint(`${display(other)} also means “${w.translations[0]}”, but this card is a different word. Try again?`);
+        setHint(`${display(c, other)} also means “${w.translations[0]}”, but this card is a different word. Try again?`);
         return;
       }
     }

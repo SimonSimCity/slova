@@ -5,7 +5,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { COURSES, GRAMMAR_GUIDE, SOURCES } from "../../content/courses.ts";
+import { GRAMMAR_GUIDE, SOURCES } from "../../content/courses.ts";
+import { LANGUAGES } from "../../content/languages/index.ts";
 import {
   Exercise,
   FormDrill,
@@ -21,8 +22,9 @@ import {
   type WordEntry,
 } from "../../content/schema.ts";
 import { buildDir, courseDir, readJson, writeJson } from "../lib.ts";
-import { checkRoSpelling, checkRuStress, foreignLettersInEnglish, mixedScriptWords, normalizeText, stripStress } from "../text.ts";
-import { dictFor, dictionaryIssues, formStrings, type Issue } from "./check.ts";
+import { TOOLS } from "../languages/index.ts";
+import { mixedScriptWords, normalizeText } from "../text.ts";
+import { checkContext, dictionaryIssues, formStrings, type Issue } from "./check.ts";
 import { key } from "./wiktionary.ts";
 import { loadWords } from "./words.ts";
 
@@ -80,14 +82,7 @@ export function lemmasOf(course: CourseId, form: string): string[] {
     // The word cards' own tables, too: lemmas.tsv only has the forms seen in the frequency list (joia, vacanța are not).
     for (const e of loadWords(course).entries) {
       const l = `${e.lemma}|${e.pos}`;
-      // Romanian past participles agree like adjectives: format, formată, formați, formate.
-      const extra =
-        e.forms.kind === "ro-verb" && /[ts]$/.test(e.forms.participle)
-          ? roParticipleForms(e.forms.participle)
-          : // Regular Russian comparatives (светле́е) are missing from many cards; the stress is still checked against Wiktionary.
-            e.forms.kind === "ru-adj" && !e.forms.comparative && /[ыи]й$/.test(stripStress(e.forms.long.m))
-            ? [`${stripStress(e.forms.long.m).slice(0, -2)}ее`]
-            : [];
+      const extra = TOOLS[course].impliedForms?.(e.forms) ?? [];
       for (const f of [...formStrings(e.forms), ...extra]) {
         const last = f.split(" ").pop()!;
         const k = key(course, last);
@@ -96,16 +91,23 @@ export function lemmasOf(course: CourseId, form: string): string[] {
         if (!have.includes(l)) map.set(k, [...have, l]);
       }
     }
-    // Romanian ordinals are built from the numbers (al doilea / a doua, al treilea / a treia): forms of the number's card.
-    if (course === "ro")
-      for (const [n, forms] of Object.entries(RO_ORDINALS))
-        for (const f of forms) {
-          const l = `${n}|num`;
-          map.set(f, [...(map.get(f) ?? []).filter((x) => x !== l), l]);
-        }
+    // Ordinals are forms of the number's card.
+    for (const [n, forms] of Object.entries(TOOLS[course].ordinals ?? {}))
+      for (const f of forms) {
+        const l = `${n}|num`;
+        map.set(f, [...(map.get(f) ?? []).filter((x) => x !== l), l]);
+      }
     lemmaCache.set(course, map);
   }
-  return lemmaCache.get(course)!.get(key(course, form)) ?? [];
+  const map = lemmaCache.get(course)!;
+  const direct = map.get(key(course, form));
+  if (direct) return direct;
+  // A form no table lists: the lemmas of the longest known word it is built from.
+  for (const s of TOOLS[course].stems?.(form) ?? []) {
+    const hit = map.get(s);
+    if (hit) return hit;
+  }
+  return [];
 }
 
 const levelCache = new Map<CourseId, Map<string, Level>>();
@@ -121,37 +123,14 @@ export function vocabularyLevel(course: CourseId, form: string): Level | null {
   return levels.sort()[0] ?? null;
 }
 
-/** Romanian ordinals 2-10 by cardinal (masculine al …-lea, feminine a …-a). "Primul / întâi" have their own cards. */
-const RO_ORDINALS: Record<string, string[]> = {
-  doi: ["doilea", "doua"],
-  trei: ["treilea", "treia"],
-  patru: ["patrulea", "patra"],
-  cinci: ["cincilea", "cincea"],
-  șase: ["șaselea", "șasea"],
-  șapte: ["șaptelea", "șaptea"],
-  opt: ["optulea", "opta"],
-  nouă: ["nouălea", "noua"],
-  zece: ["zecelea", "zecea"],
-};
-
-const PREPOSITIONS = new Set(["за", "на", "по", "под", "из", "без", "до", "от"]);
-
-/** The four agreeing forms of a Romanian past participle ending in -t or -s. */
-const roParticipleForms = (p: string) => [p, `${p}ă`, `${p.slice(0, -1)}${p.endsWith("t") ? "ți" : "și"}`, `${p}e`];
-
-/** Short forms of Romanian words before a hyphen: într-un, dintr-o, așteptându-l. */
-const RO_HYPHEN_PARTS: Record<string, string> = { într: "în", dintr: "din", printr: "prin" };
-
 /**
- * The parts of a written word that have their own word cards. Romanian clitic clusters (l-am, spune-mi, într-un) count
- * by their parts, a part of one letter being a clitic; a hyphenated word that is a word of its own (e-mail) stays whole.
+ * The parts of a written word that have their own word cards: a hyphenated clitic cluster (Romanian l-am, spune-mi,
+ * într-un) counts by its parts; a hyphenated word that is a word of its own (e-mail) stays whole.
  */
 export function wordParts(course: CourseId, w: string): string[] {
-  if (course !== "ro" || !w.includes("-") || lemmasOf(course, w).length) return [w];
-  return w
-    .split("-")
-    .filter((p) => p.length > 1)
-    .map((p) => RO_HYPHEN_PARTS[key(course, p)] ?? (/(ând|ind)u$/.test(p) ? p.slice(0, -1) : p));
+  const parts = TOOLS[course].cliticParts;
+  if (!parts || !w.includes("-") || lemmasOf(course, w).length) return [w];
+  return parts(w);
 }
 
 export const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
@@ -164,7 +143,7 @@ export function wordsAbove(course: CourseId, text: string, level: Level): string
     if (i > 0 && w[0] !== w[0].toLowerCase()) return;
     for (const p of wordParts(course, w)) {
       const l = vocabularyLevel(course, p);
-      if (l === null ? !(course === "ro" && p.length <= 2) : LEVELS.indexOf(l) > max) out.push(p);
+      if (l === null ? !TOOLS[course].clitic?.(p) : LEVELS.indexOf(l) > max) out.push(p);
     }
   });
   return out;
@@ -222,34 +201,19 @@ type GrammarAnswer = z.infer<typeof grammarAnswerSchema>;
 
 // ---------- instructions and task ----------
 
-/** Paths into each course's forms tables that a drill may ask for. */
-const DRILL_FORMS: Record<CourseId, Record<string, string>> = {
-  ru: {
-    noun: "singular.nom|gen|dat|acc|ins|prep, plural.nom|gen|dat|acc|ins|prep (filter: gender m/f/n, animate true/false)",
-    verb: "nonPast.sg1|sg2|sg3|pl1|pl2|pl3, past.m|f|n|pl, imperative.sg|pl (filter: aspect impf/pf)",
-    adj: "long.m|f|n|pl, short.m|f|n|pl, comparative",
-  },
-  ro: {
-    noun: "sgIndef, sgDef, plIndef, plDef, genDatSgDef, genDatPlDef (filter: gender m/f/n)",
-    verb: "present.sg1|sg2|sg3|pl1|pl2|pl3, conjunctive3, participle, imperative.sg|pl (filter: group I, I-ez, II, III, IV, IV-esc, IV-ăsc, irregular)",
-    adj: "mSg, fSg, mPl, fPl",
-  },
-};
-
 export function grammarInstructions(course: CourseId) {
-  const drills = Object.entries(DRILL_FORMS[course]).map(([pos, paths]) => `- ${pos}: ${paths}`).join("\n");
-  return `${GRAMMAR_GUIDE}\n\nForm paths a drill may use in this course:\n${drills}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for lessons, the rules on stress marks and spelling apply to every target-language word you write, including those inside English text, tables, hints, answers and options.\n\n${COURSES[course].styleGuide}`;
+  const drills = Object.entries(TOOLS[course].drillForms).map(([pos, paths]) => `- ${pos}: ${paths}`).join("\n");
+  return `${GRAMMAR_GUIDE}\n\nForm paths a drill may use in this course:\n${drills}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for lessons, the rules on stress marks and spelling apply to every target-language word you write, including those inside English text, tables, hints, answers and options.\n\n${LANGUAGES[course].styleGuide}`;
 }
 
 export function grammarTask(course: CourseId, lesson: SyllabusLesson) {
   const all = loadSyllabus(course).lessons;
   const i = all.findIndex((l) => l.id === lesson.id);
   const line = (l: SyllabusLesson) => `- ${l.level} ${l.title}: ${l.points.map((p) => p.split(":")[0].split(" (")[0]).join("; ")}`;
-  const official = course === "ru" ? "TRKI standards" : "Descrierea minimală a limbii române";
   return [
-    `Write the grammar lesson "${lesson.title}" (${lesson.id}), level ${lesson.level}, lesson ${i + 1} of ${all.length} in the ${COURSES[course].name} course.`,
+    `Write the grammar lesson "${lesson.title}" (${lesson.id}), level ${lesson.level}, lesson ${i + 1} of ${all.length} in the ${LANGUAGES[course].name} course.`,
     ``,
-    `Cover these points (from the ${official}), in an order that suits teaching:`,
+    `Cover these points (from the ${LANGUAGES[course].official.syllabus}), in an order that suits teaching:`,
     ...lesson.points.map((p) => `- ${p}`),
     ``,
     `Earlier lessons (the learner knows these; refer back briefly instead of re-explaining):`,
@@ -259,15 +223,19 @@ export function grammarTask(course: CourseId, lesson: SyllabusLesson) {
     ...(i < all.length - 1 ? all.slice(i + 1).map((l) => `- ${l.level} ${l.title}`) : ["- none"]),
     ``,
     `Tools (run from the repository root):`,
-    `- npm run -s jobs -- sentences ${course} '<regex>' --level=${lesson.level}   Tatoeba sentences matching the pattern, easiest first, with the words above ${lesson.level}. The pattern is matched against the lower-case text${course === "ru" ? " without stress marks and with ё written as е" : ""}.`,
+    `- npm run -s jobs -- sentences ${course} '<regex>' --level=${lesson.level}   Tatoeba sentences matching the pattern, easiest first, with the words above ${lesson.level}. The pattern is matched against the lower-case text${TOOLS[course].searchNote}.`,
     `- npm run -s jobs -- word ${course} <lemma>   a word card's level, translations and full inflection table.`,
   ].join("\n");
 }
 
 // ---------- answer → lesson ----------
 
-/** Letters only, no accents, lower case: Tatoeba text with added stress marks or fixed diacritics still matches. */
-export const loose = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t");
+/**
+ * Letters only, no accents, lower case: Tatoeba text with added stress marks or fixed diacritics still matches.
+ * Turkish fixes go further: dotless ı for i, and the apostrophe before a name's suffix (Istanbulda → İstanbul'da).
+ */
+export const loose = (s: string) =>
+  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t").replaceAll("ı", "i").replace(/['’]/g, "");
 
 export function toLesson(course: CourseId, spec: SyllabusLesson, raw: GrammarAnswer): { lesson: GrammarLesson; errors: Issue[] } {
   const a = JSON.parse(normalizeText(course, JSON.stringify(raw))) as GrammarAnswer;
@@ -308,9 +276,6 @@ export function exerciseSentences(x: GrammarLesson["exercises"][number]): string
   return x.kind === "gap" ? [x.answer, ...x.accept].map(fill) : [fill(x.options[x.answer] ?? "")];
 }
 
-/** Russian words of a mixed string; endings and stems written with a hyphen (-ом, книг-) are not words. */
-export const ruTokens = (s: string) => (s.match(/-?[\p{Script=Cyrillic}́]+(?:-[\p{Script=Cyrillic}́]+)*-?/gu) ?? []).filter((t) => !t.startsWith("-") && !t.endsWith("-"));
-
 function valueAt(forms: unknown, p: string): unknown {
   return p.split(".").reduce<unknown>((o, k) => (o && typeof o === "object" ? (o as Record<string, unknown>)[k] : undefined), forms);
 }
@@ -324,33 +289,11 @@ export function languageIssues(course: CourseId, t: { sentences: string[]; mixed
   const warnings: string[] = [];
   // Names (Iași, Пу́шкин) and target-language words in italics may appear in English text.
   const plainEnglish = (e: string) => e.replace(/\*[^*]+\*/g, "").replace(/\p{Lu}[\p{L}\p{M}-]*/gu, "");
-  for (const e of t.english) if (foreignLettersInEnglish(course, plainEnglish(e))) warnings.push(`English translation contains ${course} letters: "${e}"`);
+  for (const e of t.english) if (LANGUAGES[course].hasOwnLetters(plainEnglish(e))) warnings.push(`English translation contains ${course} letters: "${e}"`);
   for (const x of [...t.sentences, ...t.mixed]) for (const w of mixedScriptWords(x)) errors.push(`Latin letters inside Cyrillic word "${w}"`);
-  if (course === "ru") {
-    const dict = dictFor(course);
-    const unmarkedInDict = (w: string) => dict?.get(key(course, w))?.some((v) => v === w.toLowerCase()) ?? false;
-    const seen = new Set<string>();
-    for (const x of [...t.sentences, ...t.mixed]) {
-      const tokens = ruTokens(x);
-      tokens.forEach((w, i) => {
-        // In set phrases the stress moves onto a preposition and the noun has none: за́ город, на́ руку, по́ полу.
-        const afterStressedPreposition = i > 0 && /^[а-яё]{1,3}́$/i.test(tokens[i - 1]) && PREPOSITIONS.has(stripStress(tokens[i - 1]).toLowerCase());
-        if (seen.has(w) && !afterStressedPreposition) return;
-        seen.add(w);
-        const problem = checkRuStress(w);
-        if (problem === "missing stress mark" && afterStressedPreposition) return;
-        if (problem && !(problem === "missing stress mark" && unmarkedInDict(w))) errors.push(`"${w}": ${problem}`);
-      });
-      for (const s of dictionaryIssues(course, ruTokens(x).join(" ")).stress) errors.push(`stress of ${s}`);
-    }
-    // Russian words in tables, hints and options are checked against Wiktionary too (English text has no Cyrillic).
-    const odd = new Set(t.mixed.flatMap((x) => dictionaryIssues(course, ruTokens(x).join(" ")).unknown));
-    if (odd.size) warnings.push(`words in tables, hints or options not in Wiktionary (typo? wrong form?): ${[...odd].join(", ")}`);
-  } else {
-    for (const x of [...t.sentences, ...t.mixed]) for (const msg of checkRoSpelling(x)) (msg.startsWith("cedilla") ? errors : warnings).push(msg);
-  }
+  TOOLS[course].textIssues(t, { ...checkContext(course), errors, warnings });
   const unknown = new Set(t.sentences.flatMap((x) => dictionaryIssues(course, x).unknown));
-  if (unknown.size) warnings.push(`words not in Wiktionary (typo? ${course === "ro" ? "diacritics?" : "ё?"}): ${[...unknown].join(", ")}`);
+  if (unknown.size) warnings.push(`words not in Wiktionary (typo? ${TOOLS[course].typoHint}): ${[...unknown].join(", ")}`);
   return { errors, warnings };
 }
 
@@ -388,7 +331,7 @@ export function checkLesson(course: CourseId, l: GrammarLesson, others: GrammarL
       if (!x.answer.trim() || x.answer.includes("___")) err(`${n}: empty answer`);
       // A one-word answer to a one-word hint should be a form of that word (Wiktionary's tables, kept lemmas only).
       const single = (t: string) => /^[\p{L}́-]+$/u.test(t);
-      const hint = x.hint && course === "ro" ? x.hint.replace(/^a /, "") : x.hint; // Romanian infinitives come with "a"
+      const hint = x.hint && (TOOLS[course].hintWord?.(x.hint) ?? x.hint);
       if (hint && single(hint) && single(x.answer) && lemmasOf(course, hint).length) {
         const hintLemmas = lemmasOf(course, hint).filter((h) => key(course, h.split("|")[0]) === key(course, hint));
         const answerLemmas = new Set(lemmasOf(course, x.answer));
@@ -438,7 +381,7 @@ export function checkLesson(course: CourseId, l: GrammarLesson, others: GrammarL
         typeof valueAt(e.forms, d.form) === "string" &&
         Object.entries(d.filter ?? {}).every(([k, v]) => String(valueAt(e.forms, k)) === v),
     );
-    if (fits.length < 15) err(`drill ${d.pos} "${d.form}"${d.filter ? ` ${JSON.stringify(d.filter)}` : ""}: only ${fits.length} word cards at or below ${l.level} have this form (want 15+); check the path (${DRILL_FORMS[course][d.pos]})`);
+    if (fits.length < 15) err(`drill ${d.pos} "${d.form}"${d.filter ? ` ${JSON.stringify(d.filter)}` : ""}: only ${fits.length} word cards at or below ${l.level} have this form (want 15+); check the path (${TOOLS[course].drillForms[d.pos]})`);
   }
   return { errors, warnings };
 }

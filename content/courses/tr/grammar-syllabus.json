@@ -1,0 +1,425 @@
+{
+ "source": "Grammar inventory per level (7. Düzeylere Göre Dil Yapıları Listesi, pp. 83-84) of Türkçenin Yabancı Dil Olarak Öğretimi Programı, Türkiye Maarif Vakfı with MEB, 2nd printing 2020; levels A1, A2, B1.",
+ "lessons": [
+  {
+   "id": "tr:g:alphabet-harmony",
+   "level": "A1",
+   "title": "The alphabet, sounds and vowel harmony",
+   "points": [
+    "The letters ç, ğ, ı, ö, ş, ü; dotted i/İ and dotless ı/I are different letters (the capital of i is İ)",
+    "Front and back, rounded and unrounded vowels; hard (voiceless) and soft consonants",
+    "Two-way harmony (e/a) and four-way harmony (i/ı/u/ü): suffix vowels follow the last vowel of the word",
+    "The plural -lAr: evler, kitaplar, saatler (loanwords that take front vowels)",
+    "Stress usually on the last syllable; place names and some adverbs are exceptions (Ankara, şimdi)"
+   ]
+  },
+  {
+   "id": "tr:g:to-be",
+   "level": "A1",
+   "title": "Being: personal endings, değil and the question particle",
+   "points": [
+    "The present of 'to be' as endings: öğretmenim, öğrencisin, Türk(tür), yorgunuz, evlisiniz, doktorlar; buffer y after a vowel (hastayım)",
+    "Negation with değil: öğretmen değilim",
+    "Questions with mI, written separately and following harmony: Türk müsün? Yorgun musunuz?",
+    "Nationality, job, state and age: Kaç yaşındasın? Yirmi yaşındayım",
+    "Subject pronouns ben, sen, o, biz, siz, onlar; usually dropped"
+   ]
+  },
+  {
+   "id": "tr:g:demonstratives-questions",
+   "level": "A1",
+   "title": "This and that, question words",
+   "points": [
+    "bu, şu, o; plural bunlar, şunlar, onlar",
+    "Places: burası, şurası, orası; burada, şurada, orada",
+    "Bu ne? Bu kim? O ne?",
+    "Question words: ne, kim, nerede, nereli, nasıl, kaç, ne zaman, neden/niçin",
+    "Indefinite pronouns at A1: biri, bir şey, hiçbir şey"
+   ]
+  },
+  {
+   "id": "tr:g:locative-var-yok",
+   "level": "A1",
+   "title": "Where things are: the locative -DA, var and yok",
+   "points": [
+    "The locative -de/-da, -te/-ta after a hard consonant: evde, okulda, sokakta, parkta",
+    "Apostrophe before suffixes on names: İstanbul'da, Ayşe'de",
+    "var 'there is' and yok 'there isn't': Masada bir kitap var. Evde kimse yok",
+    "Questions: Nerede? Burada ne var? Var mı?",
+    "-DAki: the one in/at (evdeki kedi, masadaki kitap)"
+   ]
+  },
+  {
+   "id": "tr:g:dative-ablative",
+   "level": "A1",
+   "title": "To and from: the dative -(y)A and the ablative -DAn",
+   "points": [
+    "Dative -e/-a, with buffer y after a vowel: eve, okula, Ankara'ya, Türkiye'ye; nereye?",
+    "Ablative -den/-dan, -ten/-tan: evden, okuldan, Fransa'dan; nereden? nereli?",
+    "Consonant softening before a vowel: kitap → kitaba, ağaç → ağaca, renk → rengi (but not in one-syllable words: top → topa)",
+    "-DAn … -A kadar: from … to/until (saat dokuzdan beşe kadar)",
+    "Verbs with the dative or ablative: gitmek, gelmek, binmek, bakmak (-A); korkmak, hoşlanmak, çıkmak (-DAn)"
+   ]
+  },
+  {
+   "id": "tr:g:accusative",
+   "level": "A1",
+   "title": "The definite object: the accusative -(y)I",
+   "points": [
+    "A definite object takes -ı/-i/-u/-ü: Kitabı okuyorum; an indefinite one does not: Kitap okuyorum",
+    "Buffer y after a vowel: arabayı, kapıyı; softening: kitap → kitabı",
+    "Vowel drop in some nouns: ağız → ağzı, burun → burnu, oğul → oğlu, şehir → şehri",
+    "Pronouns: beni, seni, onu, bizi, sizi, onları; names: Ali'yi, Ayşe'yi",
+    "Which case a verb takes: sevmek, görmek, beklemek (-I); bakmak (-A); korkmak (-DAn)"
+   ]
+  },
+  {
+   "id": "tr:g:possessive",
+   "level": "A1",
+   "title": "My, your: the possessive endings",
+   "points": [
+    "-(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI: evim, evin, evi, evimiz, eviniz, evleri; arabam, araban, arabası",
+    "Softening and vowel drop before the ending: kitabım, ağzım",
+    "With the genitive pronoun for emphasis: benim evim, senin araban",
+    "Having: possessive + var/yok (Arabam var. Zamanım yok)",
+    "Possessive + case: evimde, arabanı, annemden; the n of the 3rd person (evinde, arabasını)"
+   ]
+  },
+  {
+   "id": "tr:g:genitive-compounds",
+   "level": "A1",
+   "title": "Of: the genitive and noun compounds",
+   "points": [
+    "The genitive -(n)In: evin, okulun, Ayşe'nin, arabanın; pronouns benim, senin, onun, bizim, sizin, onların",
+    "Possessive compounds: Ali'nin arabası, kapının rengi",
+    "Compounds without the genitive: Türk kahvesi, otobüs durağı, İstanbul Üniversitesi",
+    "Compounds with case: otobüs durağında, Türk kahvesini (the n after the 3rd person ending)",
+    "benimki, seninki: mine, yours"
+   ]
+  },
+  {
+   "id": "tr:g:present-continuous",
+   "level": "A1",
+   "title": "What is happening: the present continuous -(I)yor",
+   "points": [
+    "-(I)yor + personal endings: geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar",
+    "Stems in a vowel lose it: başla → başlıyor, bekle → bekliyor, oku → okuyor; ye → yiyor, de → diyor",
+    "Softening: git → gidiyor, et → ediyor",
+    "Negative -mIyor: gelmiyorum; questions with mI: geliyor musun?",
+    "Also for plans: Yarın Ankara'ya gidiyorum"
+   ]
+  },
+  {
+   "id": "tr:g:past-di",
+   "level": "A1",
+   "title": "What happened: the past -DI",
+   "points": [
+    "-dI/-tI + endings: geldim, geldin, geldi, geldik, geldiniz, geldiler; gittim, yaptık",
+    "Negative -mAdI: gelmedim; questions: geldin mi?",
+    "'Was' after nouns and adjectives: evdeydim, öğrenciydi, yorgunduk (-(y)DI)",
+    "Time words: dün, geçen hafta, iki gün önce, geçen yıl",
+    "-DAn beri and -DIr: since and for (2020'den beri, iki yıldır)"
+   ]
+  },
+  {
+   "id": "tr:g:future",
+   "level": "A1",
+   "title": "The future -(y)AcAk",
+   "points": [
+    "-(y)AcAk + endings: geleceğim, geleceksin, gelecek, geleceğiz, geleceksiniz, gelecekler",
+    "k becomes ğ before a vowel: geleceğim, alacağız",
+    "Vowel-final stems take y: başlayacak, okuyacak; ye → yiyecek, de → diyecek",
+    "Negative -mAyAcAk: gelmeyeceğim; questions: gelecek misin?",
+    "Time words: yarın, haftaya, gelecek yıl, sonra"
+   ]
+  },
+  {
+   "id": "tr:g:aorist",
+   "level": "A1",
+   "title": "Habits and offers: the aorist (simple present)",
+   "points": [
+    "-r after a vowel (okur, bekler); -Ar after one-syllable stems (yapar, gider, içer); -Ir after longer stems (çalışır, gelir)",
+    "Thirteen one-syllable verbs take -Ir: almak, bilmek, bulmak, durmak, gelmek, görmek, kalmak, olmak, ölmek, sanmak, vermek, varmak, vurmak",
+    "Negative -mAz with -mAm, -mAzsIn …: içmem, içmezsin, içmez",
+    "Uses: habits and facts (Her sabah çay içerim), offers and requests (Çay içer misiniz? Kapıyı açar mısın?)",
+    "-(y)Abil + aorist for permission: Girebilir miyim? Sigara içebilir miyim?"
+   ]
+  },
+  {
+   "id": "tr:g:imperative-optative",
+   "level": "A1",
+   "title": "Asking and suggesting: the imperative and -(y)AlIm",
+   "points": [
+    "Imperative: gel, gelin, geliniz (polite), gelsin, gelsinler",
+    "Negative imperative: gelme, gelmeyin",
+    "Let's: gidelim, oturalım; shall I: alayım mı?",
+    "Polite requests: Lütfen …, … misiniz?, … rica ediyorum",
+    "Instructions and directions: Sağa dönün, düz gidin"
+   ]
+  },
+  {
+   "id": "tr:g:numbers-time",
+   "level": "A1",
+   "title": "Numbers, ordinals, prices and the time",
+   "points": [
+    "Numbers: on bir, yirmi beş, yüz, bin; no plural after a number (iki kitap)",
+    "Ordinals -(I)ncI: birinci, ikinci, üçüncü, dördüncü; halves: buçuk, yarım",
+    "Prices and amounts: Kaç lira? Ne kadar? Bir kilo elma",
+    "The time: Saat kaç? Saat üç. Saat üç buçuk. Saat kaçta? Saat üçte",
+    "Days, months and dates: pazartesi, 5 Mart'ta, 2024'te; sıklık: bazen, her zaman, genellikle"
+   ]
+  },
+  {
+   "id": "tr:g:wants-likes",
+   "level": "A1",
+   "title": "Wanting and liking: -mAk istemek, -mAyI sevmek, -DAn hoşlanmak",
+   "points": [
+    "-mAk istemek: Türkçe öğrenmek istiyorum",
+    "-mAyI sevmek: Okumayı seviyorum; -mAktAn hoşlanmak",
+    "Liking things: Kahveden hoşlanırım; Bu kitabı beğendim",
+    "-mAk için 'in order to' at A1: Türkçe öğrenmek için geldim",
+    "-cA and -A göre: Türkçe konuşmak, bana göre"
+   ]
+  },
+  {
+   "id": "tr:g:comparison-linking",
+   "level": "A1",
+   "title": "Comparing and linking: daha, en, -lI/-sIz, ile, ama, çünkü",
+   "points": [
+    "Comparison -DAn daha: İstanbul Ankara'dan daha büyük; superlative en: en güzel",
+    "-lI and -sIz: şekerli, şekersiz, sütlü, evli",
+    "ile / -(y)lA: with and and (annemle, otobüsle, Ali ile Ayşe)",
+    "Conjunctions ve, ama, çünkü, de/da 'also'",
+    "-DAn önce, -DAn sonra: dersten önce, yemekten sonra"
+   ]
+  },
+  {
+   "id": "tr:g:reported-past",
+   "level": "A2",
+   "title": "Heard or found out: the past -mIş",
+   "points": [
+    "-mIş + endings: gelmişim, gelmişsin, gelmiş …: something the speaker did not see or has just noticed",
+    "Contrast with -DI: Ali geldi (I saw it) / Ali gelmiş (I heard, I see now)",
+    "Negative -mAmIş; questions: gelmiş mi?",
+    "After nouns: evdeymiş, hastaymış (-(y)mIş)",
+    "Stories and news: Bir varmış, bir yokmuş"
+   ]
+  },
+  {
+   "id": "tr:g:past-habits",
+   "level": "A2",
+   "title": "Was doing and used to: -(I)yordu and -ArdI",
+   "points": [
+    "-(I)yordu: an action in progress in the past (Ben gelirken yağmur yağıyordu)",
+    "Aorist + -DI: habits in the past (Çocukken her yaz köye giderdik)",
+    "Future and aorist with time words: gelecek hafta, her gün, sık sık",
+    "Frequency adverbs: genellikle, bazen, hiç, ara sıra",
+    "Contrast of the past tenses: geldi, geliyordu, gelirdi, gelmiş"
+   ]
+  },
+  {
+   "id": "tr:g:necessity",
+   "level": "A2",
+   "title": "Must and have to: -mAlI, zorunda, gerek, lazım",
+   "points": [
+    "-mAlI: gitmeliyim, gitmelisin; negative gitmemeliyim (must not)",
+    "-mAk zorunda: Çalışmak zorundayım",
+    "Infinitive with possessive + gerek/lazım: Gitmem lazım. Çalışman gerek",
+    "Advice: -sAn iyi olur; -mAlIsIn",
+    "Questions: Ne yapmalıyım?"
+   ]
+  },
+  {
+   "id": "tr:g:ability",
+   "level": "A2",
+   "title": "Can and may: -(y)Abil and -(y)AmA",
+   "points": [
+    "-(y)Abil + tense: yüzebilirim, gelebildim, okuyabileceğim",
+    "Negative -(y)AmA: gelemem, gelemiyorum, gelemedim",
+    "Ability, permission and possibility: Yağmur yağabilir",
+    "Questions: Yardım edebilir misiniz? Girebilir miyiz?",
+    "Contrast: bilmek (know how) — Yüzmeyi biliyorum"
+   ]
+  },
+  {
+   "id": "tr:g:conditional",
+   "level": "A2",
+   "title": "If and wishes: -sA",
+   "points": [
+    "-sA on a verb: gelsem, gelsen, gelse …; with the aorist for real conditions: gelirsen",
+    "eğer at the start, optional: Eğer zamanım olursa gelirim",
+    "After nouns: zengin olsam, evdeysen (-(y)sA)",
+    "Wishes with keşke: Keşke gelsen",
+    "-sA bile at A2: Yorgun olsam bile gelirim"
+   ]
+  },
+  {
+   "id": "tr:g:converbs",
+   "level": "A2",
+   "title": "Linking actions: -(y)Ip, -(y)ArAk, -mAdAn, -A -A",
+   "points": [
+    "-(y)Ip: and then (Kalkıp yıkandım)",
+    "-(y)ArAk: by, while (Koşarak geldi. Müzik dinleyerek çalışıyorum)",
+    "-mAdAn: without (Kahvaltı yapmadan çıktı)",
+    "-A -A: repeated action (koşa koşa, güle güle)",
+    "Doubled words: yavaş yavaş, güzel güzel, ev ev"
+   ]
+  },
+  {
+   "id": "tr:g:before-after-purpose",
+   "level": "A2",
+   "title": "Before, after and in order to: -mAdAn önce, -DIktAn sonra, -mAk için",
+   "points": [
+    "-mAdAn önce: Yatmadan önce kitap okurum",
+    "-DIktAn sonra: Yemek yedikten sonra yürüyüşe çıktık",
+    "-mAk için and -mAsI için: Türkçe öğrenmek için; Gelmesi için",
+    "-mAk üzere: in order to, about to",
+    "bu yüzden, bu sebeple: so, therefore"
+   ]
+  },
+  {
+   "id": "tr:g:participle-an",
+   "level": "A2",
+   "title": "The one who: the participle -(y)An",
+   "points": [
+    "-(y)An: gelen adam, Türkçe bilen öğrenci, kapıda bekleyen kadın",
+    "As a noun: gelenler, kazanan",
+    "With var/yok: Bilen var mı?",
+    "Negative -mAyAn: Türkçe bilmeyen turistler",
+    "Adjectives and adverbs: -cA (yavaşça, Türkçe), gibi and kadar (benim kadar, aslan gibi)"
+   ]
+  },
+  {
+   "id": "tr:g:pronouns-adverbs",
+   "level": "A2",
+   "title": "Pronouns and adverbs: herkes, hiç, kendi; gibi, kadar, göre",
+   "points": [
+    "Indefinite pronouns: herkes, hepsi, biri(si), bazıları, hiçbiri, hiç kimse, hiçbir şey",
+    "kendi: kendim, kendin, kendisi; kendi evim",
+    "Postpositions with case: -A göre, -A kadar, -DAn sonra, -DAn önce, ile gibi",
+    "Adverbs of degree: çok, biraz, oldukça, epey, hiç",
+    "kesinlikle, mutlaka, mesela, örneğin"
+   ]
+  },
+  {
+   "id": "tr:g:conjunctions-a2",
+   "level": "A2",
+   "title": "Both, neither, either: hem … hem, ne … ne, ya … ya, veya",
+   "points": [
+    "hem … hem (de): both … and",
+    "ne … ne (de): neither … nor, with a positive verb (Ne çay ne kahve içerim)",
+    "ya … ya (da), veya, yoksa: either … or, or",
+    "de/da: also, too; and the contrast with -DA",
+    "sadece … değil, aynı zamanda …; belki"
+   ]
+  },
+  {
+   "id": "tr:g:direct-speech",
+   "level": "A2",
+   "title": "Saying and asking: direct speech with diye",
+   "points": [
+    "Quoting: \"Geliyorum\" dedi",
+    "diye: \"Nerede?\" diye sordu; \"Evet\" diye cevap verdi",
+    "Verbs of preference with the accusative: -I beğenmek, -I tercih etmek, -I seçmek",
+    "Exclamations: Aman! Vay! Haydi! Eyvah!",
+    "Set phrases: Kolay gelsin, Geçmiş olsun, Afiyet olsun, Elinize sağlık"
+   ]
+  },
+  {
+   "id": "tr:g:compound-tenses",
+   "level": "B1",
+   "title": "Compound tenses: past, reported and conditional forms of tenses",
+   "points": [
+    "-(y)DI on tenses: geliyordum, gelmiştim (had come), gelecektim, gelirdim, gelmeliydim, gelebilirdim",
+    "-(y)mIş on tenses: geliyormuş, gelecekmiş, gelirmiş (hearsay)",
+    "-(y)sA on tenses: geliyorsa, gelecekse, gelmişse",
+    "Unreal conditions: gelseydim, gelmiş olsaydım",
+    "isim + ken and verb + -ken: çocukken, öğrenciyken, giderken"
+   ]
+  },
+  {
+   "id": "tr:g:participles-dik-acak",
+   "level": "B1",
+   "title": "Relative clauses: -DIk and -(y)AcAk with possessive",
+   "points": [
+    "-DIk + possessive: okuduğum kitap, oturduğumuz ev, tanıdığın kişi",
+    "-(y)AcAk + possessive: gideceğimiz yer, okuyacağın kitap",
+    "Subject relative -(y)An versus object relative -DIk: kitabı okuyan öğrenci / öğrencinin okuduğu kitap",
+    "-mIş olan: bitmiş olan iş",
+    "With case: oturduğum evde, gittiğimiz şehre"
+   ]
+  },
+  {
+   "id": "tr:g:noun-clauses",
+   "level": "B1",
+   "title": "Noun clauses: -mA, -DIk, -(y)AcAk with possessive and case",
+   "points": [
+    "-mA + possessive: gelmeni istiyorum, gitmesine izin verdi",
+    "-DIğI + possessive: geldiğini biliyorum, ne dediğini anlamadım",
+    "-(y)AcAğI: geleceğini söyledi",
+    "Verbal nouns -mA, -mAk, -Iş: okuma, okumak, okuyuş",
+    "Preferences: -mAktAnsa … -mAyI tercih ederim; -mAyI -mAyA tercih etmek"
+   ]
+  },
+  {
+   "id": "tr:g:reported-speech",
+   "level": "B1",
+   "title": "Reported speech",
+   "points": [
+    "Reporting statements: geldiğini söyledi, geleceğini söyledi",
+    "Reporting questions: gelip gelmeyeceğini sordu, nerede olduğunu sordu",
+    "Reporting requests: gelmesini istedi, beklememizi söyledi",
+    "demiş, diye: hearsay and quoting",
+    "Changes of person and time words in reported speech"
+   ]
+  },
+  {
+   "id": "tr:g:time-clauses",
+   "level": "B1",
+   "title": "When, while, until: -(y)IncA, -(y)ken, -DIğIndA, -DIkçA",
+   "points": [
+    "-(y)IncA and -DIğIndA: when (Eve gelince/geldiğimde ararım)",
+    "-(y)ken: while (Yemek yaparken müzik dinlerim)",
+    "-DIkçA: whenever, the more (Okudukça öğreniyorum)",
+    "-(y)IncAyA kadar, -(y)AnA kadar: until (Sen gelene kadar beklerim)",
+    "-DIğIndAn beri, -r … -mAz: since, as soon as (Gelir gelmez aradı)"
+   ]
+  },
+  {
+   "id": "tr:g:cause-concession",
+   "level": "B1",
+   "title": "Because and although: -DIğI için, -DAn dolayı, rağmen, -sA bile",
+   "points": [
+    "-DIğI için and -DIğIndAn: because (Yağmur yağdığı için çıkmadık)",
+    "-DAn dolayı, -In yüzünden, -In sayesinde",
+    "-(y)A rağmen and -mAsInA rağmen: in spite of; -A karşın",
+    "-sA bile, -sA da: even if",
+    "sanki, keşke, meğer: as if, if only, it turns out"
+   ]
+  },
+  {
+   "id": "tr:g:voice",
+   "level": "B1",
+   "title": "Passive, reflexive and reciprocal verbs",
+   "points": [
+    "Passive -Il / -In / -n: yapıldı, açılır, okunur, yenir",
+    "Impersonal passive: Burada sigara içilmez",
+    "Reflexive -In: yıkanmak, giyinmek, hazırlanmak",
+    "Reciprocal -(I)ş: görüşmek, buluşmak, tanışmak",
+    "Recognising the causative -DIr / -t: yaptırmak, düşürmek (for reading)"
+   ]
+  },
+  {
+   "id": "tr:g:connectors-b1",
+   "level": "B1",
+   "title": "Connecting ideas: ancak, ayrıca, hatta, yine de, diyelim ki",
+   "points": [
+    "Contrast: ama, fakat, ancak, yalnız, ne var ki, buna rağmen, yine de",
+    "Addition: ayrıca, hatta, bunun yanı sıra, üstelik",
+    "Examples and assumptions: örneğin, örnek olarak, diyelim ki, varsayalım ki",
+    "Postpositions: -A doğru, -A karşı, -DAn başka, -DAn itibaren, hariç",
+    "Discourse words: artık, yine, öncelikle, dolayısıyla"
+   ]
+  }
+ ]
+}

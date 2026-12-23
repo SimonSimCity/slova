@@ -1,7 +1,9 @@
 // Settings: one object in the kv table, mirrored in memory so every component reads it synchronously.
 
 import { useSyncExternalStore } from "react";
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import { db } from "./db.ts";
+import { COURSES } from "./content.ts";
 import type { CourseId, Level } from "./content.ts";
 
 export const MODES = ["choice", "flash", "listen", "type", "cloze", "forms"] as const;
@@ -36,10 +38,7 @@ export type Settings = {
 
 export const DEFAULTS: Settings = {
   course: "ru",
-  courses: {
-    ru: { level: "A1", newPerDay: 10, reviewsPerDay: 200 },
-    ro: { level: "A1", newPerDay: 10, reviewsPerDay: 200 },
-  },
+  courses: Object.fromEntries(Object.keys(LANGUAGES).map((id) => [id, { level: "A1", newPerDay: 10, reviewsPerDay: 200 }])) as Record<CourseId, CourseSettings>,
   dailyGoal: 20,
   retention: 0.9,
   direction: "both",
@@ -60,9 +59,11 @@ export async function initSettings() {
   current = {
     ...DEFAULTS,
     ...saved,
-    courses: { ru: { ...DEFAULTS.courses.ru, ...saved.courses?.ru }, ro: { ...DEFAULTS.courses.ro, ...saved.courses?.ro } },
+    courses: Object.fromEntries(Object.entries(DEFAULTS.courses).map(([id, d]) => [id, { ...d, ...saved.courses?.[id as CourseId] }])) as Record<CourseId, CourseSettings>,
     modes: { ...DEFAULTS.modes, ...saved.modes },
   };
+  // A saved course this build has no content for (yet): the first one it has.
+  if (!COURSES.some((c) => c.id === current.course)) current.course = COURSES[0]?.id ?? current.course;
   applyTheme();
 }
 

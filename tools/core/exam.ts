@@ -4,7 +4,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { COURSES, TESTS_GUIDE } from "../../content/courses.ts";
+import { TESTS_GUIDE } from "../../content/courses.ts";
+import { LANGUAGES } from "../../content/languages/index.ts";
 import {
   GrammarItem,
   levelTest,
@@ -31,21 +32,16 @@ export type TestSpec = { level: Level; section: TestSection };
 export const testId = (course: CourseId, level: Level) => `${course}:test:${level.toLowerCase()}`;
 export const specId = (course: CourseId, s: TestSpec) => `${testId(course, s.level)}:${s.section}`;
 
-const MODEL: Record<CourseId, string> = {
-  ru: "Subtests of the TRKI exams (elementary, basic, first level): vocabulary and grammar, reading, listening, writing, speaking.",
-  ro: "Skills tested by the Romanian language certificates (A1-B1): reading, listening, writing and speaking, plus a vocabulary and grammar part.",
-};
-
 // ---------- stores ----------
 
 export function loadTests(course: CourseId): TestsFile {
   const file = path.join(courseDir(course), "tests.json");
   if (fs.existsSync(file)) return readJson<TestsFile>(file);
-  return { schemaVersion: 1, course, model: MODEL[course], tests: [] };
+  return { schemaVersion: 1, course, model: LANGUAGES[course].official.testModel, tests: [] };
 }
 
 export function saveTests(course: CourseId, tests: TestsFile) {
-  tests.model = MODEL[course];
+  tests.model = LANGUAGES[course].official.testModel;
   tests.tests.sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
   writeJson(path.join(courseDir(course), "tests.json"), tests);
 }
@@ -75,7 +71,7 @@ const COUNTS = { grammar: [20, 20], reading: [5, 5], listening: [10, 10], writin
 const READING_WORDS: Record<Level, [number, number]> = { A1: [25, 70], A2: [55, 125], B1: [90, 200] };
 
 export const testsInstructions = (course: CourseId) =>
-  `${TESTS_GUIDE}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for tests, the rules on stress marks and spelling apply to every target-language word you write.\n\n${COURSES[course].styleGuide}`;
+  `${TESTS_GUIDE}\n\n## Language rules\n\nThese rules were written for the vocabulary cards; for tests, the rules on stress marks and spelling apply to every target-language word you write.\n\n${LANGUAGES[course].styleGuide}`;
 
 export function testsTask(course: CourseId, s: TestSpec) {
   const lessons = loadSyllabus(course).lessons;
@@ -84,7 +80,7 @@ export function testsTask(course: CourseId, s: TestSpec) {
   const before = lessons.filter((l) => LEVELS.indexOf(l.level) < max);
   const topics = [...new Set(loadTexts(course).texts.filter((t) => t.level === s.level).map((t) => t.titleEn))];
   const lines = [
-    `Write the "${s.section}" section of the ${s.level} test of the ${COURSES[course].name} course (${specId(course, s)}).`,
+    `Write the "${s.section}" section of the ${s.level} test of the ${LANGUAGES[course].name} course (${specId(course, s)}).`,
     ``,
     `Grammar lessons of ${s.level} (test these; ids for "lesson"):`,
     ...mine.map((l) => `- ${l.id}: ${l.title}: ${l.points.map((p) => p.split(":")[0].split(" (")[0]).join("; ")}`),
@@ -206,7 +202,9 @@ export function checkTest(course: CourseId, t: LevelTest) {
     count("writing", t.writing.length);
     count("speaking", t.speaking.length);
   }
-  for (const x of [...t.reading, ...t.writing, ...t.speaking]) if (course === "ru" && !/\p{Script=Cyrillic}/u.test(x.title)) errors.push({ id: x.id, msg: `title "${x.title}" is not in Russian` });
+  // In a script of its own, a title without its letters is English.
+  const language = LANGUAGES[course];
+  for (const x of [...t.reading, ...t.writing, ...t.speaking]) if (language.ownScript && !language.hasOwnLetters(x.title)) errors.push({ id: x.id, msg: `title "${x.title}" is not in ${language.name}` });
   for (const w of t.writing) {
     const n = wordsOf(w.sample).length;
     if (w.minWords >= w.maxWords) errors.push({ id: w.id, msg: `minWords ${w.minWords} >= maxWords ${w.maxWords}` });

@@ -12,9 +12,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
-import { COURSES } from "../content/courses.ts";
+import { LANGUAGES } from "../content/languages/index.ts";
 import type { CourseId, Draft, Pos } from "../content/schema.ts";
-import { allForms, canonical, ownForms, cleanRu, convertForms, glossesOf, ipaOf, key, mapPos, referredLemmas, usableSenses, validHeadword, type KEntry } from "./core/wiktionary.ts";
+import { allForms, canonical, ownForms, glossesOf, ipaOf, key, mapPos, referredLemmas, usableSenses, validHeadword, type KEntry } from "./core/wiktionary.ts";
+import { TOOLS } from "./languages/index.ts";
 import { coreWords } from "./core/words.ts";
 import { buildDir, coursesFromArgs, parseArgs, sourcesDir, wordId, writeJson } from "./lib.ts";
 
@@ -29,7 +30,7 @@ async function* lines(file: string) {
 }
 
 const plain = (s: string) => s.normalize("NFD").replace(/[́̀]/g, "").normalize("NFC");
-const lemmaWord = (course: CourseId, w: string) => (course === "ro" ? plain(w).replaceAll("ş", "ș").replaceAll("ţ", "ț") : plain(w));
+const lemmaWord = (course: CourseId, w: string) => LANGUAGES[course].spelling(plain(w));
 const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
 
 function readFrequency(course: CourseId, limit: number) {
@@ -45,6 +46,8 @@ function readFrequency(course: CourseId, limit: number) {
 }
 
 async function build(course: CourseId) {
+  const lang = LANGUAGES[course];
+  const tools = TOOLS[course];
   const kaikki = path.join(sourcesDir(), "kaikki", `${course}.jsonl`);
   const t0 = Date.now();
 
@@ -61,7 +64,7 @@ async function build(course: CourseId) {
   const spell = (form: string) => {
     const k = key(course, form);
     if (!dict.has(k)) dict.set(k, new Set());
-    dict.get(k)!.add(course === "ru" ? cleanRu(form.toLowerCase()) : form.toLowerCase().normalize("NFC"));
+    dict.get(k)!.add(tools.written(lang.lower(form)));
   };
   // Core words are taken even when Wiktionary marks all their senses unusable: some tags are wrong (nimic "nothing"
   // is tagged obsolete) and feminine job nouns are listed only as "female equivalent of" the masculine (colegă, șefă).
@@ -74,7 +77,7 @@ async function build(course: CourseId) {
     const e = JSON.parse(line) as KEntry;
     if (e.lang_code !== course) continue;
     const forms = allForms(course, e);
-    const head = course === "ru" ? (canonical(e) ?? e.word) : e.word;
+    const head = lang.stress ? (canonical(e) ?? e.word) : e.word;
     if (validHeadword(course, e.word) && !head.includes(" ")) spell(head);
     // Multi-word forms (Romanian "să rezolve", Russian "бу́ду чита́ть"): each word counts; table labels like "1st conjugation" do not.
     for (const f of forms) if (!/\d|conjugation|declension/.test(f.form)) for (const w of f.form.split(" ")) if (w) spell(w);
@@ -105,9 +108,8 @@ async function build(course: CourseId) {
     const next = new Map<string, number>();
     for (const c of cands) {
       // A form that is itself the lemma's headword (cine → cine, not the plural of cină) is the likelier reading.
-      // Not for Romanian verbs: their bare infinitive (adresa, masa, lista) is spelled like the definite form of a noun
-      // (adresa "the address"), and the noun is by far the more common reading.
-      const bonus = (l: string) => key(course, l.split("|")[0]) === c.form && !participles.has(c.form) && !(course === "ro" && l.endsWith("|verb"));
+      // Not for the parts of speech a language excludes (Romanian verbs, see tools/languages/ro.ts).
+      const bonus = (l: string) => key(course, l.split("|")[0]) === c.form && !participles.has(c.form) && !tools.noHeadwordBonus?.includes(l.split("|")[1] as Pos);
       const weights = c.lemmas.map((l) => (bonus(l) ? 10 : 1) * (round === 0 ? 1 : (score.get(l) ?? 0) + 1e-9));
       const sum = weights.reduce((a, b) => a + b, 0);
       c.lemmas.forEach((l, i) => next.set(l, (next.get(l) ?? 0) + (c.count * weights[i]) / sum));
@@ -145,21 +147,22 @@ async function build(course: CourseId) {
     if (!topSet.has(lk) || !sensesOf(e, lk).length) continue;
     const d = details.get(lk) ?? { glosses: [], stressed: null, ipa: null, forms: null };
     // The canonical form sometimes carries extras ("с (s)"); it must spell the lemma.
-    const written = course === "ru" ? cleanRu((canonical(e) ?? e.word).split(" (")[0]) : null;
-    const stressed = written === null ? null : plain(written) === lemmaWord(course, e.word) ? written : cleanRu(e.word);
+    const written = lang.stress ? tools.written((canonical(e) ?? e.word).split(" (")[0]) : null;
+    const stressed = written === null ? null : plain(written) === lemmaWord(course, e.word) ? written : tools.written(e.word);
     const glosses = usableSenses(e).length ? glossesOf(e) : sensesOf(e, lk).map((s) => s.glosses!.at(-1)!);
     // Homographs with different stress (за́мок / замо́к) get their stress in front of their senses.
-    const tag = course === "ru" && d.stressed && stressed !== d.stressed ? `(${stressed}) ` : "";
+    const tag = d.stressed && stressed !== d.stressed ? `(${stressed}) ` : "";
     d.glosses.push(...glosses.map((g) => tag + g));
     d.stressed ??= stressed;
     d.ipa ??= ipaOf(e);
-    d.forms ??= convertForms(course, pos, e, (w) => score.get(`${lemmaWord(course, w)}|verb`) ?? 0);
+    // `popularity` ranks candidate words (used to choose among several Russian aspect partners).
+    d.forms ??= pos === "noun" || pos === "verb" || pos === "adj" ? tools.convertForms(pos, e, (w) => score.get(`${lemmaWord(course, w)}|verb`) ?? 0) : { kind: "none" };
     details.set(lk, d);
   }
 
   // Tatoeba sentences that have an English translation.
   const tat = path.join(sourcesDir(), "tatoeba");
-  const code = COURSES[course].tatoeba;
+  const code = lang.tatoeba;
   const toEng = new Map<number, number>();
   for await (const line of lines(path.join(tat, `${code}-eng_links.tsv`))) {
     const [a, b] = line.split("\t").map(Number);

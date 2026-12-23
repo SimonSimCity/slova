@@ -1,4 +1,4 @@
-// Statistics: streak and learning days (both courses), then cards, accuracy, forecast and tests for the current course.
+// Statistics: streak and learning days (all courses), then cards, accuracy, forecast and tests for the current course.
 
 import { useLiveQuery } from "dexie-react-hooks";
 import { useCourse } from "../lib/course.tsx";

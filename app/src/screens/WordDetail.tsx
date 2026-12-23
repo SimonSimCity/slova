@@ -58,7 +58,7 @@ export default function WordDetail({ id }: { id?: string }) {
         }
       />
       <main className="page">
-        <WordMeta w={w}>
+        <WordMeta course={c} w={w}>
           <span>· rank {w.rank}</span>
           <span className="row" style={{ gap: 4 }}>
             · <span className={"status-dot " + st} /> {STATUS_LABEL[st]}

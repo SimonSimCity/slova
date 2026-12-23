@@ -1,14 +1,17 @@
 // Course content: loaded once per course from data/<course>.json (built by tools/build-app-data.ts) and indexed.
 
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import type { CourseId, GrammarLesson, Level, LevelTest, Pos, ReadingText, WordEntry, Forms } from "../../../content/schema.ts";
-import { fold } from "./text.ts";
+import { APP_LANGUAGES } from "./lang/index.ts";
+import { fold, particleRe } from "./text.ts";
 
 export type { CourseId, GrammarLesson, Level, LevelTest, Pos, ReadingText, WordEntry, Forms };
 export const LEVELS: Level[] = ["A1", "A2", "B1"];
-export const COURSES: { id: CourseId; name: string; native: string }[] = [
-  { id: "ru", name: "Russian", native: "Русский" },
-  { id: "ro", name: "Romanian", native: "Română" },
-];
+declare const __COURSES__: string[];
+/** The courses this build has content for (vite.config.ts), in LANGUAGES order. */
+export const COURSES: { id: CourseId; name: string; native: string }[] = Object.values(LANGUAGES)
+  .filter(({ id }) => __COURSES__.includes(id))
+  .map(({ id, name, native }) => ({ id, name, native }));
 
 export type CourseData = {
   course: CourseId;
@@ -48,23 +51,18 @@ export const POS_LABEL: Record<Pos, string> = {
 };
 
 /** The form a card shows: Russian with stress mark; Romanian nouns with article, verbs with "a". */
-export function display(w: WordEntry): string {
-  const f = w.forms;
-  if (w.stressed) return w.stressed;
-  if (f.kind === "ro-noun" && f.sgIndef) return f.sgIndef;
-  if (f.kind === "ro-verb") return f.infinitive;
-  return w.lemma;
-}
+export const display = (course: CourseId, w: WordEntry) => APP_LANGUAGES[course].display(w);
 
 /** Every string in a forms table (nested), without the article/particle words. */
-export function allForms(f: Forms): string[] {
+export function allForms(course: CourseId, f: Forms): string[] {
+  const particle = particleRe(LANGUAGES[course].particles?.forms);
   const out: string[] = [];
   const walk = (v: unknown, key: string) => {
     if (typeof v === "string") {
       if (["kind", "gender", "aspect", "group", "government"].includes(key)) return;
       out.push(v);
       // "o carte", "a face", "să facă": also the bare word.
-      const m = v.match(/^(un|o|niște|a|să)\s+(.+)$/);
+      const m = particle?.exec(v);
       if (m) out.push(m[2]);
     } else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, k);
   };
@@ -102,7 +100,7 @@ function index(d: CourseData): Course {
   const formsOf = new Map<string, Set<string>>();
   for (const w of d.words) {
     const set = new Set<string>();
-    for (const s of [w.lemma, w.stressed ?? "", ...allForms(w.forms)]) {
+    for (const s of [w.lemma, w.stressed ?? "", ...allForms(d.course, w.forms)]) {
       if (!s) continue;
       // Multi-word forms ("не было", "o carte") are indexed whole and, for single-word lookups, by their last word.
       const k = fold(d.course, s);

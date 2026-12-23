@@ -1,12 +1,12 @@
 // Text-to-speech with the device's voices (Web Speech API). A second voice reads speaker B in dialogues.
 
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import { getSettings } from "./settings.ts";
 import { getValue, setValue } from "./settings.ts";
 import { stripStress } from "./text.ts";
 import type { CourseId } from "./content.ts";
 
-const LANG: Record<CourseId, string> = { ru: "ru-RU", ro: "ro-RO" };
 const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
 
 let voices: SpeechSynthesisVoice[] = [];
@@ -31,7 +31,7 @@ if (synth) {
 }
 
 export function voicesFor(course: CourseId): SpeechSynthesisVoice[] {
-  const lang = LANG[course].slice(0, 2);
+  const lang = LANGUAGES[course].ttsLang.slice(0, 2);
   return voices
     .filter((v) => v.lang.replace("_", "-").toLowerCase().startsWith(lang))
     .sort((a, b) => Number(b.localService) - Number(a.localService));
@@ -66,7 +66,7 @@ export function speak(course: CourseId, text: string, opts: { rate?: number; spe
   if (!synth || !s.speech) return Promise.resolve();
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(stripStress(text));
-    u.lang = LANG[course];
+    u.lang = LANGUAGES[course].ttsLang;
     const v = pick(course, opts.speaker ?? "A");
     if (v) u.voice = v;
     u.rate = s.speechRate * (opts.rate ?? 1);

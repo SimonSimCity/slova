@@ -1,10 +1,16 @@
 // The app: a React PWA that works offline. Content comes from content/courses/* via tools/build-app-data.ts.
+import { existsSync, readFileSync } from "node:fs";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
+// Courses with content (written by npm run app:data); the app offers only these.
+const index = "app/public/data/index.json";
+const courses = existsSync(index) ? Object.keys(JSON.parse(readFileSync(index, "utf8"))) : [];
+
 export default defineConfig({
   root: "app",
+  define: { __COURSES__: JSON.stringify(courses) },
   base: "./",
   build: { outDir: "../dist", emptyOutDir: true },
   server: { host: true },

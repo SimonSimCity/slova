@@ -22,7 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { COURSES } from "../content/courses.ts";
+import { LANGUAGES } from "../content/languages/index.ts";
 import { COURSE_IDS, CourseId, Level, LEVELS, type Draft, type GrammarLesson, type LevelTest, type PlannedText, type ReadingText, type SyllabusLesson, type WordEntry, type WordsFile } from "../content/schema.ts";
 import { checkEntries, printIssues } from "./core/check.ts";
 import { checkTest, emptyTest, loadTests, pendingSections, saveTests, specId, testAnswerSchemas, testsInstructions, testsTask, toSection, type TestSpec } from "./core/exam.ts";
@@ -45,8 +45,8 @@ const JOBS = path.join(ROOT, "jobs");
 const rel = (p: string) => path.relative(ROOT, p);
 const jobDir = (course: CourseId) => path.join(JOBS, course);
 const doneDir = (course: CourseId) => path.join(jobDir(course), "done");
-const isJobFile = (f: string, kind?: Kind) => new RegExp(`^(ru|ro)-(${kind ?? "words|grammar|texts|tests"})-\\d+\\.json$`).test(f);
-const courseTotal = (course: CourseId) => Object.values(COURSES[course].levelTargets).reduce((a, b) => a + b, 0);
+const isJobFile = (f: string, kind?: Kind) => new RegExp(`^(${COURSE_IDS.join("|")})-(${kind ?? "words|grammar|texts|tests"})-\\d+\\.json$`).test(f);
+const courseTotal = (course: CourseId) => Object.values(LANGUAGES[course].levelTargets).reduce((a, b) => a + b, 0);
 
 function listJobs(course?: CourseId, kind?: Kind): { file: string; job: Job; ready: boolean }[] {
   return (course ? [course] : COURSE_IDS).flatMap((c) => {
@@ -65,7 +65,7 @@ function listJobs(course?: CourseId, kind?: Kind): { file: string; job: Job; rea
 
 function nextNumber(course: CourseId, kind: Kind = "words") {
   const all = [jobDir(course), doneDir(course)].flatMap((d) => (fs.existsSync(d) ? fs.readdirSync(d) : []));
-  const nums = all.map((f) => f.match(new RegExp(`^(?:ru|ro)-${kind}-(\\d+)\\.json$`))?.[1]).filter(Boolean).map(Number);
+  const nums = all.map((f) => f.match(new RegExp(`^(?:${COURSE_IDS.join("|")})-${kind}-(\\d+)\\.json$`))?.[1]).filter(Boolean).map(Number);
   return nums.length ? Math.max(...nums) + 1 : 1;
 }
 
@@ -431,12 +431,12 @@ function ingest(course: CourseId) {
 function progress() {
   for (const course of COURSE_IDS) {
     const { entries, dropped } = loadWords(course);
-    const targets = COURSES[course].levelTargets;
+    const targets = LANGUAGES[course].levelTargets;
     const perLevel = LEVELS.map((l) => `${l} ${entries.filter((e) => e.level === l).length}/${targets[l]}`).join(", ");
     const jobs = listJobs(course);
     const lessons = loadGrammar(course).lessons.length;
     console.log(
-      `${COURSES[course].name}: words ${entries.length}/${courseTotal(course)} (${perLevel}), ${dropped.length} lemmas dropped; ` +
+      `${LANGUAGES[course].name}: words ${entries.length}/${courseTotal(course)} (${perLevel}), ${dropped.length} lemmas dropped; ` +
         `grammar lessons ${lessons}/${loadSyllabus(course).lessons.length}; texts ${loadTexts(course).texts.length}/${loadPlan(course).texts.length}; ` +
         `test sections ${LEVELS.length * 4 - pendingSections(course).length}/${LEVELS.length * 4}; jobs pending ${jobs.filter((j) => !j.ready).length}, ready ${jobs.filter((j) => j.ready).length}`,
     );

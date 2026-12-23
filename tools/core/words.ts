@@ -4,8 +4,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { COURSES, SHARED_GUIDE, SOURCES } from "../../content/courses.ts";
+import { SHARED_GUIDE, SOURCES } from "../../content/courses.ts";
+import { LANGUAGES } from "../../content/languages/index.ts";
 import { formsSchemaFor, Level, Pos, Tag, TAGS, type CourseId, type Draft, type Example, type WordEntry, type WordsFile } from "../../content/schema.ts";
+import { TOOLS } from "../languages/index.ts";
 import { buildDir, courseDir, readJson, writeJson } from "../lib.ts";
 import { normalizeText, stripStress } from "../text.ts";
 import type { Issue } from "./check.ts";
@@ -28,7 +30,7 @@ function answerEntry(course: CourseId) {
         simple: z.string(),
         ipa: z.string().nullable().describe("Only when the task says Wiktionary has no IPA; else null"),
       }),
-      government: z.string().nullable().describe(course === "ru" ? "Russian verbs: case pattern with stress marks; else null" : "Always null"),
+      government: z.string().nullable().describe(TOOLS[course].government ?? "Always null"),
       forms: formsSchemaFor(course).nullable().describe("Only when the task says the lemma has no inflection table, or the given table belongs to a different homograph; else null"),
       examples: z.array(
         z.object({
@@ -49,7 +51,7 @@ type Answer = z.infer<ReturnType<typeof answerEntry>>;
 
 export function wordsInstructions(course: CourseId) {
   const tags = Object.entries(TAGS).map(([id, label]) => `${id} (${label})`).join(", ");
-  return `${SHARED_GUIDE}\n\nAllowed tags: ${tags}\n\n${COURSES[course].styleGuide}`;
+  return `${SHARED_GUIDE}\n\nAllowed tags: ${tags}\n\n${LANGUAGES[course].styleGuide}`;
 }
 
 /**
@@ -73,7 +75,7 @@ export function coreWords(course: CourseId): Map<string, Level | null> {
 }
 
 export function suggestedLevel(course: CourseId, rank: number): Level {
-  const t = COURSES[course].levelTargets;
+  const t = LANGUAGES[course].levelTargets;
   if (rank <= t.A1) return "A1";
   if (rank <= t.A1 + t.A2) return "A2";
   return "B1";
@@ -97,9 +99,9 @@ export function wordsTask(course: CourseId, drafts: Draft[], existing: { lemma: 
     const lines = [
       `### ${i + 1}. lemma "${d.lemma}", pos ${d.pos}, rank ${d.rank}, suggested level ${isCore ? (core.get(d.id) ?? "A1 or A2, by how basic it is") : suggestedLevel(course, d.rank)}`,
       isCore
-        ? `Core word from the official ${course === "ru" ? "TRKI" : "Descrierea minimală"} lists: subtitles under-count it, so ignore the rank. Keep it unless it is the same word as an existing card.`
+        ? `Core word from the official ${LANGUAGES[course].official.coreLists} lists: subtitles under-count it, so ignore the rank. Keep it unless it is the same word as an existing card.`
         : null,
-      course === "ru" ? `Stressed: ${d.stressed}` : null,
+      LANGUAGES[course].stress ? `Stressed: ${d.stressed}` : null,
       d.ipa ? `IPA (Wiktionary): ${d.ipa}` : `IPA: none in Wiktionary; write pronunciation.ipa yourself`,
       `Wiktionary senses: ${d.glosses.join(" | ") || "(none)"}`,
       d.forms
@@ -139,7 +141,7 @@ export function toEntries(course: CourseId, drafts: Draft[], answers: Answer[]) 
     let forms = a.forms ?? d.forms;
     if (!forms) return err(`no inflection table in Wiktionary: write "forms"`);
     if (d.forms && a.forms && a.forms.kind !== d.forms.kind) err(`"forms" is a ${a.forms.kind} table, but the lemma's table is ${d.forms.kind}`);
-    if (forms.kind === "ru-verb") forms = { ...forms, government: a.government };
+    if ("government" in forms) forms = { ...forms, government: a.government };
     else if (a.government) err(`"government" is only for Russian verbs; set it to null`);
 
     const ipa = d.ipa ?? a.pronunciation.ipa;
@@ -157,7 +159,7 @@ export function toEntries(course: CourseId, drafts: Draft[], answers: Answer[]) 
       id: d.id,
       rank: d.rank,
       lemma: d.lemma,
-      stressed: course === "ru" ? d.stressed : null,
+      stressed: LANGUAGES[course].stress ? d.stressed : null,
       pos: d.pos,
       level: a.level,
       translations: a.translations,

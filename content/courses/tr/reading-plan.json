@@ -1,0 +1,395 @@
+{
+ "source": "Themes and communicative functions per level (A1-B1, pp. 41-83 and the theme syllabi) of Türkçenin Yabancı Dil Olarak Öğretimi Programı, Türkiye Maarif Vakfı with MEB, 2020; text types modelled on the reading tasks of MEB's Türkçe Dil Yeterlikleri Sınavı (TDYS).",
+ "texts": [
+  {
+   "id": "tr:t:a1-meeting",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "people",
+   "title": "Getting to know each other",
+   "brief": "Two people meet on the first day of a Turkish course in Istanbul: names, where they are from, what they do, where they live.",
+   "grammar": [
+    "tr:g:to-be",
+    "tr:g:demonstratives-questions",
+    "tr:g:locative-var-yok"
+   ]
+  },
+  {
+   "id": "tr:t:a1-family",
+   "level": "A1",
+   "kind": "story",
+   "topic": "family",
+   "title": "My family",
+   "brief": "A young man from Izmir describes his family: parents, a sister, grandparents, their jobs and where they live.",
+   "grammar": [
+    "tr:g:possessive",
+    "tr:g:genitive-compounds",
+    "tr:g:to-be"
+   ]
+  },
+  {
+   "id": "tr:t:a1-tea",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "food",
+   "title": "At the tea garden",
+   "brief": "Two friends order tea, simit and a toast in a tea garden by the sea and pay the waiter.",
+   "grammar": [
+    "tr:g:imperative-optative",
+    "tr:g:numbers-time",
+    "tr:g:aorist"
+   ]
+  },
+  {
+   "id": "tr:t:a1-bazaar",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "shopping",
+   "title": "At the bazaar",
+   "brief": "A customer buys tomatoes, cucumbers and cheese at the weekly neighbourhood market: prices, kilos, which ones.",
+   "grammar": [
+    "tr:g:numbers-time",
+    "tr:g:accusative",
+    "tr:g:demonstratives-questions"
+   ]
+  },
+  {
+   "id": "tr:t:a1-fridge",
+   "level": "A1",
+   "kind": "message",
+   "topic": "home",
+   "title": "On the fridge",
+   "brief": "A note from a flatmate: what is in the fridge, what to buy, when she will be home.",
+   "grammar": [
+    "tr:g:locative-var-yok",
+    "tr:g:imperative-optative",
+    "tr:g:future"
+   ]
+  },
+  {
+   "id": "tr:t:a1-day",
+   "level": "A1",
+   "kind": "story",
+   "topic": "everyday",
+   "title": "An ordinary day",
+   "brief": "A teacher in Ankara describes her weekday: getting up, the dolmuş to work, lunch, evenings.",
+   "grammar": [
+    "tr:g:present-continuous",
+    "tr:g:aorist",
+    "tr:g:numbers-time"
+   ]
+  },
+  {
+   "id": "tr:t:a1-way",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "city",
+   "title": "Asking the way",
+   "brief": "A tourist asks how to get from the hotel to the museum and the tram stop.",
+   "grammar": [
+    "tr:g:dative-ablative",
+    "tr:g:imperative-optative",
+    "tr:g:locative-var-yok"
+   ]
+  },
+  {
+   "id": "tr:t:a1-weekend",
+   "level": "A1",
+   "kind": "message",
+   "topic": "leisure",
+   "title": "My weekend",
+   "brief": "A message to a friend about last weekend: a walk on the Bosphorus, a film, dinner with the family.",
+   "grammar": [
+    "tr:g:past-di",
+    "tr:g:wants-likes",
+    "tr:g:comparison-linking"
+   ]
+  },
+  {
+   "id": "tr:t:a1-museum",
+   "level": "A1",
+   "kind": "notice",
+   "topic": "culture",
+   "title": "Museum opening hours",
+   "brief": "A museum notice: opening days and hours, ticket prices, free entry for children, no photos.",
+   "grammar": [
+    "tr:g:numbers-time",
+    "tr:g:aorist",
+    "tr:g:comparison-linking"
+   ]
+  },
+  {
+   "id": "tr:t:a1-flat",
+   "level": "A1",
+   "kind": "story",
+   "topic": "home",
+   "title": "My flat",
+   "brief": "A student describes her new flat: rooms, furniture, the neighbourhood, what she likes about it.",
+   "grammar": [
+    "tr:g:locative-var-yok",
+    "tr:g:possessive",
+    "tr:g:comparison-linking"
+   ]
+  },
+  {
+   "id": "tr:t:a2-doctor",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "body",
+   "title": "At the doctor's",
+   "brief": "A patient tells a doctor at the family health centre about a sore throat and fever; advice and a prescription.",
+   "grammar": [
+    "tr:g:necessity",
+    "tr:g:past-di",
+    "tr:g:ability"
+   ]
+  },
+  {
+   "id": "tr:t:a2-cappadocia",
+   "level": "A2",
+   "kind": "email",
+   "topic": "travel",
+   "title": "A trip to Cappadocia",
+   "brief": "An email to a friend about a weekend in Cappadocia: the bus journey, the balloons, the cave hotel.",
+   "grammar": [
+    "tr:g:past-habits",
+    "tr:g:reported-past",
+    "tr:g:converbs"
+   ]
+  },
+  {
+   "id": "tr:t:a2-bayram",
+   "level": "A2",
+   "kind": "story",
+   "topic": "culture",
+   "title": "The holiday at Grandma's",
+   "brief": "A woman remembers the Bayram holidays of her childhood: visiting relatives, sweets, kissing hands, new clothes.",
+   "grammar": [
+    "tr:g:past-habits",
+    "tr:g:before-after-purpose",
+    "tr:g:direct-speech"
+   ]
+  },
+  {
+   "id": "tr:t:a2-neighbour",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "people",
+   "title": "The new neighbour",
+   "brief": "Two neighbours meet on the stairs; one brings food to welcome the newcomer and explains the building's rules.",
+   "grammar": [
+    "tr:g:participle-an",
+    "tr:g:ability",
+    "tr:g:conditional"
+   ]
+  },
+  {
+   "id": "tr:t:a2-recipe",
+   "level": "A2",
+   "kind": "notice",
+   "topic": "food",
+   "title": "Menemen",
+   "brief": "A recipe for menemen: ingredients and steps.",
+   "grammar": [
+    "tr:g:imperative-optative",
+    "tr:g:converbs",
+    "tr:g:before-after-purpose"
+   ]
+  },
+  {
+   "id": "tr:t:a2-job-ad",
+   "level": "A2",
+   "kind": "notice",
+   "topic": "work",
+   "title": "Waiter wanted",
+   "brief": "A café's job advertisement: tasks, hours, what applicants must be able to do, how to apply.",
+   "grammar": [
+    "tr:g:necessity",
+    "tr:g:participle-an",
+    "tr:g:ability"
+   ]
+  },
+  {
+   "id": "tr:t:a2-weather",
+   "level": "A2",
+   "kind": "article",
+   "topic": "nature",
+   "title": "The weather this week",
+   "brief": "A short weather report for Istanbul, Ankara and Antalya with advice for the weekend.",
+   "grammar": [
+    "tr:g:future",
+    "tr:g:conditional",
+    "tr:g:reported-past"
+   ]
+  },
+  {
+   "id": "tr:t:a2-hotel",
+   "level": "A2",
+   "kind": "email",
+   "topic": "travel",
+   "title": "A room by the sea",
+   "brief": "An email to a small hotel in Kaş: asking about a room, prices, breakfast and transfer from the airport.",
+   "grammar": [
+    "tr:g:ability",
+    "tr:g:conditional",
+    "tr:g:pronouns-adverbs"
+   ]
+  },
+  {
+   "id": "tr:t:a2-football",
+   "level": "A2",
+   "kind": "story",
+   "topic": "leisure",
+   "title": "The derby",
+   "brief": "A fan describes going to a football derby with his father: the crowd, the match, how it ended.",
+   "grammar": [
+    "tr:g:past-di",
+    "tr:g:converbs",
+    "tr:g:conjunctions-a2"
+   ]
+  },
+  {
+   "id": "tr:t:a2-online",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "shopping",
+   "title": "A shoe that doesn't fit",
+   "brief": "A customer calls an online shop because the shoes are too small; returning and exchanging.",
+   "grammar": [
+    "tr:g:necessity",
+    "tr:g:before-after-purpose",
+    "tr:g:direct-speech"
+   ]
+  },
+  {
+   "id": "tr:t:b1-residence",
+   "level": "B1",
+   "kind": "article",
+   "topic": "officialdom",
+   "title": "Applying for a residence permit",
+   "brief": "How foreigners apply for a residence permit: the online appointment, documents, health insurance, waiting time.",
+   "grammar": [
+    "tr:g:voice",
+    "tr:g:necessity",
+    "tr:g:time-clauses"
+   ]
+  },
+  {
+   "id": "tr:t:b1-interview",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "work",
+   "title": "The job interview",
+   "brief": "A job interview at a tourism company: experience, languages, why the candidate wants the job.",
+   "grammar": [
+    "tr:g:noun-clauses",
+    "tr:g:participles-dik-acak",
+    "tr:g:compound-tenses"
+   ]
+  },
+  {
+   "id": "tr:t:b1-complaint",
+   "level": "B1",
+   "kind": "email",
+   "topic": "shopping",
+   "title": "A complaint",
+   "brief": "A customer writes to a furniture shop: the sofa came late and damaged; what they expect.",
+   "grammar": [
+    "tr:g:cause-concession",
+    "tr:g:reported-speech",
+    "tr:g:compound-tenses"
+   ]
+  },
+  {
+   "id": "tr:t:b1-tea-culture",
+   "level": "B1",
+   "kind": "article",
+   "topic": "culture",
+   "title": "Tea in Turkey",
+   "brief": "A short article on Turkish tea culture: the Black Sea tea gardens, the tulip glass, tea at work and with guests.",
+   "grammar": [
+    "tr:g:voice",
+    "tr:g:participles-dik-acak",
+    "tr:g:connectors-b1"
+   ]
+  },
+  {
+   "id": "tr:t:b1-ferry",
+   "level": "B1",
+   "kind": "story",
+   "topic": "travel",
+   "title": "On the ferry",
+   "brief": "A commuter describes crossing from Kadıköy to Eminönü every morning: the seagulls, tea, the people, the view.",
+   "grammar": [
+    "tr:g:time-clauses",
+    "tr:g:participles-dik-acak",
+    "tr:g:compound-tenses"
+   ]
+  },
+  {
+   "id": "tr:t:b1-film",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "leisure",
+   "title": "After the film",
+   "brief": "Two friends discuss a Turkish film they have just seen: the story, the actors, whether they would recommend it.",
+   "grammar": [
+    "tr:g:reported-speech",
+    "tr:g:noun-clauses",
+    "tr:g:cause-concession"
+   ]
+  },
+  {
+   "id": "tr:t:b1-sleep",
+   "level": "B1",
+   "kind": "article",
+   "topic": "body",
+   "title": "Sleep and health",
+   "brief": "A health article on why adults sleep too little and what helps.",
+   "grammar": [
+    "tr:g:cause-concession",
+    "tr:g:noun-clauses",
+    "tr:g:connectors-b1"
+   ]
+  },
+  {
+   "id": "tr:t:b1-erasmus",
+   "level": "B1",
+   "kind": "story",
+   "topic": "education",
+   "title": "A semester in Ankara",
+   "brief": "An Erasmus student looks back on a semester at a Turkish university: dormitory, classes, friends, difficulties.",
+   "grammar": [
+    "tr:g:compound-tenses",
+    "tr:g:time-clauses",
+    "tr:g:participles-dik-acak"
+   ]
+  },
+  {
+   "id": "tr:t:b1-beach",
+   "level": "B1",
+   "kind": "article",
+   "topic": "nature",
+   "title": "Clean beaches",
+   "brief": "A news article on a volunteer campaign to clean beaches on the Aegean coast and its results.",
+   "grammar": [
+    "tr:g:voice",
+    "tr:g:reported-speech",
+    "tr:g:connectors-b1"
+   ]
+  },
+  {
+   "id": "tr:t:b1-memory",
+   "level": "B1",
+   "kind": "story",
+   "topic": "feelings",
+   "title": "The old photograph",
+   "brief": "A man finds an old photograph of his grandfather and learns his story from his aunt.",
+   "grammar": [
+    "tr:g:reported-speech",
+    "tr:g:compound-tenses",
+    "tr:g:cause-concession"
+   ]
+  }
+ ]
+}

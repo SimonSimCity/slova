@@ -48,7 +48,7 @@ export default function Words() {
     () =>
       course.words.map((w) => ({
         w,
-        head: fold(c, display(w)),
+        head: fold(c, display(c, w)),
         lemma: fold(c, w.lemma),
         forms: [...(course.formsOf.get(w.id) ?? [])],
         tr: w.translations.map((t) => t.toLowerCase()),
@@ -167,7 +167,7 @@ export default function Words() {
                   <LevelBadge level={w.level} />
                   <span className="main">
                     <span className="w" lang={c}>
-                      {display(w)}
+                      {display(c, w)}
                     </span>
                     <div className="sub">{w.translations.slice(0, 3).join("; ")}</div>
                   </span>

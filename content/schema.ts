@@ -8,9 +8,12 @@ export const LEVELS = ["A1", "A2", "B1"] as const;
 export const Level = z.enum(LEVELS);
 export type Level = z.infer<typeof Level>;
 
-export const COURSE_IDS = ["ru", "ro"] as const;
+export const COURSE_IDS = ["ru", "ro", "tr"] as const;
 export const CourseId = z.enum(COURSE_IDS);
 export type CourseId = z.infer<typeof CourseId>;
+
+/** Ids of lessons, texts and tests: "<course>:<rest>". */
+const idPattern = (rest: string) => new RegExp(`^(${COURSE_IDS.join("|")}):${rest}$`);
 
 /** Topic tags shared by all courses; keys are stable ids, values are the labels shown in the app. */
 export const TAGS = {
@@ -130,12 +133,40 @@ export const RoVerbForms = z.object({
 
 export const RoAdjForms = z.object({ kind: z.literal("ro-adj"), mSg: z.string(), fSg: z.string(), mPl: z.string(), fPl: z.string() });
 
+// ---------- Turkish word forms ----------
+// No gender, no articles. Suffix vowels follow vowel harmony and some stems change before a vowel (kitap → kitabı,
+// ağız → ağzı), so the tables show the forms learners cannot work out from the lemma alone.
+
+const TrCases = z.object({ nom: z.string(), acc: z.string(), dat: z.string(), loc: z.string(), abl: z.string(), gen: z.string() });
+
+export const TrNounForms = z.object({
+  kind: z.literal("tr-noun"),
+  singular: TrCases.describe("acc is the definite accusative (kitabı)"),
+  plural: TrCases.nullable(),
+  possessive: PersonForms.nullable().describe("One thing possessed: kitabım, kitabın, kitabı, kitabımız, kitabınız, kitapları"),
+});
+
+export const TrVerbForms = z.object({
+  kind: z.literal("tr-verb"),
+  government: z.string().nullable().describe("Case of the object, e.g. '-i (accusative)', '-e (dative)', '-den (ablative)'; null if none"),
+  present: PersonForms.describe("Present continuous: geliyorum, geliyorsun …"),
+  past: PersonForms.describe("Past (-di): geldim, geldin …"),
+  future: PersonForms.describe("Future: geleceğim, geleceksin …"),
+  aorist: z.object({ positive: z.string(), negative: z.string() }).describe("Aorist (simple present), 3rd person singular: gelir, gelmez"),
+  negative: z.object({ present: z.string(), past: z.string() }).describe("3rd person singular: gelmiyor, gelmedi"),
+  imperative: z.object({ sg: z.string(), pl: z.string() }),
+});
+
 const NoForms = z.object({ kind: z.literal("none") });
 
 export const RuForms = z.discriminatedUnion("kind", [RuNounForms, RuVerbForms, RuAdjForms, NoForms]);
 export const RoForms = z.discriminatedUnion("kind", [RoNounForms, RoVerbForms, RoAdjForms, NoForms]);
-export type Forms = z.infer<typeof RuForms> | z.infer<typeof RoForms>;
-export const formsSchemaFor = (course: CourseId) => (course === "ru" ? RuForms : RoForms);
+export const TrForms = z.discriminatedUnion("kind", [TrNounForms, TrVerbForms, NoForms]);
+
+/** Each course's forms tables; kinds are prefixed with the course id ("ru-noun"). */
+const FORMS = { ru: RuForms, ro: RoForms, tr: TrForms } satisfies Record<CourseId, z.ZodTypeAny>;
+export type Forms = z.infer<(typeof FORMS)[CourseId]>;
+export const formsSchemaFor = (course: CourseId) => FORMS[course];
 
 // ---------- Word entry (what the app reads) ----------
 
@@ -144,7 +175,7 @@ function wordEntry<F extends z.ZodTypeAny>(forms: F) {
     id: z.string(),
     rank: z.number().describe("Frequency rank in the course's lemma list"),
     lemma: z.string().describe("Dictionary form (Russian: without stress marks)"),
-    stressed: z.string().nullable().describe("Russian only: lemma with stress mark; null for Romanian"),
+    stressed: z.string().nullable().describe("Russian only: lemma with stress mark; null for other languages"),
     pos: Pos,
     level: Level,
     translations: z.array(z.string()).describe("1-4 English translations, most common first"),
@@ -158,10 +189,9 @@ function wordEntry<F extends z.ZodTypeAny>(forms: F) {
   });
 }
 
-export const RuWordEntry = wordEntry(RuForms);
-export const RoWordEntry = wordEntry(RoForms);
-export type WordEntry = z.infer<typeof RuWordEntry> | z.infer<typeof RoWordEntry>;
-export const entrySchemaFor = (course: CourseId) => (course === "ru" ? RuWordEntry : RoWordEntry);
+const ENTRIES = { ru: wordEntry(RuForms), ro: wordEntry(RoForms), tr: wordEntry(TrForms) } satisfies Record<CourseId, z.ZodTypeAny>;
+export type WordEntry = z.infer<(typeof ENTRIES)[CourseId]>;
+export const entrySchemaFor = (course: CourseId) => ENTRIES[course];
 
 export type WordsFile = {
   schemaVersion: 2;
@@ -256,7 +286,7 @@ export const FormDrill = z.object({
 
 export function grammarLesson(course: CourseId) {
   return z.object({
-    id: z.string().regex(/^(ru|ro):g:[a-z0-9-]+$/),
+    id: z.string().regex(idPattern("g:[a-z0-9-]+")),
     course: z.literal(course),
     level: Level,
     order: z.number().int().describe("Position in the course's syllabus"),
@@ -308,7 +338,7 @@ export const TextQuestion = z.object({
 
 export function readingText(course: CourseId) {
   return z.object({
-    id: z.string().regex(/^(ru|ro):t:[a-z0-9-]+$/),
+    id: z.string().regex(idPattern("t:[a-z0-9-]+")),
     course: z.literal(course),
     level: Level,
     order: z.number().int().describe("Position in the reading plan"),
@@ -402,7 +432,7 @@ export type TestSection = (typeof TEST_SECTIONS)[number];
 
 export function levelTest(course: CourseId) {
   return z.object({
-    id: z.string().regex(/^(ru|ro):test:(a1|a2|b1)$/),
+    id: z.string().regex(idPattern("test:(a1|a2|b1)")),
     course: z.literal(course),
     level: Level,
     grammar: z.array(GrammarItem),

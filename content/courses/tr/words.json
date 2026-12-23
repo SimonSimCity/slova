@@ -1,0 +1,1683 @@
+{
+ "schemaVersion": 2,
+ "course": "tr",
+ "datasetVersion": "0.2.0",
+ "sources": [
+  "Word frequency: hermitdave/FrequencyWords, OpenSubtitles 2018 (CC BY-SA 4.0)",
+  "Inflection, stress, IPA, senses: English Wiktionary via kaikki.org/wiktextract (CC BY-SA 4.0)",
+  "Example sentences marked tatoeba:<id>: Tatoeba, tatoeba.org (CC BY 2.0 FR)"
+ ],
+ "tags": {
+  "grammar": "Grammar words",
+  "questions": "Question words",
+  "everyday": "Everyday life",
+  "politeness": "Politeness and set phrases",
+  "time": "Time and calendar",
+  "quantities": "Quantities and numbers",
+  "place": "Place and direction",
+  "people": "People",
+  "family": "Family and relationships",
+  "body": "Body and health",
+  "food": "Food and drink",
+  "home": "Home and household",
+  "clothing": "Clothing",
+  "shopping": "Shopping and money",
+  "work": "Work and jobs",
+  "education": "School and learning",
+  "language": "Language",
+  "communication": "Communication and media",
+  "leisure": "Leisure and hobbies",
+  "travel": "Travel and transport",
+  "city": "Town and places",
+  "nature": "Nature and weather",
+  "animals": "Animals",
+  "colors": "Colours and shapes",
+  "qualities": "Qualities",
+  "feelings": "Feelings",
+  "thinking": "Thinking and opinions",
+  "actions": "Doing and acting",
+  "movement": "Movement",
+  "society": "Society and politics",
+  "officialdom": "Authorities and paperwork",
+  "culture": "Culture and traditions",
+  "technology": "Technology"
+ },
+ "entries": [
+  {
+   "id": "tr:bu:pron",
+   "rank": 1,
+   "lemma": "bu",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "this",
+    "this one"
+   ],
+   "explanation": "Bu points to something near the speaker: as a determiner before a noun (bu kitap 'this book') or on its own as a pronoun (Bu ne? 'What is this?'). With case endings it adds an n: bunu, buna, bunda, bundan, bunun; the plural is bunlar 'these'.",
+   "confusions": "Turkish has three demonstratives: bu 'this' (near me), şu 'this/that' (near you, or something you point at) and o 'that' (farther away, also 'he/she/it').",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "boo",
+    "ipa": "bu"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bu benim çantam.",
+     "en": "This is my bag.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Bu kitabı çok ilginç buldum.",
+     "en": "I found this book very interesting.",
+     "level": "A2",
+     "source": "tatoeba:487383"
+    },
+    {
+     "text": "Lütfen cevabı bu kâğıt parçasına yazınız.",
+     "en": "Please write the answer on this piece of paper.",
+     "level": "B1",
+     "source": "tatoeba:690936"
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:olmak:verb",
+   "rank": 2,
+   "lemma": "olmak",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to become",
+    "to be",
+    "to happen"
+   ],
+   "explanation": "Olmak means 'to become' and supplies the forms that 'to be' lacks: the infinitive, the future (Doktor olacak 'She will be a doctor') and the imperative (Sakin ol! 'Be calm!'). It also means 'to happen' (Ne oldu? 'What happened?') and, with a possessive, 'to have' (Bir çocuğu oldu 'She had a child'). The aorist is irregular: olur, which on its own means 'OK, fine'.",
+   "confusions": "In the present tense 'to be' is a suffix, not olmak: Öğretmenim 'I am a teacher', while öğretmen oluyorum means 'I am becoming a teacher'.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ol-MAK",
+    "ipa": "oɫˈmak"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": null,
+    "present": {
+     "sg1": "oluyorum",
+     "sg2": "oluyorsun",
+     "sg3": "oluyor",
+     "pl1": "oluyoruz",
+     "pl2": "oluyorsunuz",
+     "pl3": "oluyorlar"
+    },
+    "past": {
+     "sg1": "oldum",
+     "sg2": "oldun",
+     "sg3": "oldu",
+     "pl1": "olduk",
+     "pl2": "oldunuz",
+     "pl3": "oldular"
+    },
+    "future": {
+     "sg1": "olacağım",
+     "sg2": "olacaksın",
+     "sg3": "olacak",
+     "pl1": "olacağız",
+     "pl2": "olacaksınız",
+     "pl3": "olacaklar"
+    },
+    "aorist": {
+     "positive": "olur",
+     "negative": "olmaz"
+    },
+    "negative": {
+     "present": "olmuyor",
+     "past": "olmadı"
+    },
+    "imperative": {
+     "sg": "ol",
+     "pl": "olun"
+    }
+   },
+   "examples": [
+    {
+     "text": "Ben doktor olmak istiyorum.",
+     "en": "I want to become a doctor.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Yarın hava güzel olacak.",
+     "en": "The weather will be nice tomorrow.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Yeterli param olsaydı o hoş arabayı alırdım.",
+     "en": "If I had enough money, I would buy that nice car.",
+     "level": "B1",
+     "source": "tatoeba:856947"
+    }
+   ],
+   "tags": [
+    "grammar",
+    "actions"
+   ]
+  },
+  {
+   "id": "tr:o:pron",
+   "rank": 3,
+   "lemma": "o",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "he",
+    "she",
+    "it",
+    "that"
+   ],
+   "explanation": "O means 'he', 'she' and 'it': Turkish makes no gender distinction. Before a noun it is the determiner 'that' (o ev 'that house'). With case endings it adds an n (onu, ona, onda, ondan, onun) and the plural is onlar 'they'; as a subject it is usually left out, because the verb ending already shows the person.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "oh",
+    "ipa": "o"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "O, piyanoyu öğreniyor.",
+     "en": "She is learning the piano.",
+     "level": "A1",
+     "source": "tatoeba:612084"
+    },
+    {
+     "text": "O bana bu sözlüğü tavsiye etti.",
+     "en": "He recommended this dictionary to me.",
+     "level": "A2",
+     "source": "tatoeba:613327"
+    },
+    {
+     "text": "O gün çok yorgundum, çünkü bütün gün çalışmıştım.",
+     "en": "That day I was very tired, because I had worked all day.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar",
+    "people"
+   ]
+  },
+  {
+   "id": "tr:ben:pron",
+   "rank": 4,
+   "lemma": "ben",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "I",
+    "me"
+   ],
+   "explanation": "Ben is 'I'; as a subject it is usually dropped (Geliyorum 'I'm coming') and used only for emphasis or contrast. Its cases are beni 'me', bana 'to me' (not *bene), bende, benden and benim 'my, mine'. 'We' is a separate word, biz.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "BEN",
+    "ipa": "ˈben"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Ben öğrenciyim.",
+     "en": "I am a student.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Babam bana kitabı aldı.",
+     "en": "My father bought me the book.",
+     "level": "A2",
+     "source": "tatoeba:656630"
+    },
+    {
+     "text": "Trenin ne zaman kalkacağını lütfen bana söyleyebilir misin?",
+     "en": "Can you please tell me what time the train leaves?",
+     "level": "B1",
+     "source": "tatoeba:636574"
+    }
+   ],
+   "tags": [
+    "grammar",
+    "people"
+   ]
+  },
+  {
+   "id": "tr:sen:pron",
+   "rank": 5,
+   "lemma": "sen",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "you"
+   ],
+   "explanation": "Sen is the informal 'you' for one person: family, friends, children. Its cases are seni, sana 'to you' (not *sene), sende, senden and senin 'your'. Like ben, it is usually dropped as a subject because the verb ending shows the person (Geliyor musun? 'Are you coming?').",
+   "confusions": "Sen vs siz: sen to a stranger, an official or an older person sounds rude; siz is the polite and the plural form, like French vous.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "sen",
+    "ipa": "sæn"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Sen nasılsın?",
+     "en": "How are you?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Sana satranç oynamayı öğreteceğim.",
+     "en": "I will teach you to play chess.",
+     "level": "A2",
+     "source": "tatoeba:355672"
+    },
+    {
+     "text": "Senden küçük bir yardıma ihtiyacım var.",
+     "en": "I need a little help from you.",
+     "level": "B1",
+     "source": "tatoeba:603369"
+    }
+   ],
+   "tags": [
+    "grammar",
+    "people"
+   ]
+  },
+  {
+   "id": "tr:mi:part",
+   "rank": 7,
+   "lemma": "mi",
+   "stressed": null,
+   "pos": "part",
+   "level": "A1",
+   "translations": [
+    "(question particle)"
+   ],
+   "explanation": "Mi turns a statement into a yes/no question: Çay var 'There is tea' → Çay var mı? 'Is there tea?'. It is written as a separate word but follows vowel harmony (mı, mi, mu, mü) and takes the personal ending: Öğretmen misin? 'Are you a teacher?', Geliyor musun? 'Are you coming?'. It goes right after the word being asked about, and the stress falls on the syllable before it.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "mee",
+    "ipa": "mi"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Sen öğrenci misin?",
+     "en": "Are you a student?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Bir şey söyleyebilir miyim?",
+     "en": "May I say something?",
+     "level": "A2",
+     "source": "tatoeba:720313"
+    },
+    {
+     "text": "Bilet fiyatlarının ne kadar olduğunu söyleyebilir misiniz?",
+     "en": "Could you tell me how much the tickets cost?",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar",
+    "questions"
+   ]
+  },
+  {
+   "id": "tr:ne:pron",
+   "rank": 8,
+   "lemma": "ne",
+   "stressed": null,
+   "pos": "pron",
+   "level": "A1",
+   "translations": [
+    "what",
+    "how (in exclamations)"
+   ],
+   "explanation": "Ne is 'what' in questions (Bu ne? 'What is this?') and the base of many question words: ne zaman 'when', ne kadar 'how much', neden 'why' (literally 'from what'). It also makes exclamations: Ne güzel! 'How nice!'. Its case forms are neyi, neye and neden.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "neh",
+    "ipa": "nɛ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Adın ne?",
+     "en": "What's your name?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Akşam yemeğinde ne yemek istersin?",
+     "en": "What would you like to eat for dinner?",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "İnsanların ne dediği umurumda değil.",
+     "en": "I don't care what people say.",
+     "level": "B1",
+     "source": "tatoeba:872181"
+    }
+   ],
+   "tags": [
+    "questions",
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:etmek:verb",
+   "rank": 9,
+   "lemma": "etmek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to do",
+    "to make"
+   ],
+   "explanation": "Etmek rarely stands alone; it is mainly a helper that turns nouns, often from Arabic, into verbs: yardım etmek 'to help', teşekkür etmek 'to thank', ziyaret etmek 'to visit', telefon etmek 'to phone'. Before a vowel the t becomes d: ediyorum, edecek, eder (aorist). The case of the object depends on the noun: birine yardım etmek 'to help someone', birini ziyaret etmek 'to visit someone'.",
+   "confusions": "Etmek vs yapmak: both mean 'do, make', but etmek goes with fixed nouns (yardım etmek, dans etmek), while yapmak is used on its own and with most everyday nouns (ödev yapmak, yemek yapmak). Learn each noun together with its verb.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "et-MEK",
+    "ipa": "etˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": null,
+    "present": {
+     "sg1": "ediyorum",
+     "sg2": "ediyorsun",
+     "sg3": "ediyor",
+     "pl1": "ediyoruz",
+     "pl2": "ediyorsunuz",
+     "pl3": "ediyorlar"
+    },
+    "past": {
+     "sg1": "ettim",
+     "sg2": "ettin",
+     "sg3": "etti",
+     "pl1": "ettik",
+     "pl2": "ettiniz",
+     "pl3": "ettiler"
+    },
+    "future": {
+     "sg1": "edeceğim",
+     "sg2": "edeceksin",
+     "sg3": "edecek",
+     "pl1": "edeceğiz",
+     "pl2": "edeceksiniz",
+     "pl3": "edecekler"
+    },
+    "aorist": {
+     "positive": "eder",
+     "negative": "etmez"
+    },
+    "negative": {
+     "present": "etmiyor",
+     "past": "etmedi"
+    },
+    "imperative": {
+     "sg": "et",
+     "pl": "edin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Teşekkür ederim!",
+     "en": "Thank you!",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Dün amcam beni ziyaret etti.",
+     "en": "My uncle visited me yesterday.",
+     "level": "A2",
+     "source": "tatoeba:864842"
+    },
+    {
+     "text": "Doktor, daha az kahve içmemi tavsiye etti.",
+     "en": "The doctor advised me to drink less coffee.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar",
+    "actions"
+   ]
+  },
+  {
+   "id": "tr:şey:noun",
+   "rank": 10,
+   "lemma": "şey",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A1",
+   "translations": [
+    "thing"
+   ],
+   "explanation": "Şey means 'thing' and builds common pronouns: bir şey 'something, anything', her şey 'everything', hiçbir şey 'nothing' (with a negative verb). In speech, Şey... is a filler like 'um' or 'what's-it-called' when a word does not come to mind. Bir şey and her şey are written as two words, hiçbir şey with hiçbir in one.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "SHAY",
+    "ipa": "ˈʃej"
+   },
+   "forms": {
+    "kind": "tr-noun",
+    "singular": {
+     "nom": "şey",
+     "acc": "şeyi",
+     "dat": "şeye",
+     "loc": "şeyde",
+     "abl": "şeyden",
+     "gen": "şeyin"
+    },
+    "plural": {
+     "nom": "şeyler",
+     "acc": "şeyleri",
+     "dat": "şeylere",
+     "loc": "şeylerde",
+     "abl": "şeylerden",
+     "gen": "şeylerin"
+    },
+    "possessive": {
+     "sg1": "şeyim",
+     "sg2": "şeyin",
+     "sg3": "şeyi",
+     "pl1": "şeyimiz",
+     "pl2": "şeyiniz",
+     "pl3": "şeyleri"
+    }
+   },
+   "examples": [
+    {
+     "text": "Bir şey içmek ister misin?",
+     "en": "Would you like something to drink?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Markette birkaç şey aldım.",
+     "en": "I bought a few things at the supermarket.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Söylediğin şeyi anlamadım, tekrar eder misin?",
+     "en": "I didn't understand what you said; could you repeat it?",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "everyday"
+   ]
+  },
+  {
+   "id": "tr:için:prep",
+   "rank": 11,
+   "lemma": "için",
+   "stressed": null,
+   "pos": "prep",
+   "level": "A1",
+   "translations": [
+    "for",
+    "in order to",
+    "because of"
+   ],
+   "explanation": "İçin is a postposition: it comes after its word, 'for': çocuklar için 'for children'. Personal pronouns take the genitive before it (benim için, senin için, but bunun için). After an infinitive it means 'in order to' (öğrenmek için 'to learn'), and after -dığı it means 'because' (hasta olduğum için 'because I was ill').",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ee-CHEEN",
+    "ipa": "iˈt͡ʃin"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bu hediye senin için.",
+     "en": "This present is for you.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Yürüyüş için dışarı çıktı.",
+     "en": "He went out for a walk.",
+     "level": "A2",
+     "source": "tatoeba:850262"
+    },
+    {
+     "text": "Hasta olduğum için bugün işe gitmedim.",
+     "en": "I didn't go to work today because I was ill.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:yapmak:verb",
+   "rank": 12,
+   "lemma": "yapmak",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to do",
+    "to make",
+    "to build",
+    "to cook"
+   ],
+   "explanation": "Yapmak is the everyday 'to do' and 'to make': Ne yapıyorsun? 'What are you doing?', yemek yapmak 'to cook', ödev yapmak 'to do homework', hata yapmak 'to make a mistake'. Like most one-syllable verbs its aorist is yapar, not *yapır. A definite object takes the accusative: Bunu kim yaptı? 'Who did this?'",
+   "confusions": "Yapmak vs etmek: yapmak is the general verb and stands on its own; etmek is a helper that goes with fixed nouns (yardım etmek 'to help', teşekkür etmek 'to thank').",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "yap-MAK",
+    "ipa": "japˈmak"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-i (accusative)",
+    "present": {
+     "sg1": "yapıyorum",
+     "sg2": "yapıyorsun",
+     "sg3": "yapıyor",
+     "pl1": "yapıyoruz",
+     "pl2": "yapıyorsunuz",
+     "pl3": "yapıyorlar"
+    },
+    "past": {
+     "sg1": "yaptım",
+     "sg2": "yaptın",
+     "sg3": "yaptı",
+     "pl1": "yaptık",
+     "pl2": "yaptınız",
+     "pl3": "yaptılar"
+    },
+    "future": {
+     "sg1": "yapacağım",
+     "sg2": "yapacaksın",
+     "sg3": "yapacak",
+     "pl1": "yapacağız",
+     "pl2": "yapacaksınız",
+     "pl3": "yapacaklar"
+    },
+    "aorist": {
+     "positive": "yapar",
+     "negative": "yapmaz"
+    },
+    "negative": {
+     "present": "yapmıyor",
+     "past": "yapmadı"
+    },
+    "imperative": {
+     "sg": "yap",
+     "pl": "yapın"
+    }
+   },
+   "examples": [
+    {
+     "text": "Ne yapıyorsun?",
+     "en": "What are you doing?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Komşumla ilginç bir sohbet yaptım.",
+     "en": "I had an interesting conversation with my neighbour.",
+     "level": "A2",
+     "source": "tatoeba:528860"
+    },
+    {
+     "text": "Ya sen ya da ben bunu yapmak zorundayız.",
+     "en": "Either you or I have to do this.",
+     "level": "B1",
+     "source": "tatoeba:925771"
+    }
+   ],
+   "tags": [
+    "actions"
+   ]
+  },
+  {
+   "id": "tr:istemek:verb",
+   "rank": 13,
+   "lemma": "istemek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to want",
+    "to ask for",
+    "would like"
+   ],
+   "explanation": "İstemek means 'to want' and 'to ask for': Su istiyorum 'I want water', Hesabı istedim 'I asked for the bill'. With an infinitive it means 'to want to do': Gitmek istiyorum 'I want to go'. Before -yor the final e becomes i (istiyorum), and the aorist question ister misin? 'would you like?' is the usual polite offer.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ees-teh-MEK",
+    "ipa": "is.teˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-i (accusative)",
+    "present": {
+     "sg1": "istiyorum",
+     "sg2": "istiyorsun",
+     "sg3": "istiyor",
+     "pl1": "istiyoruz",
+     "pl2": "istiyorsunuz",
+     "pl3": "istiyorlar"
+    },
+    "past": {
+     "sg1": "istedim",
+     "sg2": "istedin",
+     "sg3": "istedi",
+     "pl1": "istedik",
+     "pl2": "istediniz",
+     "pl3": "istediler"
+    },
+    "future": {
+     "sg1": "isteyeceğim",
+     "sg2": "isteyeceksin",
+     "sg3": "isteyecek",
+     "pl1": "isteyeceğiz",
+     "pl2": "isteyeceksiniz",
+     "pl3": "isteyecekler"
+    },
+    "aorist": {
+     "positive": "ister",
+     "negative": "istemez"
+    },
+    "negative": {
+     "present": "istemiyor",
+     "past": "istemedi"
+    },
+    "imperative": {
+     "sg": "iste",
+     "pl": "isteyin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Bir çay istiyorum, lütfen.",
+     "en": "I'd like a tea, please.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Gelecek yıl Çince öğrenmek istiyorum.",
+     "en": "I want to learn Chinese next year.",
+     "level": "A2",
+     "source": "tatoeba:858538"
+    },
+    {
+     "text": "Ben, istediğim pozisyonu alamadım.",
+     "en": "I didn't get the position I wanted.",
+     "level": "B1",
+     "source": "tatoeba:1039397"
+    }
+   ],
+   "tags": [
+    "actions",
+    "feelings"
+   ]
+  },
+  {
+   "id": "tr:değil:part",
+   "rank": 14,
+   "lemma": "değil",
+   "stressed": null,
+   "pos": "part",
+   "level": "A1",
+   "translations": [
+    "not"
+   ],
+   "explanation": "Değil is 'not' in sentences without a verb, after nouns and adjectives: Doktor değilim 'I'm not a doctor', Pahalı değil 'It isn't expensive'. It takes the personal endings itself (değilim, değilsin, değiliz, değilsiniz, değiller; past değildi), while verbs are negated with -me/-ma (gelmiyor). Değil mi? at the end of a sentence means 'isn't it?, right?'.",
+   "confusions": "Değil vs yok: değil denies what something is (Ev büyük değil 'The house isn't big'); yok denies that something exists or that you have it (Evde süt yok 'There's no milk at home').",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "deh-YEEL",
+    "ipa": "deˈ(j)il"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "O, doktor değil.",
+     "en": "He's not a doctor.",
+     "level": "A1",
+     "source": "tatoeba:869693"
+    },
+    {
+     "text": "Bugün hava rüzgârlı, değil mi?",
+     "en": "It's windy today, isn't it?",
+     "level": "A2",
+     "source": "tatoeba:475799"
+    },
+    {
+     "text": "Bu film çocuklar için değil, yetişkinler içindir.",
+     "en": "This film is for adults, not for children.",
+     "level": "B1",
+     "source": "tatoeba:864912"
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:ama:conj",
+   "rank": 15,
+   "lemma": "ama",
+   "stressed": null,
+   "pos": "conj",
+   "level": "A1",
+   "translations": [
+    "but",
+    "however"
+   ],
+   "explanation": "Ama 'but' joins two contrasting statements, often with a comma before it: Pahalı, ama çok güzel 'It's expensive, but very nice'. Fakat and ancak mean the same but sound more formal and written.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "A-ma",
+    "ipa": "ˈa.ma"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Yorgunum ama mutluyum.",
+     "en": "I'm tired but happy.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Benim paltom hafif ama sıcak tutar.",
+     "en": "My coat is light but warm.",
+     "level": "A2",
+     "source": "tatoeba:1529977"
+    },
+    {
+     "text": "Ben onu bir saat istasyonda bekledim, ama o görünmedi.",
+     "en": "I waited for him at the station for an hour, but he didn't show up.",
+     "level": "B1",
+     "source": "tatoeba:1057692"
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:bilmek:verb",
+   "rank": 16,
+   "lemma": "bilmek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to know",
+    "to be able to"
+   ],
+   "explanation": "Bilmek means 'to know' facts, a language or a skill: Bilmiyorum 'I don't know', Türkçe biliyor musunuz? 'Do you speak Turkish?'. Its aorist is irregular: bilir, not *biler. The ending -ebil/-abil 'can' (gelebilirim 'I can come') comes from this verb.",
+   "confusions": "Bilmek vs tanımak: you bilmek a fact or a language, but you tanımak a person or place you are acquainted with (Onu tanıyorum 'I know him'). Bile 'even' is a separate word, not a form of bilmek.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "beel-MEK",
+    "ipa": "bilˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-i (accusative)",
+    "present": {
+     "sg1": "biliyorum",
+     "sg2": "biliyorsun",
+     "sg3": "biliyor",
+     "pl1": "biliyoruz",
+     "pl2": "biliyorsunuz",
+     "pl3": "biliyorlar"
+    },
+    "past": {
+     "sg1": "bildim",
+     "sg2": "bildin",
+     "sg3": "bildi",
+     "pl1": "bildik",
+     "pl2": "bildiniz",
+     "pl3": "bildiler"
+    },
+    "future": {
+     "sg1": "bileceğim",
+     "sg2": "bileceksin",
+     "sg3": "bilecek",
+     "pl1": "bileceğiz",
+     "pl2": "bileceksiniz",
+     "pl3": "bilecekler"
+    },
+    "aorist": {
+     "positive": "bilir",
+     "negative": "bilmez"
+    },
+    "negative": {
+     "present": "bilmiyor",
+     "past": "bilmedi"
+    },
+    "imperative": {
+     "sg": "bil",
+     "pl": "bilin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Türkçe biliyor musunuz?",
+     "en": "Do you speak Turkish?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Otobüs durağı nerede, biliyor musun?",
+     "en": "Do you know where the bus stop is?",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Ben iyi bir öğretmen olduğumu biliyorum.",
+     "en": "I know that I am a good teacher.",
+     "level": "B1",
+     "source": "tatoeba:1047165"
+    }
+   ],
+   "tags": [
+    "thinking"
+   ]
+  },
+  {
+   "id": "tr:gelmek:verb",
+   "rank": 17,
+   "lemma": "gelmek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to come",
+    "to arrive"
+   ],
+   "explanation": "Gelmek is 'to come': the place you come to takes the dative and the place you come from the ablative (İstanbul'dan Ankara'ya geldim 'I came from Istanbul to Ankara'). Its aorist is irregular: gelir, not *geler. Hoş geldiniz! means 'Welcome!', and gelecek 'next, future' (gelecek hafta 'next week') comes from this verb.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "gel-MEK",
+    "ipa": "ɟelˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-e (dative)",
+    "present": {
+     "sg1": "geliyorum",
+     "sg2": "geliyorsun",
+     "sg3": "geliyor",
+     "pl1": "geliyoruz",
+     "pl2": "geliyorsunuz",
+     "pl3": "geliyorlar"
+    },
+    "past": {
+     "sg1": "geldim",
+     "sg2": "geldin",
+     "sg3": "geldi",
+     "pl1": "geldik",
+     "pl2": "geldiniz",
+     "pl3": "geldiler"
+    },
+    "future": {
+     "sg1": "geleceğim",
+     "sg2": "geleceksin",
+     "sg3": "gelecek",
+     "pl1": "geleceğiz",
+     "pl2": "geleceksiniz",
+     "pl3": "gelecekler"
+    },
+    "aorist": {
+     "positive": "gelir",
+     "negative": "gelmez"
+    },
+    "negative": {
+     "present": "gelmiyor",
+     "past": "gelmedi"
+    },
+    "imperative": {
+     "sg": "gel",
+     "pl": "gelin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Evime hoş geldiniz!",
+     "en": "Welcome to my home!",
+     "level": "A1",
+     "source": "tatoeba:756713"
+    },
+    {
+     "text": "Çin'den Japonya'ya geldim.",
+     "en": "I came to Japan from China.",
+     "level": "A2",
+     "source": "tatoeba:608627"
+    },
+    {
+     "text": "Tom, Mary'nin doğum günü partisine gelip gelmeyeceğinden emin değil.",
+     "en": "Tom isn't sure whether he'll come to Mary's birthday party.",
+     "level": "B1",
+     "source": "tatoeba:1039431"
+    }
+   ],
+   "tags": [
+    "movement"
+   ]
+  },
+  {
+   "id": "tr:da:conj",
+   "rank": 18,
+   "lemma": "da",
+   "stressed": null,
+   "pos": "conj",
+   "level": "A1",
+   "translations": [
+    "too",
+    "also",
+    "and"
+   ],
+   "explanation": "Da/de 'too, also' follows the word it refers to, as a separate word: Ben de geliyorum 'I'm coming too'. It follows vowel harmony (da after a, ı, o, u; de after e, i, ö, ü) but never becomes ta/te. It appears in many fixed phrases: ya da 'or', ne ... ne de 'neither ... nor', yine de 'still, all the same'.",
+   "confusions": "Do not confuse it with the locative ending -da/-de/-ta/-te 'in, at', which is attached to the word: evde 'at home', but ev de 'the house too'.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "da",
+    "ipa": "da"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Onlar da öğrenci.",
+     "en": "They are students too.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Hafta sonu sinemaya gittik, sonra da yemek yedik.",
+     "en": "At the weekend we went to the cinema, and then we had dinner.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Patronum da toplantıya katılacağını söyledi.",
+     "en": "My boss also said that he would attend the meeting.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:ve:conj",
+   "rank": 21,
+   "lemma": "ve",
+   "stressed": null,
+   "pos": "conj",
+   "level": "A1",
+   "translations": [
+    "and"
+   ],
+   "explanation": "Ve is 'and', joining words and clauses: anne ve baba 'mother and father'. It comes from Arabic and is used less in speech than English 'and': two nouns are often joined with ile (Ali ile Ayşe), and two actions with -ip (gidip geldi 'went and came back').",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "veh",
+    "ipa": "ve"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bir çay ve bir simit, lütfen.",
+     "en": "A tea and a simit, please.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "O, en azından haftada bir kez anne ve babasına yazdı.",
+     "en": "She wrote to her parents at least once a week.",
+     "level": "A2",
+     "source": "tatoeba:1021231"
+    },
+    {
+     "text": "İşten çıktım ve eve giderken markete uğradım.",
+     "en": "I left work and stopped at the supermarket on my way home.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:gitmek:verb",
+   "rank": 22,
+   "lemma": "gitmek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to go",
+    "to leave"
+   ],
+   "explanation": "Gitmek is 'to go'; the destination takes the dative: İşe gidiyorum 'I'm going to work'. Before a vowel the t becomes d: gidiyorum, gidecek, gider (aorist). Nasıl gidiyor? means 'How is it going?'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "geet-MEK",
+    "ipa": "ɟitˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-e (dative)",
+    "present": {
+     "sg1": "gidiyorum",
+     "sg2": "gidiyorsun",
+     "sg3": "gidiyor",
+     "pl1": "gidiyoruz",
+     "pl2": "gidiyorsunuz",
+     "pl3": "gidiyorlar"
+    },
+    "past": {
+     "sg1": "gittim",
+     "sg2": "gittin",
+     "sg3": "gitti",
+     "pl1": "gittik",
+     "pl2": "gittiniz",
+     "pl3": "gittiler"
+    },
+    "future": {
+     "sg1": "gideceğim",
+     "sg2": "gideceksin",
+     "sg3": "gidecek",
+     "pl1": "gideceğiz",
+     "pl2": "gideceksiniz",
+     "pl3": "gidecekler"
+    },
+    "aorist": {
+     "positive": "gider",
+     "negative": "gitmez"
+    },
+    "negative": {
+     "present": "gitmiyor",
+     "past": "gitmedi"
+    },
+    "imperative": {
+     "sg": "git",
+     "pl": "gidin"
+    }
+   },
+   "examples": [
+    {
+     "text": "İşe gidiyorum.",
+     "en": "I'm going to work.",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Geçen cumartesi parka gittim.",
+     "en": "I went to the park last Saturday.",
+     "level": "A2",
+     "source": "tatoeba:595318"
+    },
+    {
+     "text": "Yağmur durduğunda, biz gideceğiz.",
+     "en": "We'll go when it stops raining.",
+     "level": "B1",
+     "source": "tatoeba:1014100"
+    }
+   ],
+   "tags": [
+    "movement",
+    "travel"
+   ]
+  },
+  {
+   "id": "tr:demek:verb",
+   "rank": 23,
+   "lemma": "demek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to say",
+    "to call",
+    "to mean"
+   ],
+   "explanation": "Demek means 'to say', mainly with direct speech (Ne dedin? 'What did you say?'), and 'to call': Buna ne denir? 'What is this called?'. Ne demek? asks 'What does it mean?'. It is irregular: the e becomes i before -yor and -ecek (diyor, diyecek), and the aorist is der.",
+   "confusions": "Demek vs söylemek: demek is used with quoted words and names; to tell someone something or to report what was said (geleceğini söyledi 'he said he would come'), use söylemek.",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "deh-MEK",
+    "ipa": "deˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-e (dative)",
+    "present": {
+     "sg1": "diyorum",
+     "sg2": "diyorsun",
+     "sg3": "diyor",
+     "pl1": "diyoruz",
+     "pl2": "diyorsunuz",
+     "pl3": "diyorlar"
+    },
+    "past": {
+     "sg1": "dedim",
+     "sg2": "dedin",
+     "sg3": "dedi",
+     "pl1": "dedik",
+     "pl2": "dediniz",
+     "pl3": "dediler"
+    },
+    "future": {
+     "sg1": "diyeceğim",
+     "sg2": "diyeceksin",
+     "sg3": "diyecek",
+     "pl1": "diyeceğiz",
+     "pl2": "diyeceksiniz",
+     "pl3": "diyecekler"
+    },
+    "aorist": {
+     "positive": "der",
+     "negative": "demez"
+    },
+    "negative": {
+     "present": "demiyor",
+     "past": "demedi"
+    },
+    "imperative": {
+     "sg": "de",
+     "pl": "deyin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Ne dedin?",
+     "en": "What did you say?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Bu kelime ne demek?",
+     "en": "What does this word mean?",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Doktor, 'Bir hafta dinlenmeniz gerekiyor' dedi.",
+     "en": "The doctor said, 'You need to rest for a week.'",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "communication"
+   ]
+  },
+  {
+   "id": "tr:söylemek:verb",
+   "rank": 24,
+   "lemma": "söylemek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to say",
+    "to tell",
+    "to sing"
+   ],
+   "explanation": "Söylemek means 'to say' and 'to tell': the person told takes the dative (Bana söyle 'Tell me'), and reported speech uses -dığını or -eceğini: Geleceğini söyledi 'He said he would come'. Şarkı söylemek is 'to sing'. Before -yor the e becomes ü: söylüyor.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "sury-leh-MEK",
+    "ipa": "søj.leˈmec"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-i (accusative), -e (dative)",
+    "present": {
+     "sg1": "söylüyorum",
+     "sg2": "söylüyorsun",
+     "sg3": "söylüyor",
+     "pl1": "söylüyoruz",
+     "pl2": "söylüyorsunuz",
+     "pl3": "söylüyorlar"
+    },
+    "past": {
+     "sg1": "söyledim",
+     "sg2": "söyledin",
+     "sg3": "söyledi",
+     "pl1": "söyledik",
+     "pl2": "söylediniz",
+     "pl3": "söylediler"
+    },
+    "future": {
+     "sg1": "söyleyeceğim",
+     "sg2": "söyleyeceksin",
+     "sg3": "söyleyecek",
+     "pl1": "söyleyeceğiz",
+     "pl2": "söyleyeceksiniz",
+     "pl3": "söyleyecekler"
+    },
+    "aorist": {
+     "positive": "söyler",
+     "negative": "söylemez"
+    },
+    "negative": {
+     "present": "söylemiyor",
+     "past": "söylemedi"
+    },
+    "imperative": {
+     "sg": "söyle",
+     "pl": "söyleyin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Bana doğru saati söyle, lütfen.",
+     "en": "Tell me the right time, please.",
+     "level": "A1",
+     "source": "tatoeba:1034343"
+    },
+    {
+     "text": "Herkes babama benzediğimi söylüyor.",
+     "en": "Everybody says I look like my father.",
+     "level": "A2",
+     "source": "tatoeba:1066393"
+    },
+    {
+     "text": "İstasyona nasıl gideceğimi lütfen bana söyleyebilir misiniz?",
+     "en": "Could you please tell me how to get to the station?",
+     "level": "B1",
+     "source": "tatoeba:1082352"
+    }
+   ],
+   "tags": [
+    "communication"
+   ]
+  },
+  {
+   "id": "tr:daha:adv",
+   "rank": 25,
+   "lemma": "daha",
+   "stressed": null,
+   "pos": "adv",
+   "level": "A2",
+   "translations": [
+    "more",
+    "still, yet",
+    "another"
+   ],
+   "explanation": "Daha makes comparatives: daha büyük 'bigger', daha güzel 'more beautiful'; the thing compared takes the ablative (benden daha uzun 'taller than me'). It also means 'more, another' (bir çay daha 'one more tea') and, with a negative verb, 'yet' (Daha gelmedi 'He hasn't come yet').",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "da-HA",
+    "ipa": "daˈha"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Daha yavaş konuşabilir misiniz?",
+     "en": "Could you speak more slowly?",
+     "level": "A1",
+     "source": "tatoeba:815739"
+    },
+    {
+     "text": "Bugün hava dünkünden daha kötü.",
+     "en": "The weather today is worse than yesterday.",
+     "level": "A2",
+     "source": "tatoeba:735285"
+    },
+    {
+     "text": "Toplantı daha başlamadı, o yüzden acele etmene gerek yok.",
+     "en": "The meeting hasn't started yet, so there's no need to hurry.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "grammar",
+    "quantities"
+   ]
+  },
+  {
+   "id": "tr:vermek:verb",
+   "rank": 26,
+   "lemma": "vermek",
+   "stressed": null,
+   "pos": "verb",
+   "level": "A1",
+   "translations": [
+    "to give"
+   ],
+   "explanation": "Vermek is 'to give': the receiver takes the dative and a definite thing the accusative (Kitabı Ayşe'ye verdim 'I gave the book to Ayşe'). Its aorist is irregular: verir, not *verer. It forms many fixed phrases: karar vermek 'to decide', cevap vermek 'to answer', izin vermek 'to allow'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ver-MEK",
+    "ipa": "veɾˈmek"
+   },
+   "forms": {
+    "kind": "tr-verb",
+    "government": "-i (accusative), -e (dative)",
+    "present": {
+     "sg1": "veriyorum",
+     "sg2": "veriyorsun",
+     "sg3": "veriyor",
+     "pl1": "veriyoruz",
+     "pl2": "veriyorsunuz",
+     "pl3": "veriyorlar"
+    },
+    "past": {
+     "sg1": "verdim",
+     "sg2": "verdin",
+     "sg3": "verdi",
+     "pl1": "verdik",
+     "pl2": "verdiniz",
+     "pl3": "verdiler"
+    },
+    "future": {
+     "sg1": "vereceğim",
+     "sg2": "vereceksin",
+     "sg3": "verecek",
+     "pl1": "vereceğiz",
+     "pl2": "vereceksiniz",
+     "pl3": "verecekler"
+    },
+    "aorist": {
+     "positive": "verir",
+     "negative": "vermez"
+    },
+    "negative": {
+     "present": "vermiyor",
+     "past": "vermedi"
+    },
+    "imperative": {
+     "sg": "ver",
+     "pl": "verin"
+    }
+   },
+   "examples": [
+    {
+     "text": "Bana bir bardak su verir misin?",
+     "en": "Could you give me a glass of water?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Sana biraz tavsiye verebilir miyim?",
+     "en": "May I give you some advice?",
+     "level": "A2",
+     "source": "tatoeba:1009698"
+    },
+    {
+     "text": "Tom Boston'a gitmemeye karar verdi.",
+     "en": "Tom decided not to go to Boston.",
+     "level": "B1",
+     "source": "tatoeba:1035321"
+    }
+   ],
+   "tags": [
+    "actions"
+   ]
+  },
+  {
+   "id": "tr:kadar:prep",
+   "rank": 27,
+   "lemma": "kadar",
+   "stressed": null,
+   "pos": "prep",
+   "level": "A1",
+   "translations": [
+    "until",
+    "as ... as",
+    "about",
+    "how much (ne kadar)"
+   ],
+   "explanation": "Kadar is a postposition. With the dative it means 'until, as far as' (cumaya kadar 'until Friday'); after a noun it means 'as ... as' (senin kadar uzun 'as tall as you', pronouns in the genitive); after an amount it means 'about' (bir saat kadar 'about an hour'). Ne kadar? means 'how much?, how long?'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "ka-DAR",
+    "ipa": "kɑˈdɑɾ"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Bu elbise ne kadar?",
+     "en": "How much is this dress?",
+     "level": "A1",
+     "source": null
+    },
+    {
+     "text": "Cuma gününe kadar cevabını öğrenmeliyim.",
+     "en": "I need to know your answer by Friday.",
+     "level": "A2",
+     "source": "tatoeba:1042595"
+    },
+    {
+     "text": "Ne kadar yaşlanırsan, yeni bir dili öğrenmek o kadar zor olur.",
+     "en": "The older you get, the harder it is to learn a new language.",
+     "level": "B1",
+     "source": "tatoeba:1032411"
+    }
+   ],
+   "tags": [
+    "grammar",
+    "quantities"
+   ]
+  },
+  {
+   "id": "tr:bir:num",
+   "rank": 28,
+   "lemma": "bir",
+   "stressed": null,
+   "pos": "num",
+   "level": "A1",
+   "translations": [
+    "one",
+    "a, an"
+   ],
+   "explanation": "Bir is the number 'one', and before a noun it is also the indefinite article 'a, an': bir kitap 'a book'. An adjective comes before bir: güzel bir gün 'a nice day'. Bir ... daha means 'one more' (bir çay daha), and haftada bir means 'once a week'.",
+   "confusions": null,
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "beer",
+    "ipa": "bir"
+   },
+   "forms": {
+    "kind": "none"
+   },
+   "examples": [
+    {
+     "text": "Masanın üzerinde bir kitap var.",
+     "en": "There is a book on the table.",
+     "level": "A1",
+     "source": "tatoeba:479429"
+    },
+    {
+     "text": "Haftada bir gün evden çalışıyorum.",
+     "en": "I work from home one day a week.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Bir kahve daha içersem bu gece uyuyamam.",
+     "en": "If I have one more coffee, I won't be able to sleep tonight.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "quantities",
+    "grammar"
+   ]
+  },
+  {
+   "id": "tr:zaman:noun",
+   "rank": 32,
+   "lemma": "zaman",
+   "stressed": null,
+   "pos": "noun",
+   "level": "A1",
+   "translations": [
+    "time"
+   ],
+   "explanation": "Zaman is 'time' in general: Zamanım yok 'I have no time'. It forms common phrases: ne zaman 'when?', her zaman 'always', o zaman 'then, in that case'. After a verb in -dığı it means 'when' in a statement: eve geldiğim zaman 'when I came home'.",
+   "confusions": "Zaman is time as an amount or a moment, not 'a time' as in 'three times' (üç kez, üç kere), and not clock time (Saat kaç? 'What time is it?').",
+   "mnemonic": null,
+   "pronunciation": {
+    "simple": "za-MAN",
+    "ipa": "zaˈman"
+   },
+   "forms": {
+    "kind": "tr-noun",
+    "singular": {
+     "nom": "zaman",
+     "acc": "zamanı",
+     "dat": "zamana",
+     "loc": "zamanda",
+     "abl": "zamandan",
+     "gen": "zamanın"
+    },
+    "plural": {
+     "nom": "zamanlar",
+     "acc": "zamanları",
+     "dat": "zamanlara",
+     "loc": "zamanlarda",
+     "abl": "zamanlardan",
+     "gen": "zamanların"
+    },
+    "possessive": {
+     "sg1": "zamanım",
+     "sg2": "zamanın",
+     "sg3": "zamanı",
+     "pl1": "zamanımız",
+     "pl2": "zamanınız",
+     "pl3": "zamanları"
+    }
+   },
+   "examples": [
+    {
+     "text": "O her zaman gülümsüyor.",
+     "en": "She is always smiling.",
+     "level": "A1",
+     "source": "tatoeba:1039574"
+    },
+    {
+     "text": "Bugün çok işim var, hiç zamanım yok.",
+     "en": "I have a lot of work today; I have no time at all.",
+     "level": "A2",
+     "source": null
+    },
+    {
+     "text": "Eve geldiğim zaman çok yorgundum.",
+     "en": "When I got home, I was very tired.",
+     "level": "B1",
+     "source": null
+    }
+   ],
+   "tags": [
+    "time"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "tr:bir:noun",
+   "reason": "same word as bir (num)"
+  },
+  {
+   "id": "tr:mı:part",
+   "reason": "same word as mi (part)"
+  },
+  {
+   "id": "tr:ve:noun",
+   "reason": "name of the letter V, only a homograph of the conjunction ve (conj)"
+  },
+  {
+   "id": "tr:bir:adj",
+   "reason": "same word as bir (num)"
+  },
+  {
+   "id": "tr:bir:adv",
+   "reason": "same word as bir (num)"
+  },
+  {
+   "id": "tr:bir:pron",
+   "reason": "same word as bir (num)"
+  },
+  {
+   "id": "tr:değil:noun",
+   "reason": "Wiktionary files değil as a noun; the card is tr:değil:part"
+  }
+ ]
+}

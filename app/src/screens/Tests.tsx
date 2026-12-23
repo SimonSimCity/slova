@@ -1,6 +1,7 @@
 // Mock tests: pick a level and the sections, see earlier results.
 
 import { useState } from "react";
+import { LANGUAGES } from "../../../content/languages/index.ts";
 import { useCourse } from "../lib/course.tsx";
 import { LEVELS, type Level, type LevelTest } from "../lib/content.ts";
 import { useAttempts } from "../lib/activity.ts";
@@ -102,7 +103,7 @@ export default function Tests() {
               Start · about {minutes} min
             </button>
             <p className="muted tiny" style={{ margin: 0 }}>
-              A practice test modelled on the official exams ({course.course === "ru" ? "TRKI" : "Romanian language certificates"}). It is not an official test.
+              A practice test modelled on the official exams ({LANGUAGES[course.course].official.exams}). It is not an official test.
             </p>
           </>
         )}

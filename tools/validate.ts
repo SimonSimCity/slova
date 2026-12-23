@@ -6,7 +6,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { COURSES } from "../content/courses.ts";
+import { LANGUAGES } from "../content/languages/index.ts";
 import { LEVELS, type WordsFile } from "../content/schema.ts";
 import { checkEntries, printIssues } from "./core/check.ts";
 import { checkLesson, loadGrammar, loadSyllabus } from "./core/grammar.ts";
@@ -28,8 +28,8 @@ for (const course of coursesFromArgs(rest)) {
   if (data.course !== course) throw new Error(`${file} is for course "${data.course}", not "${course}"`);
 
   const { errors, warnings, perLevel } = checkEntries(course, data.entries);
-  const targets = COURSES[course].levelTargets;
-  console.log(`\n${COURSES[course].name} (${path.relative(process.cwd(), file)}): ${data.entries.length} entries`);
+  const targets = LANGUAGES[course].levelTargets;
+  console.log(`\n${LANGUAGES[course].name} (${path.relative(process.cwd(), file)}): ${data.entries.length} entries`);
   console.log(`  levels: ${LEVELS.map((l) => `${l} ${perLevel[l]}/${targets[l]}`).join(", ")}`);
   console.log(`  ${errors.length} errors, ${warnings.length} warnings`);
   printIssues(errors, warnings, verbose);
