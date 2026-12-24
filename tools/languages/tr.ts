@@ -53,7 +53,8 @@ function trVerb(e: KEntry): Forms | null {
 // ---------- suffixes ----------
 
 /** Case and possessive endings written after an apostrophe on a name (Ayşe'nin, İstanbul'da, Türkiye'ye). */
-const NAME_SUFFIX = /^(?:y?[ae]|y?[ıiuü]|n?[ıiuü]n|n?[dt][ae]n?|y?l[ae]|l[ae]r\p{L}*|[ıiuü]m|s[ıiuü]|y[ıiuü]m|d[ıiuü]r|t[ıiuü]r|ki)$/u;
+// Also "to be" after a name or nationality (Türk'üm, Alman'sınız, Türk'müş, Ankara'daydı).
+const NAME_SUFFIX = /^(?:y?[ae]|y?[ıiuü]|n?[ıiuü]n|n?[dt][ae]n?|y?l[ae]|l[ae]r\p{L}*|[ıiuü]m|s[ıiuü]|y[ıiuü]m|d[ıiuü]r|t[ıiuü]r|ki|y?[ıiuü]z|s[ıiuü]n(?:[ıiuü]z)?|y?[dt][ıiuü][mnk]?|y?m[ıiuü]ş|y?s[ae]|y?ken)$/u;
 
 /** A word the dictionary does not list that is a known word plus suffixes no table has (evdeyim, öğretmendir, evdeki). */
 function trKnown(dict: Dict, w: string): boolean {
@@ -61,10 +62,21 @@ function trKnown(dict: Dict, w: string): boolean {
   return NAME_SUFFIX.test(k) || stems(k).some((s) => dict.has(s));
 }
 
+/** The question particle in its four harmony forms with personal endings, and değil with its endings. */
+function particleForms(): Record<string, string[]> {
+  const mi = ["mi", "mı", "mu", "mü"].flatMap((m) => {
+    const v = m[1];
+    return [m, `${m}y${v}m`, `${m}s${v}n`, `${m}y${v}z`, `${m}s${v}n${v}z`, `${m}d${v}r`, `${m}yd${v}`, `${m}ym${v}ş`];
+  });
+  const degil = ["im", "sin", "iz", "siniz", "ler", "dir", "di", "dim", "din", "dik", "diniz", "diler", "miş", "se", "ken"].map((e) => `değil${e}`);
+  return { mi, değil: degil };
+}
+
 const NUMBERS = ["bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan", "yüz", "bin"];
 
 export const tr: LanguageTools = {
   written: nfc,
+  tablePos: ["noun", "verb"],
   convertForms: (pos, e) => (pos === "noun" ? trNoun(e) : pos === "verb" ? trVerb(e) : { kind: "none" }),
 
   typoHint: "Turkish letters (ı/i, ş, ğ, ü, ö, ç)?",
@@ -88,7 +100,10 @@ export const tr: LanguageTools = {
   // Verbs show their stem, which may soften (etmek → ederim) or lose a final vowel (başlamak → başlıyor, yemek → yiyor).
   headwordStems(e) {
     const word = key("tr", e.lemma.split(" ").pop()!);
-    if (e.pos !== "verb" || !/m[ae]k$/.test(word)) return [word.slice(0, Math.max(3, word.length - 3))];
+    const plain = word.slice(0, Math.max(3, word.length - 3));
+    // Nouns that drop a vowel or soften before a suffix show the stem of their accusative (oğul → oğlu → oğl-, akıl → akl-).
+    if (e.forms.kind === "tr-noun") return [plain, key("tr", e.forms.singular.acc).replace(/y?[ıiuü]$/, "")];
+    if (e.pos !== "verb" || !/m[ae]k$/.test(word)) return [plain];
     const stem = word.slice(0, -3);
     const out = [stem];
     if (/t$/.test(stem)) out.push(stem.slice(0, -1) + "d");
@@ -96,6 +111,7 @@ export const tr: LanguageTools = {
     return out;
   },
   stems: (w) => stems(key("tr", w)),
+  extraForms: particleForms(),
   ordinals: Object.fromEntries(NUMBERS.map((n) => [n, [ordinal(n)]])),
   // Endings after an apostrophe (Ayşe'nin) are split off by the tokeniser: they need no gloss.
   clitic: (w) => NAME_SUFFIX.test(key("tr", w)),

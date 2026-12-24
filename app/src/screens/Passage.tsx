@@ -110,7 +110,7 @@ export default function Passage({ id }: { id?: string }) {
   return (
     <>
       <TopBar title={text.title} onBack />
-      <main className="page full">
+      <main className="page">
         <div className="stack" style={{ gap: 6 }}>
           <div className="row small muted">
             <LevelBadge level={text.level} />

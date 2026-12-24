@@ -27,7 +27,7 @@ export default function Lesson({ id }: { id?: string }) {
   return (
     <>
       <TopBar title={lesson.title} onBack />
-      <main className="page full">
+      <main className="page">
         <div className="stack" style={{ gap: 6 }}>
           <div className="row small muted">
             <LevelBadge level={lesson.level} />

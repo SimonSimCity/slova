@@ -41,7 +41,7 @@ export function dictionaryIssues(course: CourseId, text: string): { unknown: str
   const lang = TOOLS[course];
   const out = { unknown: [] as string[], stress: [] as string[] };
   if (!dict) return out;
-  for (const w of text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? []) {
+  for (const w of text.replace(/(?<=\p{L})['’]\p{L}+/gu, "").match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? []) {
     if (w[0] !== w[0].toLowerCase()) continue; // names, and sentence starts (too many names among them)
     const variants = dict.get(key(course, w));
     if (!variants) {

@@ -108,10 +108,22 @@ export function ordinal(n: string): string {
 // (-li, -siz, -lik, -ci, -ce). Each must leave at least two letters.
 const SUFFIXES = [
   // Case endings, also after a possessive or participle (olduğumu, durduğunda, gelmeyeceğinden, kitabını).
-  /(?:n?[ıiuü]n|n?[dt][ae]n|n?[dt][ae]|n?[ae]|y[ae]|n?[ıiuü]|y[ıiuü])$/,
+  /(?:[ıiuü]n|[dt][ae]n|[dt][ae]|[ae]|y[ae]|[ıiuü]|y[ıiuü])$/,
+  // ... with the n that follows a 3rd person possessive (evinden → evi); a separate pattern, so dünden is dün + den.
+  /(?<=[aeıioöuü])n(?:[ıiuü]n|[dt][ae]n|[dt][ae]|[ae]|[ıiuü])$/,
   // Possessives after a vowel (arabam, arabamız) and -lArI.
   /(?<=[aeıioöuü])(?:m|n|m[ıiuü]z|n[ıiuü]z)$/,
   /l[ae]r[ıiuü]$/,
+  // The 3rd person possessive after a vowel (süresi, girmesi, bürosunda → bürosu → büro).
+  /(?<=[aeıioöuü])s[ıiuü]$/,
+  // Verb forms on derived stems no table lists: the aorist (olabilir, oynatmaz), -(y)Abil, -(I)yor (bekleniyor),
+  // and the passive or reflexive -(I)l / -(I)n (beklen → bekle).
+  /(?:[ae]r|[ıiuü]r|(?<=[aeıioöuü])r|m[ae]z)$/,
+  /y?[ae]bil$/,
+  // The future and its participle on derived stems (yapılacak → yapıl → yap, kesilecek).
+  /y?[ae]c[ae]k$/,
+  /[ıiuü]?yor$/,
+  /[ıiuü]?[ln]$/,
   // The verbal noun -mA (gitmemeye → gitmeme → gitme).
   /m[ae]$/,
   /(?:y?[ıiuü]m|s[ıiuü]n|y?[ıiuü]z|s[ıiuü]n[ıiuü]z|l[ae]r)$/,
@@ -145,10 +157,11 @@ export function stems(word: string): string[] {
     for (const w of frontier)
       for (const re of SUFFIXES) {
         const m = w.match(re);
-        if (!m || m.index! < 2) continue;
+        // At least two letters must remain, except the pronoun o (odur).
+        if (!m || (m.index! < 2 && w.slice(0, m.index) !== "o")) continue;
         const s = w.slice(0, m.index);
-        // The suffix must follow vowel harmony (evler, not evlar); -ki keeps its i (yarınki).
-        if (!/^k[iü]$/.test(m[0]) && !harmonizes(s, m[0])) continue;
+        // The suffix must follow vowel harmony (evler, not evlar); -ki, -ken and -yor do not change (yarınki, uzaktayken).
+        if (!/^(?:k[iü]|y?ken|[ıiuü]?yor)$/.test(m[0]) && !harmonizes(s, m[0])) continue;
         // A k that softened before the suffix's vowel comes back (gideceğim → gidecek, çocuğu → çocuk).
         for (const c of /ğ$/.test(s) ? [s, s.slice(0, -1) + "k"] : [s]) {
           if (seen.has(c)) continue;

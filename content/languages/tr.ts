@@ -26,6 +26,8 @@ Explanations: point out the vowel harmony of the word's suffixes where it surpri
 
 "government" (verbs only): the case of the object, with the suffix and the case name: "-i (accusative)", "-e (dative)", "-de (locative)", "-den (ablative)", "ile (with)"; null if the verb takes no object.
 
+Part of speech: Wiktionary files many Turkish adjectives, adverbs and interjections as nouns (eski, açık, geri, merhaba). When a word is mainly used as something else, set "correctPos" (eski: adj, geri: adv, merhaba: interj); its table then goes away (adjectives and adverbs have none). Keep one card per word: when the corrected part of speech already has a card in the course, drop this lemma instead.
+
 If the task says a lemma has no inflection table, write "forms" yourself: nouns "tr-noun" (singular and plural: nom, acc (definite accusative), dat, loc, abl, gen; possessive: one thing possessed, sg1 kitabım … pl3 kitapları; plural or possessive null where they do not exist); verbs "tr-verb" (present continuous, past and future for all persons, aorist 3rd person singular positive and negative, negative present and past 3rd person singular, imperative singular and plural). Adjectives and other words have no table ("none").`,
   official: {
     coreLists: "Turkish learner vocabulary (Marmara University A1-A2 lists, Maarif programme)",

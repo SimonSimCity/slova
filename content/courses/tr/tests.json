@@ -1,0 +1,3235 @@
+{
+ "schemaVersion": 1,
+ "course": "tr",
+ "model": "Skills tested by MEB's Türkçe Dil Yeterlikleri Sınavı (TDYS, bands A1-B1): reading, listening, writing and speaking, plus a vocabulary and grammar part.",
+ "tests": [
+  {
+   "id": "tr:test:a1",
+   "course": "tr",
+   "level": "A1",
+   "grammar": [
+    {
+     "text": "Bu ___ çok eski.",
+     "en": "These books are very old.",
+     "options": [
+      "kitaplar",
+      "kitapler",
+      "kitablar"
+     ],
+     "answer": 0,
+     "explain": "The last vowel of *kitap* is the back vowel *a*, so the plural is *-lar*, and *p* stays hard before a consonant: *kitaplar*.",
+     "lesson": "tr:g:alphabet-harmony"
+    },
+    {
+     "text": "Siz Türk ___?",
+     "en": "Are you Turkish?",
+     "options": [
+      "musunuz",
+      "misiniz",
+      "mısınız",
+      "müsünüz"
+     ],
+     "answer": 3,
+     "explain": "The question particle follows the last vowel of *Türk*, the rounded front *ü*, so it is *mü* + *-sünüz*: *müsünüz*.",
+     "lesson": "tr:g:to-be"
+    },
+    {
+     "text": "Annem ___, yemek yapıyor.",
+     "en": "My mother is in the kitchen, she is cooking.",
+     "options": [
+      "mutfakta",
+      "mutfakda",
+      "mutfağda"
+     ],
+     "answer": 0,
+     "explain": "*Mutfak* ends in the hard consonant *k*, so the locative is *-ta*, and *k* does not soften before a consonant: *mutfakta*.",
+     "lesson": "tr:g:locative-var-yok"
+    },
+    {
+     "text": "Cumartesi ailemle ___ gidiyorum.",
+     "en": "On Saturday I am going to Antalya with my family.",
+     "options": [
+      "Antalya'ya",
+      "Antalya'a",
+      "Antalya'da",
+      "Antalya'yı"
+     ],
+     "answer": 0,
+     "explain": "*Gitmek* takes the dative of the place you go to, and after a vowel the dative needs the buffer *y*: *Antalya'ya*.",
+     "lesson": "tr:g:dative-ablative"
+    },
+    {
+     "text": "Çok sıcak, lütfen ___ açar mısın?",
+     "en": "It is very hot, could you please open the window?",
+     "options": [
+      "pencereyi",
+      "pencere",
+      "pencereye",
+      "pencerei"
+     ],
+     "answer": 0,
+     "explain": "A definite object takes the accusative, and after a vowel it needs the buffer *y*: *pencereyi*.",
+     "lesson": "tr:g:accusative"
+    },
+    {
+     "text": "Benim ___ hasta, bugün okula gitmiyor.",
+     "en": "My child is ill, he is not going to school today.",
+     "options": [
+      "çocuğum",
+      "çocukum",
+      "çocuğu",
+      "çocuğun"
+     ],
+     "answer": 0,
+     "explain": "*Benim* needs the ending *-um*, and the final *k* of *çocuk* softens to *ğ* before a vowel: *çocuğum*.",
+     "lesson": "tr:g:possessive"
+    },
+    {
+     "text": "___ evi okula çok yakın.",
+     "en": "Ayşe's house is very close to the school.",
+     "options": [
+      "Ayşe'nin",
+      "Ayşe'in",
+      "Ayşe'yi",
+      "Ayşe'de"
+     ],
+     "answer": 0,
+     "explain": "The owner takes the genitive, which is *-nin* after a vowel, written after an apostrophe on a name: *Ayşe'nin evi*.",
+     "lesson": "tr:g:genitive-compounds"
+    },
+    {
+     "text": "Ahmet şimdi durakta seni ___.",
+     "en": "Ahmet is waiting for you at the bus stop now.",
+     "options": [
+      "bekliyor",
+      "bekleyor",
+      "bekleiyor"
+     ],
+     "answer": 0,
+     "explain": "The final vowel of the stem *bekle-* drops before *-iyor*, which follows the harmony of the *e* before it: *bekliyor*.",
+     "lesson": "tr:g:present-continuous"
+    },
+    {
+     "text": "Dün akşam babam çok güzel bir yemek ___.",
+     "en": "Yesterday evening my father made a very nice meal.",
+     "options": [
+      "yaptı",
+      "yapdı",
+      "yapıyor"
+     ],
+     "answer": 0,
+     "explain": "*Dün akşam* needs the past, and after the hard consonant *p* the past ending is *-tı*: *yaptı*.",
+     "lesson": "tr:g:past-di"
+    },
+    {
+     "text": "Yarın sabah erken ___, çünkü uçağım saat yedide.",
+     "en": "Tomorrow morning I will get up early, because my plane is at seven.",
+     "options": [
+      "kalkacağım",
+      "kalkacakım",
+      "kalktım"
+     ],
+     "answer": 0,
+     "explain": "*Yarın* needs the future, and the *k* of *-acak* becomes *ğ* before the vowel of *-ım*: *kalkacağım*.",
+     "lesson": "tr:g:future"
+    },
+    {
+     "text": "Bu otobüs her sabah saat yedide ___.",
+     "en": "This bus comes every morning at seven.",
+     "options": [
+      "gelir",
+      "geler",
+      "gelar"
+     ],
+     "answer": 0,
+     "explain": "*Gelmek* is one of the thirteen one-syllable verbs whose aorist takes *-ir*, not *-er*: *gelir*.",
+     "lesson": "tr:g:aorist"
+    },
+    {
+     "text": "Hava çok güzel, parka ___!",
+     "en": "The weather is lovely, let's go to the park!",
+     "options": [
+      "gidelim",
+      "gitelim",
+      "gidalım"
+     ],
+     "answer": 0,
+     "explain": "'Let's' is *-elim* after a front vowel, and the *t* of *git-* softens to *d* before a vowel: *gidelim*.",
+     "lesson": "tr:g:imperative-optative"
+    },
+    {
+     "text": "Evimiz ___ katta.",
+     "en": "Our flat is on the third floor.",
+     "options": [
+      "üçüncü",
+      "üçünci",
+      "üçüncı"
+     ],
+     "answer": 0,
+     "explain": "The ordinal ending follows the rounded front vowel *ü* of *üç*: *üç* + *-üncü* = *üçüncü*.",
+     "lesson": "tr:g:numbers-time"
+    },
+    {
+     "text": "Oğlum futbol ___ çok seviyor.",
+     "en": "My son loves playing football.",
+     "options": [
+      "oynamayı",
+      "oynamak",
+      "oynamaya",
+      "oynamaktan"
+     ],
+     "answer": 0,
+     "explain": "*Sevmek* takes a definite object, so the verb noun is in the accusative: *oynamayı sevmek*.",
+     "lesson": "tr:g:wants-likes"
+    },
+    {
+     "text": "İstanbul ___ büyük.",
+     "en": "Istanbul is bigger than Ankara.",
+     "options": [
+      "Ankara'dan",
+      "Ankara'da",
+      "Ankara'ya",
+      "Ankara'nın"
+     ],
+     "answer": 0,
+     "explain": "In a comparison the thing compared with takes the ablative, 'than' = *-dan*: *Ankara'dan büyük*.",
+     "lesson": "tr:g:comparison-linking"
+    },
+    {
+     "text": "Teşekkür ederim! — Bir şey ___.",
+     "en": "Thank you! — You're welcome.",
+     "options": [
+      "değil",
+      "yok",
+      "var"
+     ],
+     "answer": 0,
+     "explain": "The usual reply to thanks is the fixed phrase *Bir şey değil*, literally 'it is nothing'.",
+     "lesson": null
+    },
+    {
+     "text": "Kahvaltıda peynir, zeytin ve ___ yiyorum.",
+     "en": "For breakfast I eat cheese, olives and bread.",
+     "options": [
+      "ekmek",
+      "su",
+      "çay"
+     ],
+     "answer": 0,
+     "explain": "*Yemek* 'to eat' fits only *ekmek* 'bread'; water and tea are drunk (*içmek*).",
+     "lesson": null
+    },
+    {
+     "text": "Hastayım, bugün ___ gidiyorum.",
+     "en": "I am ill, I am going to the doctor today.",
+     "options": [
+      "doktora",
+      "sinemaya",
+      "bankaya"
+     ],
+     "answer": 0,
+     "explain": "Someone who is ill (*hasta*) goes to the doctor: *doktora*.",
+     "lesson": null
+    },
+    {
+     "text": "Bugün hava çok ___, denize gidelim!",
+     "en": "The weather is very hot today, let's go to the sea!",
+     "options": [
+      "sıcak",
+      "soğuk",
+      "yağmurlu"
+     ],
+     "answer": 0,
+     "explain": "Going to the sea suits hot weather: *sıcak* 'hot', not *soğuk* 'cold' or *yağmurlu* 'rainy'.",
+     "lesson": null
+    },
+    {
+     "text": "Bu ayakkabılar çok ___, daha ucuz bir şey var mı?",
+     "en": "These shoes are very expensive, is there anything cheaper?",
+     "options": [
+      "pahalı",
+      "ucuz",
+      "küçük"
+     ],
+     "answer": 0,
+     "explain": "Asking for something cheaper (*daha ucuz*) means these shoes are *pahalı* 'expensive'.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "tr:a1:r01",
+     "kind": "message",
+     "title": "Emre'den mesaj",
+     "paragraphs": [
+      {
+       "text": "Merhaba Deniz! Bugün çok işim var. Saat altıda değil, yedide geliyorum. Seni sinemanın önünde değil, kafede bekliyorum. Kafe sinemanın yanında.",
+       "en": "Hi Deniz! I have a lot of work today. I am coming at seven, not at six. I will wait for you in the café, not in front of the cinema. The café is next to the cinema."
+      },
+      {
+       "text": "Film saat sekizde başlıyor. Biletleri ben alıyorum. Görüşürüz! Emre",
+       "en": "The film starts at eight. I am buying the tickets. See you! Emre"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Emre saat kaçta geliyor?",
+       "en": "What time is Emre coming?",
+       "options": [
+        "Altıda.",
+        "Yedide.",
+        "Sekizde."
+       ],
+       "answer": 1,
+       "explain": "Emre writes *Saat altıda değil, yedide geliyorum*: at seven, not at six; eight is when the film starts."
+      },
+      {
+       "question": "Emre Deniz'i nerede bekliyor?",
+       "en": "Where is Emre waiting for Deniz?",
+       "options": [
+        "Sinemanın önünde.",
+        "Kafede.",
+        "İşte."
+       ],
+       "answer": 1,
+       "explain": "*Seni sinemanın önünde değil, kafede bekliyorum*: in the café, not in front of the cinema."
+      },
+      {
+       "question": "Biletleri kim alıyor?",
+       "en": "Who is buying the tickets?",
+       "options": [
+        "Emre.",
+        "Deniz.",
+        "Emre'nin arkadaşı."
+       ],
+       "answer": 0,
+       "explain": "*Biletleri ben alıyorum* is written by Emre, so Emre buys them."
+      }
+     ]
+    },
+    {
+     "id": "tr:a1:r02",
+     "kind": "notice",
+     "title": "Su yok!",
+     "paragraphs": [
+      {
+       "text": "Sevgili komşular, 12 Mart Pazartesi günü saat dokuzdan on ikiye kadar suyumuz yok. Lütfen pazar akşamı su alın. Saat on ikiden sonra su var.",
+       "en": "Dear neighbours, on Monday 12 March we have no water from nine to twelve o'clock. Please buy water on Sunday evening. After twelve o'clock there is water."
+      },
+      {
+       "text": "Sorular için Kemal Bey'i arayın: 0532 418 27 63. Teşekkürler!",
+       "en": "For questions call Mr Kemal: 0532 418 27 63. Thank you!"
+      }
+     ],
+     "glossary": [
+      {
+       "form": "komşular",
+       "lemma": "komşu",
+       "en": "neighbours"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Hangi gün su yok?",
+       "en": "On which day is there no water?",
+       "options": [
+        "Pazar günü.",
+        "Pazartesi günü.",
+        "Salı günü."
+       ],
+       "answer": 1,
+       "explain": "The water is off on *12 Mart pazartesi günü*; on Sunday evening people should buy water."
+      },
+      {
+       "question": "Su saat kaçtan sonra var?",
+       "en": "From what time on is there water again?",
+       "options": [
+        "Saat dokuzdan sonra.",
+        "Saat on ikiden sonra.",
+        "Saat on dörtten sonra."
+       ],
+       "answer": 1,
+       "explain": "*Saat on ikiden sonra su var*: the water is off from nine and back after twelve."
+      },
+      {
+       "question": "Sorular için kimi arıyoruz?",
+       "en": "Whom do we call with questions?",
+       "options": [
+        "Kemal Bey'i.",
+        "Ayten Hanım'ı.",
+        "Mehmet Bey'i."
+       ],
+       "answer": 0,
+       "explain": "The notice says *Sorular için Kemal Bey'i arayın*."
+      }
+     ]
+    },
+    {
+     "id": "tr:a1:r03",
+     "kind": "email",
+     "title": "Bu hafta derse gelmiyorum",
+     "paragraphs": [
+      {
+       "text": "Merhaba Ayten Hanım,",
+       "en": "Hello Mrs Ayten,"
+      },
+      {
+       "text": "ben Lisa. Salı ve perşembe akşamları Türkçe dersine geliyorum. Bu hafta salı günü derse gelmiyorum, çünkü annem Almanya'dan geliyor ve onu havaalanından alıyorum. Perşembe günü geliyorum. Ödev var mı?",
+       "en": "this is Lisa. I come to the Turkish class on Tuesday and Thursday evenings. This week I am not coming to the class on Tuesday, because my mother is coming from Germany and I am picking her up from the airport. I am coming on Thursday. Is there any homework?"
+      },
+      {
+       "text": "Teşekkürler, Lisa",
+       "en": "Thanks, Lisa"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Lisa neden salı günü derse gelmiyor?",
+       "en": "Why is Lisa not coming to the class on Tuesday?",
+       "options": [
+        "Hasta.",
+        "Annesi geliyor.",
+        "Çok işi var."
+       ],
+       "answer": 1,
+       "explain": "She writes *çünkü annem Almanya'dan geliyor*: her mother is arriving and she picks her up."
+      },
+      {
+       "question": "Lisa'nın annesi nereden geliyor?",
+       "en": "Where is Lisa's mother coming from?",
+       "options": [
+        "Almanya'dan.",
+        "İngiltere'den.",
+        "İstanbul'dan."
+       ],
+       "answer": 0,
+       "explain": "*Annem Almanya'dan geliyor*: from Germany."
+      },
+      {
+       "question": "Lisa bu hafta derse ne zaman geliyor?",
+       "en": "When is Lisa coming to the class this week?",
+       "options": [
+        "Salı günü.",
+        "Perşembe günü.",
+        "Cumartesi günü."
+       ],
+       "answer": 1,
+       "explain": "She misses Tuesday and writes *Perşembe günü geliyorum*."
+      }
+     ]
+    },
+    {
+     "id": "tr:a1:r04",
+     "kind": "notice",
+     "title": "Deniz Lokantası",
+     "paragraphs": [
+      {
+       "text": "Deniz Lokantası salıdan pazara 11.00'den 23.00'e kadar açık. Pazartesi kapalı.",
+       "en": "Deniz Restaurant is open from Tuesday to Sunday from 11:00 to 23:00. Closed on Monday."
+      },
+      {
+       "text": "Öğle yemeği: çorba, pilav ve salata, 250 lira! Çocuklar için menü var. Bahçemiz büyük ve güzel. Telefon: 0232 455 18 90",
+       "en": "Lunch: soup, rice and salad, 250 lira! There is a menu for children. Our garden is big and lovely. Phone: 0232 455 18 90"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Deniz Lokantası hangi gün kapalı?",
+       "en": "On which day is the restaurant closed?",
+       "options": [
+        "Pazartesi.",
+        "Salı.",
+        "Pazar."
+       ],
+       "answer": 0,
+       "explain": "*Pazartesi kapalı*; it is open from Tuesday to Sunday."
+      },
+      {
+       "question": "Öğle yemeği kaç lira?",
+       "en": "How many lira is lunch?",
+       "options": [
+        "150 lira.",
+        "250 lira.",
+        "350 lira."
+       ],
+       "answer": 1,
+       "explain": "Soup, rice and salad cost *250 lira*."
+      },
+      {
+       "question": "Deniz Lokantası hangi saatlerde açık?",
+       "en": "At what times is the restaurant open?",
+       "options": [
+        "11.00'den 23.00'e kadar.",
+        "10.00'dan 22.00'ye kadar.",
+        "12.00'den 24.00'e kadar."
+       ],
+       "answer": 0,
+       "explain": "The notice says *11.00'den 23.00'e kadar açık*."
+      }
+     ]
+    },
+    {
+     "id": "tr:a1:r05",
+     "kind": "story",
+     "title": "Benim işim",
+     "paragraphs": [
+      {
+       "text": "Benim adım Murat, otuz beş yaşındayım. Taksi şoförüyüm. Her gün sabah yedide evden çıkarım ve akşam yedide eve gelirim.",
+       "en": "My name is Murat, I am thirty-five years old. I am a taxi driver. Every day I leave home at seven in the morning and come home at seven in the evening."
+      },
+      {
+       "text": "İstanbul'da çok araba var, ama işimi seviyorum. Turistler bana çok soru soruyor. Hafta sonu çalışmıyorum, ailemle denize gidiyorum.",
+       "en": "There are a lot of cars in Istanbul, but I love my job. Tourists ask me a lot of questions. At the weekend I don't work, I go to the sea with my family."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Murat'ın işi ne?",
+       "en": "What is Murat's job?",
+       "options": [
+        "Taksi şoförü.",
+        "Öğretmen.",
+        "Doktor."
+       ],
+       "answer": 0,
+       "explain": "He says *Taksi şoförüyüm*: I am a taxi driver."
+      },
+      {
+       "question": "Murat akşam saat kaçta eve geliyor?",
+       "en": "What time does Murat come home in the evening?",
+       "options": [
+        "Altıda.",
+        "Yedide.",
+        "Sekizde."
+       ],
+       "answer": 1,
+       "explain": "*Akşam yedide eve gelirim*: at seven in the evening."
+      },
+      {
+       "question": "Murat hafta sonu ne yapıyor?",
+       "en": "What does Murat do at the weekend?",
+       "options": [
+        "Çalışıyor.",
+        "Ailesiyle denize gidiyor.",
+        "Evde uyuyor."
+       ],
+       "answer": 1,
+       "explain": "*Hafta sonu çalışmıyorum, ailemle denize gidiyorum*: he goes to the sea with his family."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "tr:a1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "İzmir otobüsü bugün saat on ikide değil, on iki buçukta kalkıyor.",
+       "en": "The İzmir bus leaves today not at twelve but at half past twelve."
+      },
+      {
+       "speaker": "A",
+       "text": "Bursa otobüsü saat birde kalkıyor.",
+       "en": "The Bursa bus leaves at one o'clock."
+      }
+     ],
+     "question": "İzmir otobüsü bugün saat kaçta kalkıyor?",
+     "en": "What time does the İzmir bus leave today?",
+     "options": [
+      "Saat on ikide.",
+      "Saat on iki buçukta.",
+      "Saat birde."
+     ],
+     "answer": 1,
+     "explain": "Today the İzmir bus leaves at half past twelve, not at twelve; one o'clock is the Bursa bus."
+    },
+    {
+     "id": "tr:a1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba Mehmet Bey, ben Zeynep. Hastaneden arıyorum.",
+       "en": "Hello Mr Mehmet, this is Zeynep. I'm calling from the hospital."
+      },
+      {
+       "speaker": "A",
+       "text": "Doktor Yılmaz salı günü hastanede değil.",
+       "en": "Doctor Yılmaz is not at the hospital on Tuesday."
+      },
+      {
+       "speaker": "A",
+       "text": "Lütfen perşembe günü gelin, saat on birde. Teşekkürler!",
+       "en": "Please come on Thursday, at eleven o'clock. Thank you!"
+      }
+     ],
+     "question": "Mehmet Bey ne zaman hastaneye gidecek?",
+     "en": "When will Mr Mehmet go to the hospital?",
+     "options": [
+      "Salı günü, saat on birde.",
+      "Perşembe günü, saat on birde.",
+      "Perşembe günü, saat birde."
+     ],
+     "answer": 1,
+     "explain": "The doctor is not there on Tuesday, so Mehmet comes on Thursday at eleven (on bir), not at one (bir)."
+    },
+    {
+     "id": "tr:a1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bu mavi gömlek kaç lira?",
+       "en": "How much is this blue shirt?"
+      },
+      {
+       "speaker": "B",
+       "text": "Dört yüz lira. Beyaz gömlek de var, o üç yüz elli lira.",
+       "en": "Four hundred lira. There is also a white shirt, that one is three hundred and fifty lira."
+      },
+      {
+       "speaker": "A",
+       "text": "Tamam, beyazı alıyorum.",
+       "en": "OK, I'll take the white one."
+      }
+     ],
+     "question": "Beyaz gömlek kaç lira?",
+     "en": "How much is the white shirt?",
+     "options": [
+      "Dört yüz lira.",
+      "Üç yüz elli lira.",
+      "Üç yüz lira."
+     ],
+     "answer": 1,
+     "explain": "The white shirt costs three hundred and fifty lira; four hundred is the blue one."
+    },
+    {
+     "id": "tr:a1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Alo Ayşe, neredesin? Evde misin?",
+       "en": "Hello Ayşe, where are you? Are you at home?"
+      },
+      {
+       "speaker": "B",
+       "text": "Hayır, evde değilim. Şimdi otobüsteyim.",
+       "en": "No, I'm not at home. I'm on the bus now."
+      },
+      {
+       "speaker": "B",
+       "text": "Önce markete gidiyorum, sonra eve geleceğim.",
+       "en": "First I'm going to the supermarket, then I'll come home."
+      }
+     ],
+     "question": "Ayşe şimdi nerede?",
+     "en": "Where is Ayşe now?",
+     "options": [
+      "Evde.",
+      "Otobüste.",
+      "Markette."
+     ],
+     "answer": 1,
+     "explain": "Ayşe says otobüsteyim, 'I'm on the bus'; she goes to the supermarket later and comes home after that."
+    },
+    {
+     "id": "tr:a1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Deniz, cuma akşamı bize yemeğe gelir misin?",
+       "en": "Deniz, will you come to us for dinner on Friday evening?"
+      },
+      {
+       "speaker": "B",
+       "text": "Cuma akşamı çalışıyorum. Cumartesi olur mu?",
+       "en": "I'm working on Friday evening. Is Saturday OK?"
+      },
+      {
+       "speaker": "A",
+       "text": "Olur. Cumartesi saat yedide bekliyoruz.",
+       "en": "That's fine. We expect you on Saturday at seven."
+      }
+     ],
+     "question": "Deniz hangi gün yemeğe gidiyor?",
+     "en": "On which day is Deniz going to the dinner?",
+     "options": [
+      "Cuma.",
+      "Cumartesi.",
+      "Pazar."
+     ],
+     "answer": 1,
+     "explain": "Deniz works on Friday evening, so the dinner moves to Saturday at seven."
+    },
+    {
+     "id": "tr:a1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Affedersiniz, eczane nerede?",
+       "en": "Excuse me, where is the pharmacy?"
+      },
+      {
+       "speaker": "B",
+       "text": "Eczane bu sokakta. Market solda.",
+       "en": "The pharmacy is on this street. The supermarket is on the left."
+      },
+      {
+       "speaker": "B",
+       "text": "Eczane sağda, okulun yanında.",
+       "en": "The pharmacy is on the right, next to the school."
+      }
+     ],
+     "question": "Eczane nerede?",
+     "en": "Where is the pharmacy?",
+     "options": [
+      "Solda, marketin yanında.",
+      "Sağda, okulun yanında.",
+      "Sağda, marketin yanında."
+     ],
+     "answer": 1,
+     "explain": "The pharmacy is on the right, next to the school; the supermarket is on the left."
+    },
+    {
+     "id": "tr:a1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Selma Hanım, ne iş yapıyorsunuz?",
+       "en": "Mrs Selma, what do you do for a living?"
+      },
+      {
+       "speaker": "B",
+       "text": "Ben doktorum.",
+       "en": "I'm a doctor."
+      },
+      {
+       "speaker": "A",
+       "text": "Eşiniz de doktor mu?",
+       "en": "Is your husband a doctor too?"
+      },
+      {
+       "speaker": "B",
+       "text": "Hayır, eşim doktor değil. O öğretmen.",
+       "en": "No, my husband isn't a doctor. He's a teacher."
+      }
+     ],
+     "question": "Selma Hanım'ın eşi ne iş yapıyor?",
+     "en": "What does Mrs Selma's husband do?",
+     "options": [
+      "Doktor.",
+      "Öğretmen.",
+      "Garson."
+     ],
+     "answer": 1,
+     "explain": "Selma is the doctor; her husband is not (doktor değil), he is a teacher."
+    },
+    {
+     "id": "tr:a1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Emre, dün akşam sinemaya gittin mi?",
+       "en": "Emre, did you go to the cinema last night?"
+      },
+      {
+       "speaker": "B",
+       "text": "Hayır, gitmedim. Evdeydim.",
+       "en": "No, I didn't. I was at home."
+      },
+      {
+       "speaker": "B",
+       "text": "Önce yemek yaptım, sonra kitap okudum.",
+       "en": "First I cooked, then I read a book."
+      }
+     ],
+     "question": "Emre dün akşam ne yaptı?",
+     "en": "What did Emre do last night?",
+     "options": [
+      "Sinemaya gitti.",
+      "Yemek yaptı ve kitap okudu.",
+      "Yemek yedi ve televizyon izledi."
+     ],
+     "answer": 1,
+     "explain": "Emre did not go to the cinema (gitmedim); he stayed at home, cooked and read a book."
+    },
+    {
+     "id": "tr:a1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba Elif, ben Burak. Yarın kahvaltıya geliyor musun?",
+       "en": "Hi Elif, it's Burak. Are you coming to breakfast tomorrow?"
+      },
+      {
+       "speaker": "A",
+       "text": "Kahvaltı saat onda değil, on birde.",
+       "en": "Breakfast is not at ten but at eleven."
+      },
+      {
+       "speaker": "A",
+       "text": "Adresim Çiçek Sokak, numara on beş. Görüşürüz!",
+       "en": "My address is Çiçek Street, number fifteen. See you!"
+      }
+     ],
+     "question": "Burak'ın evi kaç numara?",
+     "en": "What number is Burak's house?",
+     "options": [
+      "On.",
+      "On bir.",
+      "On beş."
+     ],
+     "answer": 2,
+     "explain": "The house is number fifteen (on beş); ten and eleven are the times of the breakfast."
+    },
+    {
+     "id": "tr:a1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "İyi akşamlar, adım Ahmet Aydın. Rezervasyonum var.",
+       "en": "Good evening, my name is Ahmet Aydın. I have a reservation."
+      },
+      {
+       "speaker": "B",
+       "text": "İyi akşamlar, Ahmet Bey. Odanız üçüncü katta, oda numaranız üç yüz on iki.",
+       "en": "Good evening, Mr Ahmet. Your room is on the third floor, your room number is three hundred and twelve."
+      },
+      {
+       "speaker": "A",
+       "text": "Kahvaltı saat kaçta?",
+       "en": "What time is breakfast?"
+      },
+      {
+       "speaker": "B",
+       "text": "Kahvaltı yedide başlıyor, onda bitiyor.",
+       "en": "Breakfast starts at seven and ends at ten."
+      }
+     ],
+     "question": "Ahmet Bey'in oda numarası kaç?",
+     "en": "What is Mr Ahmet's room number?",
+     "options": [
+      "Üç yüz on iki.",
+      "Üç yüz yirmi.",
+      "İki yüz on iki."
+     ],
+     "answer": 0,
+     "explain": "The receptionist says üç yüz on iki, 312, on the third floor."
+    }
+   ],
+   "writing": [
+    {
+     "id": "tr:a1:w01",
+     "title": "Cumartesi sinemaya gidelim mi?",
+     "task": "Cumartesi günü bir arkadaşınızla sinemaya gitmek istiyorsunuz. Arkadaşınıza bir mesaj yazın. Mesajda gün, saat ve yer yazın ve arkadaşınıza bir soru sorun.",
+     "taskEn": "You want to go to the cinema with a friend on Saturday. Write a message to your friend. Write the day, the time and the place, and ask your friend a question.",
+     "minWords": 20,
+     "maxWords": 50,
+     "minutes": 10,
+     "sample": "Merhaba Elif!\n\nCumartesi akşamı sinemaya gidelim mi? Yeni bir film var. Film saat sekizde başlıyor. Saat yedi buçukta sinemanın önünde olalım. Sonra bir restoranda yemek yiyelim. Sen ne düşünüyorsun? Geliyor musun?\n\nGörüşürüz,\nZeynep",
+     "sampleEn": "Hi Elif!\n\nShall we go to the cinema on Saturday evening? There's a new film. The film starts at eight. Let's be in front of the cinema at half past seven. Then let's eat at a restaurant. What do you think? Are you coming?\n\nSee you,\nZeynep",
+     "checklist": [
+      "Greets your friend and signs with your name",
+      "Gives the day and the time (*cumartesi akşamı*, *saat sekizde*, *yedi buçukta*)",
+      "Says where you meet, with the locative *-DA* (*sinemanın önünde*)",
+      "Makes a suggestion with *-(y)AlIm* (*gidelim*, *yiyelim*)",
+      "Asks at least one question with *mı / mi / mu / mü*, written as a separate word (*Geliyor musun?*)"
+     ]
+    },
+    {
+     "id": "tr:a1:w02",
+     "title": "Tatilden bir mesaj",
+     "task": "Tatildesiniz. Bir arkadaşınıza mesaj yazın: Neredesiniz, kiminlesiniz? Otel nasıl? Hava nasıl? Dün ne yaptınız? Yarın ne yapacaksınız?",
+     "taskEn": "You are on holiday. Write a message to a friend: Where are you, and who are you with? What is the hotel like? What is the weather like? What did you do yesterday? What will you do tomorrow?",
+     "minWords": 40,
+     "maxWords": 80,
+     "minutes": 15,
+     "sample": "Merhaba Ali!\n\nŞimdi Antalya'dayım. Eşim ve çocuklarım da burada. Otelimiz denize çok yakın. Odamız küçük ama çok temiz. Otelin yemekleri de çok güzel. Hava çok güzel ve sıcak.\n\nDün sabah denizde yüzdük, sonra bir restoranda balık yedik. Akşam şehirde yürüdük. Çocuklar denizi çok seviyor. Yarın alışveriş yapacağız. Pazar günü eve geleceğiz.\n\nGörüşürüz!\nMurat",
+     "sampleEn": "Hi Ali!\n\nI'm in Antalya now. My wife and my children are here too. Our hotel is very close to the sea. Our room is small but very clean. The hotel's food is very good too. The weather is very nice and hot.\n\nYesterday morning we swam in the sea, then we ate fish at a restaurant. In the evening we walked around the town. The children love the sea. Tomorrow we'll go shopping. On Sunday we'll come home.\n\nSee you!\nMurat",
+     "checklist": [
+      "Says where you are and who you are with",
+      "Describes the hotel and the weather with adjectives (*temiz*, *küçük*, *sıcak*)",
+      "Says what you did yesterday with the past *-DI* (*yüzdük*, *yedik*)",
+      "Says what you will do tomorrow with the future *-(y)AcAk* (*yapacağız*, *geleceğiz*)",
+      "Uses the locative and the dative correctly, with an apostrophe after names (*Antalya'da*, *denizde*, *denize*)",
+      "Greets your friend, signs with your name and stays within 40-80 words"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "tr:a1:s01",
+     "title": "Benim şehrim",
+     "task": "Şehrinizi anlatın.",
+     "taskEn": "Talk about your town or city.",
+     "seconds": 60,
+     "questions": [
+      {
+       "text": "Hangi şehirde yaşıyorsunuz?",
+       "en": "Which city do you live in?"
+      },
+      {
+       "text": "Şehriniz büyük mü, küçük mü?",
+       "en": "Is your city big or small?"
+      },
+      {
+       "text": "Şehrinizde neler var?",
+       "en": "What is there in your city?"
+      },
+      {
+       "text": "Şehrinizde en çok neyi seviyorsunuz?",
+       "en": "What do you like most in your city?"
+      },
+      {
+       "text": "Şehrinizde neyi sevmiyorsunuz?",
+       "en": "What don't you like in your city?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Ben ...'de / ...'da yaşıyorum.",
+       "en": "I live in ..."
+      },
+      {
+       "text": "... büyük / küçük bir şehir.",
+       "en": "... is a big / small city."
+      },
+      {
+       "text": "Şehirde ... var.",
+       "en": "In the city there is / are ..."
+      },
+      {
+       "text": "En çok ... seviyorum.",
+       "en": "Most of all I like ..."
+      },
+      {
+       "text": "Ama ... sevmiyorum.",
+       "en": "But I don't like ..."
+      }
+     ],
+     "sample": "Ben İzmir'de yaşıyorum. İzmir büyük ve güzel bir şehir. İzmir'in denizi çok güzel. Şehirde çok park, kafe ve restoran var. Yazın hava çok sıcak, kışın soğuk değil. Ben en çok denizi seviyorum. Akşamları denizin yanında yürüyorum ve çay içiyorum. Her akşam orada çok insan var. Ama şehirde çok araba var ve sabahları otobüsler çok dolu. Ben İzmir'i çok seviyorum, çünkü insanlar çok iyi.",
+     "sampleEn": "I live in İzmir. İzmir is a big and beautiful city. İzmir's sea is very beautiful. In the city there are lots of parks, cafés and restaurants. In summer the weather is very hot, in winter it isn't cold. Most of all I love the sea. In the evenings I walk by the sea and drink tea. Every evening there are lots of people there. But there are a lot of cars in the city, and in the mornings the buses are very full. I love İzmir very much, because the people are very kind.",
+     "checklist": [
+      "Says which city you live in and what it is like",
+      "Says what there is in the city with *var* and *yok*",
+      "Says what you like most with *en çok* and what you don't like (*seviyorum*, *sevmiyorum*)",
+      "Uses the locative *-DA* with an apostrophe after names (*İzmir'de*, *şehirde*)",
+      "Speaks for about a minute"
+     ]
+    },
+    {
+     "id": "tr:a1:s02",
+     "title": "Yemek ve içecek",
+     "task": "Her gün ne yiyorsunuz ve ne içiyorsunuz? Ne seviyorsunuz? Anlatın.",
+     "taskEn": "What do you eat and drink every day? What do you like? Talk about it.",
+     "seconds": 75,
+     "questions": [
+      {
+       "text": "Kahvaltıda ne yiyorsunuz?",
+       "en": "What do you eat for breakfast?"
+      },
+      {
+       "text": "Öğlen nerede ve ne yiyorsunuz?",
+       "en": "Where and what do you eat at lunchtime?"
+      },
+      {
+       "text": "Akşam yemeğini kim yapıyor?",
+       "en": "Who makes dinner?"
+      },
+      {
+       "text": "Hangi yemekleri seviyorsunuz?",
+       "en": "Which dishes do you like?"
+      },
+      {
+       "text": "Ne içmeyi seviyorsunuz?",
+       "en": "What do you like to drink?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Kahvaltıda ... yiyorum.",
+       "en": "For breakfast I eat ..."
+      },
+      {
+       "text": "Öğlen ...",
+       "en": "At lunchtime ..."
+      },
+      {
+       "text": "Akşam yemeğini ... yapıyor.",
+       "en": "... makes dinner."
+      },
+      {
+       "text": "En çok ... seviyorum.",
+       "en": "Most of all I like ..."
+      },
+      {
+       "text": "... sevmiyorum.",
+       "en": "I don't like ..."
+      }
+     ],
+     "sample": "Kahvaltıda ekmek, peynir ve zeytin yiyorum. Bir bardak çay da içiyorum. Öğlen işteyim. Bir kafede sandviç yiyorum ve su içiyorum. Akşam yemeğini eşim yapıyor, çünkü ben yemek yapmayı sevmiyorum. Balığı ve sebzeyi çok seviyorum. Eti çok sevmiyorum. En çok çorbayı ve pilavı seviyorum. Kahveyi de çok seviyorum ama akşam kahve içmiyorum. Pazar günleri annemin evinde yemek yiyoruz. Annemin yemekleri çok güzel.",
+     "sampleEn": "For breakfast I eat bread, cheese and olives. I also drink a glass of tea. At lunchtime I'm at work. I eat a sandwich at a café and drink water. My husband makes dinner, because I don't like cooking. I like fish and vegetables very much. I don't like meat much. Most of all I like soup and rice. I like coffee a lot too, but I don't drink coffee in the evening. On Sundays we eat at my mother's house. My mother's cooking is very good.",
+     "checklist": [
+      "Says what you eat and drink at different times of the day",
+      "Says what you like and don't like (*seviyorum*, *sevmiyorum*, *yemek yapmayı sevmiyorum*)",
+      "Uses the present continuous *-(I)yor* with the right personal endings (*yiyorum*, *içiyoruz*)",
+      "Uses the accusative for a definite object (*akşam yemeğini*, *kahveyi*)",
+      "Speaks for about 75 seconds"
+     ]
+    },
+    {
+     "id": "tr:a1:s03",
+     "title": "Boş zaman",
+     "task": "Boş zamanınızı anlatın.",
+     "taskEn": "Talk about your free time.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Boş zamanınızda ne yaparsınız?",
+       "en": "What do you do in your free time?"
+      },
+      {
+       "text": "Spor yapar mısınız?",
+       "en": "Do you do any sport?"
+      },
+      {
+       "text": "Arkadaşlarınızla ne yaparsınız?",
+       "en": "What do you do with your friends?"
+      },
+      {
+       "text": "Dün akşam ne yaptınız?",
+       "en": "What did you do yesterday evening?"
+      },
+      {
+       "text": "Bu hafta sonu ne yapacaksınız?",
+       "en": "What will you do this weekend?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Boş zamanımda ...",
+       "en": "In my free time ..."
+      },
+      {
+       "text": "... -mayı / -meyi severim.",
+       "en": "I like ...ing."
+      },
+      {
+       "text": "Haftada iki gün ...",
+       "en": "Two days a week ..."
+      },
+      {
+       "text": "Dün akşam ...",
+       "en": "Yesterday evening ..."
+      },
+      {
+       "text": "Bu hafta sonu ... -acağım / -eceğim.",
+       "en": "This weekend I will ..."
+      }
+     ],
+     "sample": "Boş zamanımda kitap okurum ve müzik dinlerim. Yürümeyi de çok severim. Haftada iki gün parkta koşarım. Yazın denizde yüzmeyi severim. Futbol oynamayı sevmem ama televizyonda futbol izlerim. Cumartesi günleri arkadaşlarımla bir kafeye gideriz ve kahve içeriz. Dün akşam annemin evine gittim. Annemle yemek yaptık ve çok konuştuk. Bu hafta sonu sinemaya gideceğim. Yeni bir film var. Pazar günü evde kalacağım ve kitap okuyacağım.",
+     "sampleEn": "In my free time I read books and listen to music. I also like walking very much. Two days a week I run in the park. In summer I like swimming in the sea. I don't like playing football, but I watch football on TV. On Saturdays my friends and I go to a café and drink coffee. Yesterday evening I went to my mother's house. My mother and I cooked and talked a lot. This weekend I'll go to the cinema. There's a new film. On Sunday I'll stay at home and read a book.",
+     "checklist": [
+      "Says what you usually do in your free time, with the aorist (*okurum*, *severim*, *gideriz*)",
+      "Says what you like and don't like doing with *-mAyI sevmek* (*yürümeyi severim*, *oynamayı sevmem*)",
+      "Says what you did yesterday with the past *-DI* (*gittim*, *yaptık*)",
+      "Says what you will do this weekend with the future *-(y)AcAk* (*gideceğim*, *kalacağım*)",
+      "Speaks for about a minute and a half"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr:test:a2",
+   "course": "tr",
+   "level": "A2",
+   "grammar": [
+    {
+     "text": "Öğretmenin aradı: sen bugün okula geç ___.",
+     "en": "Your teacher called: apparently you were late for school today.",
+     "options": [
+      "kalmışım",
+      "kalmışsın",
+      "kalmışız",
+      "kalmışlar"
+     ],
+     "answer": 1,
+     "explain": "The speaker only heard this from the teacher, so the verb takes -mIş, and with *sen* the ending is *-sIn*: *kalmışsın*.",
+     "lesson": "tr:g:reported-past"
+    },
+    {
+     "text": "Eskiden her yaz köyde dedemle balık ___.",
+     "en": "In the past we used to go fishing with my grandfather in the village every summer.",
+     "options": [
+      "tutarız",
+      "tutuyoruz",
+      "tutardık",
+      "tutacağız"
+     ],
+     "answer": 2,
+     "explain": "A past habit ('used to') is the aorist + -DI: *tutar + dık* gives *tutardık*.",
+     "lesson": "tr:g:past-habits"
+    },
+    {
+     "text": "Dün akşam saat sekizde mutfakta yemek ___.",
+     "en": "Yesterday evening at eight o'clock I was cooking in the kitchen.",
+     "options": [
+      "yapıyordum",
+      "yapardım",
+      "yaparım",
+      "yapacağım"
+     ],
+     "answer": 0,
+     "explain": "An action in progress at a moment in the past ('was cooking') takes -(I)yordu: *yapıyordum*.",
+     "lesson": "tr:g:past-habits"
+    },
+    {
+     "text": "Ateşin var, hemen doktora ___.",
+     "en": "You have a fever, you must go to the doctor right away.",
+     "options": [
+      "gitmeliyim",
+      "gitmeliyiz",
+      "gitmeliler",
+      "gitmelisin"
+     ],
+     "answer": 3,
+     "explain": "*Ateşin* shows that the person is *sen*, so the -mAlI form takes *-sIn*: *gitmelisin*.",
+     "lesson": "tr:g:necessity"
+    },
+    {
+     "text": "Pasaport için iki fotoğraf ___ lazım.",
+     "en": "You need to bring two photos for the passport.",
+     "options": [
+      "getirmeniz",
+      "getirmelisiniz",
+      "getirirsiniz",
+      "getirdiniz"
+     ],
+     "answer": 0,
+     "explain": "*Lazım* follows the infinitive with a possessive ending: *getirme + niz* 'your bringing'.",
+     "lesson": "tr:g:necessity"
+    },
+    {
+     "text": "Gözlüğüm yanımda değil, bu yazıyı ___.",
+     "en": "I don't have my glasses with me, I can't read this text.",
+     "options": [
+      "okuyabiliyorum",
+      "okuyamıyorum",
+      "okuyorum"
+     ],
+     "answer": 1,
+     "explain": "Without glasses you are not able to read, and 'cannot' is -(y)AmA: *oku + yama + ıyorum*.",
+     "lesson": "tr:g:ability"
+    },
+    {
+     "text": "Keşke benim de bir bahçem ___.",
+     "en": "I wish I had a garden too.",
+     "options": [
+      "olur",
+      "olsa",
+      "olacak",
+      "oldu"
+     ],
+     "answer": 1,
+     "explain": "A wish with *keşke* takes -sA straight on the verb: *olsa*.",
+     "lesson": "tr:g:conditional"
+    },
+    {
+     "text": "Markete ___ ekmek aldım.",
+     "en": "I went to the shop and bought bread.",
+     "options": [
+      "gitti",
+      "gitmeden",
+      "gidip",
+      "gide gide"
+     ],
+     "answer": 2,
+     "explain": "Two actions one after the other ('went and bought') are linked with -(y)Ip: *gidip*.",
+     "lesson": "tr:g:converbs"
+    },
+    {
+     "text": "Bu ilacı bir şey ___ içmeyin; önce yemek yiyin.",
+     "en": "Don't take this medicine without eating something; eat first.",
+     "options": [
+      "yiyip",
+      "yemeden",
+      "yiyerek",
+      "yiye yiye"
+     ],
+     "answer": 1,
+     "explain": "'Without doing' is -mAdAn: *yemeden* 'without eating'.",
+     "lesson": "tr:g:converbs"
+    },
+    {
+     "text": "İşini ___ sonra televizyon izleyebilirsin.",
+     "en": "You can watch television after you finish your work.",
+     "options": [
+      "bitirmeden",
+      "bitirmek",
+      "bitirerek",
+      "bitirdikten"
+     ],
+     "answer": 3,
+     "explain": "'After doing' is -DIktAn sonra: *bitirdikten sonra*.",
+     "lesson": "tr:g:before-after-purpose"
+    },
+    {
+     "text": "Kırmızı ceket ___ kadın benim öğretmenim.",
+     "en": "The woman wearing the red jacket is my teacher.",
+     "options": [
+      "giyen",
+      "giydi",
+      "giymek",
+      "giyiyor"
+     ],
+     "answer": 0,
+     "explain": "'The woman who is wearing' uses the participle -(y)An before the noun: *giyen kadın*.",
+     "lesson": "tr:g:participle-an"
+    },
+    {
+     "text": "Bu pastayı ___ yaptım.",
+     "en": "I made this cake myself.",
+     "options": [
+      "kendin",
+      "kendi",
+      "kendim",
+      "kendiniz"
+     ],
+     "answer": 2,
+     "explain": "*Kendi* takes the possessive ending of the person, and *yaptım* is 'I': *kendim* 'myself'.",
+     "lesson": "tr:g:pronouns-adverbs"
+    },
+    {
+     "text": "Bu akşam ya sinemaya ___ tiyatroya gidelim.",
+     "en": "This evening let's go either to the cinema or to the theatre.",
+     "options": [
+      "ne de",
+      "hem de",
+      "ama",
+      "ya da"
+     ],
+     "answer": 3,
+     "explain": "'Either … or' is *ya … ya da*, so the first *ya* needs *ya da* before the second choice.",
+     "lesson": "tr:g:conjunctions-a2"
+    },
+    {
+     "text": "Garson \"Ne içmek istersiniz?\" ___ sordu.",
+     "en": "The waiter asked, \"What would you like to drink?\"",
+     "options": [
+      "dedi",
+      "diye",
+      "ki",
+      "gibi"
+     ],
+     "answer": 1,
+     "explain": "With a verb other than *demek*, such as *sormak*, the quote is followed by *diye*.",
+     "lesson": "tr:g:direct-speech"
+    },
+    {
+     "text": "Durakta yarım saat otobüs ___.",
+     "en": "I waited for the bus at the stop for half an hour.",
+     "options": [
+      "bekledim",
+      "baktım",
+      "sordum",
+      "buldum"
+     ],
+     "answer": 0,
+     "explain": "At a bus stop you wait for the bus: *beklemek* 'to wait (for)'.",
+     "lesson": null
+    },
+    {
+     "text": "Ben köpeklerden çok ___.",
+     "en": "I am very afraid of dogs.",
+     "options": [
+      "severim",
+      "korkarım",
+      "isterim",
+      "beklerim"
+     ],
+     "answer": 1,
+     "explain": "*Köpeklerden* is in the ablative, and *korkmak* 'to be afraid' takes the ablative; the other verbs take the accusative.",
+     "lesson": null
+    },
+    {
+     "text": "Ev sahibime kirayı her ayın başında ___.",
+     "en": "I pay the rent to my landlord at the beginning of every month.",
+     "options": [
+      "kazanırım",
+      "alırım",
+      "öderim",
+      "harcarım"
+     ],
+     "answer": 2,
+     "explain": "Rent is paid to the landlord (dative *ev sahibime*): *ödemek* 'to pay'.",
+     "lesson": null
+    },
+    {
+     "text": "Toplantı saat üçte ___ ve beşte bitti.",
+     "en": "The meeting started at three o'clock and ended at five.",
+     "options": [
+      "başladı",
+      "açıldı",
+      "kapandı",
+      "geldi"
+     ],
+     "answer": 0,
+     "explain": "The opposite of *bitmek* 'to end' is *başlamak* 'to start'.",
+     "lesson": null
+    },
+    {
+     "text": "Yağmur yağıyor, ___ almayı unutma!",
+     "en": "It's raining, don't forget to take your umbrella!",
+     "options": [
+      "güneş gözlüğünü",
+      "şemsiyeni",
+      "terliklerini"
+     ],
+     "answer": 1,
+     "explain": "In the rain you need an umbrella: *şemsiye*.",
+     "lesson": null
+    },
+    {
+     "text": "Çok yoruldum, bu akşam erken ___.",
+     "en": "I'm very tired, I'll go to bed early this evening.",
+     "options": [
+      "kalkacağım",
+      "uyanacağım",
+      "yatacağım",
+      "çıkacağım"
+     ],
+     "answer": 2,
+     "explain": "When you are tired you go to bed: *yatmak*; *kalkmak* and *uyanmak* are getting up and waking up.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "tr:a2:r01",
+     "kind": "notice",
+     "title": "Yarın binada su yok!",
+     "paragraphs": [
+      {
+       "text": "Sevgili komşular, yarın, 14 Mart Salı günü, saat dokuzdan beşe kadar binamızda su olmayacak. Çatıda büyük bir tamir var.",
+       "en": "Dear neighbours, tomorrow, Tuesday 14 March, there will be no water in our building from nine to five. There is a big repair on the roof."
+      },
+      {
+       "text": "Bu yüzden bu akşam büyük şişelere su koymanız lazım. Sabah erken kalkan komşular duşlarını saat dokuzdan önce alabilirler. Asansör çalışacak, ama bahçe kapısı öğlene kadar kapalı olacak. Arabası olanlar arka kapıyı kullanmalı.",
+       "en": "So you need to put water in big bottles this evening. Neighbours who get up early can take their showers before nine o'clock. The lift will work, but the garden gate will be closed until noon. Those who have a car should use the back gate."
+      },
+      {
+       "text": "Bir sorun olursa Murat Bey'i arayabilirsiniz: 0532 418 27 63. Teşekkürler! Bina Yönetimi",
+       "en": "If there is a problem, you can call Mr Murat: 0532 418 27 63. Thank you! The building management"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Yarın neden su olmayacak?",
+       "en": "Why will there be no water tomorrow?",
+       "options": [
+        "Asansör bozuk.",
+        "Çatıda tamir var.",
+        "Bahçe kapısı kapalı."
+       ],
+       "answer": 1,
+       "explain": "The notice says: *Çatıda büyük bir tamir var*; the lift will work, and the closed gate is not the reason."
+      },
+      {
+       "question": "Komşular bu akşam ne yapmalı?",
+       "en": "What should the neighbours do this evening?",
+       "options": [
+        "Murat Bey'i aramalı.",
+        "Duş almamalı.",
+        "Şişelere su koymalı."
+       ],
+       "answer": 2,
+       "explain": "*Bu akşam büyük şişelere su koymanız lazım*; Mr Murat is only for problems, and showers are fine before nine tomorrow."
+      },
+      {
+       "question": "Arabası olan komşular yarın sabah hangi kapıyı kullanmalı?",
+       "en": "Which gate should neighbours with a car use tomorrow morning?",
+       "options": [
+        "Arka kapıyı",
+        "Bahçe kapısını",
+        "Asansörün kapısını"
+       ],
+       "answer": 0,
+       "explain": "The garden gate is closed until noon, so *Arabası olanlar arka kapıyı kullanmalı*."
+      }
+     ]
+    },
+    {
+     "id": "tr:a2:r02",
+     "kind": "message",
+     "title": "Deniz'den mesaj",
+     "paragraphs": [
+      {
+       "text": "Selam Elif! Dün Kadıköy'de yeni bir kitapçı buldum. Çok güzel bir yer: hem kitap satıyorlar hem de küçük bir kafeleri var. Kahve içip saatlerce kitap okuyabilirsin.",
+       "en": "Hi Elif! Yesterday I found a new bookshop in Kadıköy. It's a really nice place: they both sell books and have a small café. You can drink coffee and read books for hours."
+      },
+      {
+       "text": "Kasadaki kız söyledi: cumartesi akşamları orada yazarlarla buluşma varmış. Bu cumartesi çocuk kitapları yazan bir yazar gelecek. Sen de gelmek ister misin?",
+       "en": "The girl at the till told me: apparently there's a meeting with writers there on Saturday evenings. This Saturday a writer who writes children's books is coming. Would you like to come too?"
+      },
+      {
+       "text": "Gelirsen, saat altıda kitapçının önünde buluşalım. Ama erken gelmeliyiz, çünkü yer az. Deniz",
+       "en": "If you come, let's meet in front of the bookshop at six. But we have to come early, because there isn't much room. Deniz"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Cumartesi akşamlarını Deniz'e kim anlattı?",
+       "en": "Who told Deniz about the Saturday evenings?",
+       "options": [
+        "Elif",
+        "Bir yazar",
+        "Kasadaki kız"
+       ],
+       "answer": 2,
+       "explain": "*Kasadaki kız söyledi*: that is also why Deniz uses *varmış*, 'apparently there is'."
+      },
+      {
+       "question": "Bu cumartesi kitapçıya kim gelecek?",
+       "en": "Who will come to the bookshop this Saturday?",
+       "options": [
+        "Çocuk kitapları yazan bir yazar",
+        "Kadıköy'deki bir öğretmen",
+        "Kafenin yeni garsonu"
+       ],
+       "answer": 0,
+       "explain": "The message says: *Bu cumartesi çocuk kitapları yazan bir yazar gelecek*."
+      },
+      {
+       "question": "Neden erken gelmeleri lazım?",
+       "en": "Why do they need to come early?",
+       "options": [
+        "Vapur erken kalkıyor.",
+        "Yer az.",
+        "Kahve pahalı."
+       ],
+       "answer": 1,
+       "explain": "*Erken gelmeliyiz, çünkü yer az*: there is not much room."
+      }
+     ]
+    },
+    {
+     "id": "tr:a2:r03",
+     "kind": "notice",
+     "title": "Yaz yüzme dersleri",
+     "paragraphs": [
+      {
+       "text": "Şehir Spor Merkezinde yaz yüzme dersleri başlıyor! Dersler 1 Temmuz'da başlıyor ve altı hafta sürüyor. Çocuk grupları (7-12 yaş) hafta içi sabahları, yetişkin grupları akşam saat yedide. Hiç yüzme bilmeyenler için de, biraz yüzebilenler için de gruplarımız var. Her grupta en fazla on kişi var.",
+       "en": "Summer swimming lessons are starting at the City Sports Centre! The lessons start on 1 July and last six weeks. Children's groups (ages 7-12) are on weekday mornings, adult groups at seven in the evening. We have groups both for those who can't swim at all and for those who can swim a little. There are at most ten people in each group."
+      },
+      {
+       "text": "Fiyat: çocuklar için ayda 600 lira, yetişkinler için 800 lira. Aynı aileden iki kişi gelirse, ikinci kişi yüzde yirmi indirim alır. Kayıt için kimliğinizi ve bir sağlık raporu getirmeniz gerekiyor. Havlunuzu getirmeyi unutmayın!",
+       "en": "Price: 600 lira a month for children, 800 lira for adults. If two people from the same family come, the second person gets a twenty percent discount. To register you need to bring your ID and a health certificate. Don't forget to bring your towel!"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Yetişkinler hangi saatte yüzüyor?",
+       "en": "At what time do the adults swim?",
+       "options": [
+        "Hafta içi sabahları",
+        "Akşam saat yedide",
+        "Öğleden sonra saat altıda"
+       ],
+       "answer": 1,
+       "explain": "Weekday mornings are for the children's groups; *yetişkin grupları akşam saat yedide*."
+      },
+      {
+       "question": "Bir anne ve oğlu birlikte gelirse ne olur?",
+       "en": "What happens if a mother and her son come together?",
+       "options": [
+        "İkinci kişi daha az öder.",
+        "İkisi de 600 lira öder.",
+        "Aynı grupta yüzerler."
+       ],
+       "answer": 0,
+       "explain": "Two people from the same family: *ikinci kişi yüzde yirmi indirim alır*."
+      },
+      {
+       "question": "Kayıt için ne getirmek lazım?",
+       "en": "What do you need to bring to register?",
+       "options": [
+        "Havlu ve fotoğraf",
+        "Kimlik ve sağlık raporu",
+        "Bir aile fotoğrafı"
+       ],
+       "answer": 1,
+       "explain": "*Kayıt için kimliğinizi ve bir sağlık raporu getirmeniz gerekiyor*; the towel is for the lessons."
+      }
+     ]
+    },
+    {
+     "id": "tr:a2:r04",
+     "kind": "email",
+     "title": "İzmir toplantısı",
+     "paragraphs": [
+      {
+       "text": "Merhaba Zeynep Hanım,",
+       "en": "Hello Ms Zeynep,"
+      },
+      {
+       "text": "Gelecek hafta İzmir'deki müşterimizle toplantımız var. Toplantı perşembe sabahı saat onda başlayacak. Uçakla gitmek istedim ama biletler çok pahalıymış. Bu yüzden bence çarşamba akşamı otobüsle gidelim. Gece otobüsünde uyuyabiliriz ve sabah erken orada oluruz.",
+       "en": "Next week we have a meeting with our client in İzmir. The meeting will start on Thursday morning at ten. I wanted to fly, but it turns out the tickets are very expensive. So I think we should go by bus on Wednesday evening. We can sleep on the night bus and be there early in the morning."
+      },
+      {
+       "text": "Toplantıdan önce müşterinin dosyalarını okumamız lazım. Dosyaları size bugün e-postayla göndereceğim. Eğer cuma günü işiniz yoksa, toplantıdan sonra bir gün daha kalıp şehri gezebiliriz. Ne dersiniz?",
+       "en": "Before the meeting we need to read the client's files. I'll send you the files by email today. If you have no work on Friday, we can stay one more day after the meeting and look around the city. What do you think?"
+      },
+      {
+       "text": "İyi çalışmalar,\nBurak Aydın",
+       "en": "Have a good day at work,\nBurak Aydın"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Burak neden otobüsle gitmek istiyor?",
+       "en": "Why does Burak want to go by bus?",
+       "options": [
+        "Uçak biletleri çok pahalı.",
+        "Uçaktan korkuyor.",
+        "Otobüs daha hızlı."
+       ],
+       "answer": 0,
+       "explain": "He wanted to fly, *ama biletler çok pahalıymış*."
+      },
+      {
+       "question": "Toplantıdan önce ne yapmaları lazım?",
+       "en": "What do they need to do before the meeting?",
+       "options": [
+        "Şehri gezmeleri",
+        "Müşterinin dosyalarını okumaları",
+        "Bir otel bulmaları"
+       ],
+       "answer": 1,
+       "explain": "*Toplantıdan önce müşterinin dosyalarını okumamız lazım*; sightseeing is for after the meeting."
+      },
+      {
+       "question": "Cuma günü ne yapabilirler?",
+       "en": "What can they do on Friday?",
+       "options": [
+        "Müşteriyle tekrar buluşabilirler.",
+        "Uçakla dönebilirler.",
+        "İzmir'i gezebilirler."
+       ],
+       "answer": 2,
+       "explain": "If Zeynep is free on Friday, they can stay a day longer and *şehri gezebiliriz*."
+      }
+     ]
+    },
+    {
+     "id": "tr:a2:r05",
+     "kind": "article",
+     "title": "Mahallenin bakkalı",
+     "paragraphs": [
+      {
+       "text": "Eskiden her mahallede küçük bir bakkal vardı. İnsanlar ekmeklerini, sütlerini ve gazetelerini her sabah bakkaldan alırlardı. Bakkal herkesi tanırdı. Parası olmayanlar veresiye alışveriş yapabilirdi: bakkal borcu bir deftere yazardı ve müşteri ay sonunda öderdi.",
+       "en": "In the past there was a small grocer's in every neighbourhood. Every morning people used to buy their bread, milk and newspapers from the grocer. The grocer knew everyone. Those who had no money could shop on credit: the grocer would write the debt in a notebook and the customer would pay at the end of the month."
+      },
+      {
+       "text": "Bugün büyük marketler yüzünden çok az bakkal kaldı. Ama bazı mahallelerde bakkallar hâlâ var. Kadıköy'deki bakkal Hasan Amca otuz yıldır aynı dükkânda çalışıyor. \"Müşterilerim benim için aile gibi\" diyor. \"Gençler hep büyük marketlere gidiyor, ama yaşlılar hâlâ bana geliyor.\"",
+       "en": "Today, because of the big supermarkets, very few grocers are left. But in some neighbourhoods there are still grocers. Uncle Hasan, the grocer in Kadıköy, has been working in the same shop for thirty years. \"My customers are like family to me,\" he says. \"Young people always go to the big supermarkets, but older people still come to me.\""
+      }
+     ],
+     "glossary": [
+      {
+       "form": "bakkal",
+       "lemma": "bakkal",
+       "en": "small grocer's shop; grocer"
+      },
+      {
+       "form": "bakkaldan",
+       "lemma": "bakkal",
+       "en": "from the grocer's"
+      },
+      {
+       "form": "bakkallar",
+       "lemma": "bakkal",
+       "en": "grocers"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Eskiden insanlar her sabah bakkaldan ne alırdı?",
+       "en": "What did people use to buy from the grocer every morning?",
+       "options": [
+        "Ekmek, süt ve gazete",
+        "Defter ve kalem",
+        "Meyve ve sebze"
+       ],
+       "answer": 0,
+       "explain": "*İnsanlar ekmeklerini, sütlerini ve gazetelerini her sabah bakkaldan alırlardı.*"
+      },
+      {
+       "question": "Parası olmayan müşteri ne zaman öderdi?",
+       "en": "When did a customer without money pay?",
+       "options": [
+        "Hemen",
+        "Ay sonunda",
+        "Yılın sonunda"
+       ],
+       "answer": 1,
+       "explain": "The grocer wrote the debt in a notebook *ve müşteri ay sonunda öderdi*."
+      },
+      {
+       "question": "Hasan Amca'ya göre kimler hâlâ ona geliyor?",
+       "en": "According to Uncle Hasan, who still comes to him?",
+       "options": [
+        "Gençler",
+        "Turistler",
+        "Yaşlılar"
+       ],
+       "answer": 2,
+       "explain": "Young people go to the supermarkets, *ama yaşlılar hâlâ bana geliyor*."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "tr:a2:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Sayın yolcular, dikkat lütfen!",
+       "en": "Dear passengers, attention please!"
+      },
+      {
+       "speaker": "A",
+       "text": "Ankara'ya giden tren saat on dörtte kalkmayacak.",
+       "en": "The train going to Ankara will not leave at two o'clock."
+      },
+      {
+       "speaker": "A",
+       "text": "Tren on beş buçukta kalkacak.",
+       "en": "The train will leave at half past three."
+      },
+      {
+       "speaker": "A",
+       "text": "Eskişehir'e giden tren saat on altıda kalkacak.",
+       "en": "The train going to Eskişehir will leave at four o'clock."
+      },
+      {
+       "speaker": "A",
+       "text": "Özür dileriz.",
+       "en": "We apologise."
+      }
+     ],
+     "question": "Ankara'ya giden tren saat kaçta kalkacak?",
+     "en": "At what time will the train to Ankara leave?",
+     "options": [
+      "on dörtte",
+      "on beş buçukta",
+      "on altıda"
+     ],
+     "answer": 1,
+     "explain": "The train to Ankara does not leave at 14:00 but at 15:30; 16:00 is the train to Eskişehir."
+    },
+    {
+     "id": "tr:a2:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba Elif Hanım, ben Ayten, Doktor Zeynep Yılmaz'ın sekreteriyim.",
+       "en": "Hello Ms Elif, this is Ayten, Doctor Zeynep Yılmaz's secretary."
+      },
+      {
+       "speaker": "A",
+       "text": "Randevunuz salı günü değil, perşembe günü saat on birde.",
+       "en": "Your appointment is not on Tuesday but on Thursday at eleven."
+      },
+      {
+       "speaker": "A",
+       "text": "Perşembe gelemezseniz cuma sabahı da gelebilirsiniz.",
+       "en": "If you can't come on Thursday, you can also come on Friday morning."
+      },
+      {
+       "speaker": "A",
+       "text": "Lütfen bizi arayın.",
+       "en": "Please call us."
+      }
+     ],
+     "question": "Elif Hanım'ın randevusu hangi gün?",
+     "en": "On which day is Ms Elif's appointment?",
+     "options": [
+      "perşembe",
+      "salı",
+      "cuma"
+     ],
+     "answer": 0,
+     "explain": "The appointment is not on Tuesday but on Thursday; Friday is only the alternative if she cannot come."
+    },
+    {
+     "id": "tr:a2:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Domatesin kilosu kaç lira?",
+       "en": "How much is a kilo of tomatoes?"
+      },
+      {
+       "speaker": "B",
+       "text": "Kırk lira. Ama iki kilo alırsanız kilosu otuz beş lira.",
+       "en": "Forty lira. But if you buy two kilos, it's thirty-five lira a kilo."
+      },
+      {
+       "speaker": "A",
+       "text": "Güzel, o zaman iki kilo alayım.",
+       "en": "Great, then I'll take two kilos."
+      },
+      {
+       "speaker": "B",
+       "text": "Tabii. Başka bir şey ister misiniz?",
+       "en": "Of course. Would you like anything else?"
+      }
+     ],
+     "question": "Müşteri toplam kaç lira ödeyecek?",
+     "en": "How many lira will the customer pay in total?",
+     "options": [
+      "kırk lira",
+      "seksen lira",
+      "yetmiş lira"
+     ],
+     "answer": 2,
+     "explain": "She buys two kilos, so each kilo costs thirty-five lira: seventy lira in total, not two times forty."
+    },
+    {
+     "id": "tr:a2:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Duydun mu? Murat yeni bir işe başlamış.",
+       "en": "Did you hear? Murat has apparently started a new job."
+      },
+      {
+       "speaker": "B",
+       "text": "Gerçekten mi? Yine bir otelde mi?",
+       "en": "Really? In a hotel again?"
+      },
+      {
+       "speaker": "A",
+       "text": "Hayır, otelden ayrılmış. Bir bankada işe başlamış.",
+       "en": "No, he left the hotel, apparently. He has started work at a bank."
+      },
+      {
+       "speaker": "B",
+       "text": "Kim söyledi?",
+       "en": "Who told you?"
+      },
+      {
+       "speaker": "A",
+       "text": "Kardeşi söyledi. Kardeşi bir okulda öğretmen.",
+       "en": "His sister told me. His sister is a teacher at a school."
+      }
+     ],
+     "question": "Murat'ın yeni işi nerede?",
+     "en": "Where is Murat's new job?",
+     "options": [
+      "bir bankada",
+      "bir otelde",
+      "bir okulda"
+     ],
+     "answer": 0,
+     "explain": "Murat has left the hotel and started at a bank; the school is where his sister works."
+    },
+    {
+     "id": "tr:a2:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba, ben kapıcı Hasan.",
+       "en": "Hello, this is Hasan, the caretaker."
+      },
+      {
+       "speaker": "A",
+       "text": "Yarın sabah dokuzdan öğlen on ikiye kadar apartmanda su olmayacak.",
+       "en": "Tomorrow morning from nine until twelve noon there will be no water in the building."
+      },
+      {
+       "speaker": "A",
+       "text": "Bu yüzden bu akşam marketten su almanız gerek.",
+       "en": "So you need to buy water from the shop this evening."
+      },
+      {
+       "speaker": "A",
+       "text": "Öğleden sonra her şey normal olacak.",
+       "en": "In the afternoon everything will be normal."
+      }
+     ],
+     "question": "Apartmanda ne zaman su olmayacak?",
+     "en": "When will there be no water in the building?",
+     "options": [
+      "bu akşam",
+      "yarın sabah",
+      "yarın öğleden sonra"
+     ],
+     "answer": 1,
+     "explain": "There is no water tomorrow from nine to twelve; this evening is when to buy water, and in the afternoon it is back."
+    },
+    {
+     "id": "tr:a2:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bu akşam sinemaya gelebilir misin?",
+       "en": "Can you come to the cinema this evening?"
+      },
+      {
+       "speaker": "B",
+       "text": "Maalesef bu akşam gelemem. Annemi doktora götürmem lazım.",
+       "en": "Unfortunately I can't come this evening. I have to take my mother to the doctor."
+      },
+      {
+       "speaker": "B",
+       "text": "Ama cumartesi gelebilirim. Pazar günü olmaz, ailemle köye gidiyoruz.",
+       "en": "But I can come on Saturday. Sunday is no good, I'm going to the village with my family."
+      },
+      {
+       "speaker": "A",
+       "text": "Tamam, cumartesi saat yedide buluşalım.",
+       "en": "OK, let's meet on Saturday at seven."
+      }
+     ],
+     "question": "B ne zaman sinemaya gidebilir?",
+     "en": "When can B go to the cinema?",
+     "options": [
+      "pazar günü",
+      "bu akşam",
+      "cumartesi"
+     ],
+     "answer": 2,
+     "explain": "B cannot come this evening (gelemem) and is in the village on Sunday, but can come on Saturday (gelebilirim)."
+    },
+    {
+     "id": "tr:a2:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Çocukken nerede yaşardın?",
+       "en": "Where did you use to live as a child?"
+      },
+      {
+       "speaker": "B",
+       "text": "İzmir'de yaşardık. Babam İstanbul'da çalışırdı, her hafta sonu eve gelirdi.",
+       "en": "We used to live in İzmir. My father worked in Istanbul and came home every weekend."
+      },
+      {
+       "speaker": "B",
+       "text": "Yazları her gün denize giderdik.",
+       "en": "In summer we used to go to the sea every day."
+      },
+      {
+       "speaker": "A",
+       "text": "Şimdi nerede oturuyorsun?",
+       "en": "Where do you live now?"
+      },
+      {
+       "speaker": "B",
+       "text": "Şimdi Ankara'dayım.",
+       "en": "Now I'm in Ankara."
+      }
+     ],
+     "question": "B çocukken hangi şehirde yaşıyordu?",
+     "en": "In which city did B live as a child?",
+     "options": [
+      "İstanbul'da",
+      "İzmir'de",
+      "Ankara'da"
+     ],
+     "answer": 1,
+     "explain": "The family used to live in İzmir (yaşardık); Istanbul is where the father worked, and Ankara is where B lives now."
+    },
+    {
+     "id": "tr:a2:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Müzemize hoş geldiniz!",
+       "en": "Welcome to our museum!"
+      },
+      {
+       "speaker": "A",
+       "text": "Müzeye girmeden önce lütfen büyük çantalarınızı dolaba bırakın.",
+       "en": "Before entering the museum, please leave your large bags in a locker."
+      },
+      {
+       "speaker": "A",
+       "text": "Bilet aldıktan sonra ikinci kata çıkın. Sergi ikinci katta başlıyor.",
+       "en": "After buying a ticket, go up to the second floor. The exhibition starts on the second floor."
+      },
+      {
+       "speaker": "A",
+       "text": "Kafe birinci katta, saat beşe kadar açık. Üçüncü katta müze dükkânı var.",
+       "en": "The café is on the first floor and is open until five. There is a museum shop on the third floor."
+      }
+     ],
+     "question": "Bilet aldıktan sonra hangi kata çıkmalısınız?",
+     "en": "Which floor should you go up to after buying a ticket?",
+     "options": [
+      "birinci kata",
+      "ikinci kata",
+      "üçüncü kata"
+     ],
+     "answer": 1,
+     "explain": "After buying a ticket (bilet aldıktan sonra) visitors go to the second floor, where the exhibition starts."
+    },
+    {
+     "id": "tr:a2:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bu paketi Almanya'ya göndermek istiyorum. Ne zaman varır?",
+       "en": "I'd like to send this parcel to Germany. When will it arrive?"
+      },
+      {
+       "speaker": "B",
+       "text": "Normal posta ile on gün sürer. Hızlı posta ile üç günde varır, ama daha pahalı.",
+       "en": "By normal post it takes ten days. By express post it arrives in three days, but it's more expensive."
+      },
+      {
+       "speaker": "A",
+       "text": "Kardeşimin doğum günü bir hafta sonra. Hızlı posta olsun.",
+       "en": "My brother's birthday is in a week. Let's make it express post."
+      }
+     ],
+     "question": "Paket kaç günde varacak?",
+     "en": "In how many days will the parcel arrive?",
+     "options": [
+      "üç günde",
+      "yedi günde",
+      "on günde"
+     ],
+     "answer": 0,
+     "explain": "The customer chooses express post, which takes three days; ten days is normal post, and the birthday is in a week."
+    },
+    {
+     "id": "tr:a2:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Ne içersiniz? Çay mı, kahve mi?",
+       "en": "What will you drink? Tea or coffee?"
+      },
+      {
+       "speaker": "B",
+       "text": "Ne çay ne kahve, teşekkürler. Akşam kahve içersem uyuyamam.",
+       "en": "Neither tea nor coffee, thank you. If I drink coffee in the evening, I can't sleep."
+      },
+      {
+       "speaker": "B",
+       "text": "Bir bardak su alabilir miyim?",
+       "en": "Could I have a glass of water?"
+      },
+      {
+       "speaker": "A",
+       "text": "Tabii, hemen getiriyorum.",
+       "en": "Of course, I'll bring it right away."
+      }
+     ],
+     "question": "B ne içmek istiyor?",
+     "en": "What does B want to drink?",
+     "options": [
+      "çay",
+      "kahve",
+      "su"
+     ],
+     "answer": 2,
+     "explain": "Ne çay ne kahve means neither tea nor coffee; B asks for a glass of water."
+    }
+   ],
+   "writing": [
+    {
+     "id": "tr:a2:w01",
+     "title": "Yarın işe gelemiyorum",
+     "task": "Bir iş arkadaşınıza e-posta yazın. Hastasınız ve yarın işe gelemiyorsunuz. Yazın: neden gelemiyorsunuz, yarın işte ne yapmak gerekiyor, arkadaşınız ne yapmalı ve ne zaman işe dönebilirsiniz.",
+     "taskEn": "Write an email to a colleague. You are ill and cannot come to work tomorrow. Write why you cannot come, what needs to be done at work tomorrow, what your colleague should do and when you can come back to work.",
+     "minWords": 50,
+     "maxWords": 90,
+     "minutes": 15,
+     "sample": "Merhaba Can,\n\nMaalesef yarın işe gelemeyeceğim. Dün akşam hastalandım: ateşim var ve başım çok ağrıyor. Doktor \"İki gün evde dinlenmelisin\" dedi.\n\nYarın saat onda müşteriyle toplantımız var. Lütfen bu toplantıya sen katıl. Dosyalar masamın üstünde. Toplantıdan önce onları okuman lazım. Müşteriye yeni fiyatları da göstermelisin. Bir sorun olursa beni arayabilirsin, telefonum açık.\n\nCuma günü işe dönmek istiyorum.\n\nÇok teşekkürler!\nGörüşürüz,\nDeniz",
+     "sampleEn": "Hi Can,\n\nUnfortunately I won't be able to come to work tomorrow. I fell ill last night: I have a temperature and a bad headache. The doctor said, \"You must rest at home for two days.\"\n\nTomorrow at ten we have a meeting with the client. Please attend this meeting for me. The files are on my desk. You need to read them before the meeting. You should also show the client the new prices. If there is a problem, you can call me; my phone is on.\n\nI'd like to come back to work on Friday.\n\nThanks a lot!\nSee you,\nDeniz",
+     "checklist": [
+      "Greets your colleague and signs off (*Merhaba ...*, *Görüşürüz*)",
+      "Says that you are ill and cannot come, and why",
+      "Explains at least two things your colleague has to do tomorrow",
+      "Says when you want to come back to work",
+      "Uses necessity forms correctly (*göstermelisin*, *okuman lazım*)",
+      "Uses *-(y)Abil* and *-(y)AmA* for (not) being able (*gelemeyeceğim*, *arayabilirsin*)"
+     ]
+    },
+    {
+     "id": "tr:a2:w02",
+     "title": "Çocukken",
+     "task": "Çocukken hayatınız nasıldı? Kısa bir yazı yazın. Yazın: nerede yaşardınız, her gün ne yapardınız, hafta sonları ve yazları ne yapardınız, şimdi hayatınızda ne farklı?",
+     "taskEn": "What was your life like as a child? Write a short text. Write where you used to live, what you used to do every day, what you used to do at weekends and in summer, and what is different in your life now.",
+     "minWords": 70,
+     "maxWords": 120,
+     "minutes": 20,
+     "sample": "Çocukken Trabzon'da, denize yakın küçük bir evde yaşardık. Annem öğretmendi, babam bir fabrikada çalışırdı. Her sabah ablamla birlikte yürüyerek okula giderdik. Okuldan sonra ders çalışıp sokakta arkadaşlarımla top oynardım. Hafta sonları dedemin bahçesine giderdik. Dedem bize ağaçtan meyve toplamayı öğretirdi. Yazları her gün denize girerdik ve akşamları balık yerdik. Çok az televizyon izlerdim.\n\nŞimdi İstanbul'da yaşıyorum ve bir bankada çalışıyorum. Hayatım çok daha hızlı. Artık hiç top oynamıyorum, çünkü boş zamanım yok. Keşke daha sık Trabzon'a gidebilsem!",
+     "sampleEn": "As a child we lived in Trabzon, in a small house near the sea. My mother was a teacher, my father worked in a factory. Every morning my older sister and I walked to school together. After school I did my homework and then played football in the street with my friends. At weekends we used to go to my grandfather's garden. My grandfather taught us to pick fruit from the trees. In summer we went swimming in the sea every day and ate fish in the evenings. I watched very little television.\n\nNow I live in Istanbul and work at a bank. My life is much faster. I don't play football at all any more, because I have no free time. If only I could go to Trabzon more often!",
+     "checklist": [
+      "Says where you lived as a child and who you lived with",
+      "Describes what you did every day and at weekends or in summer",
+      "Compares your childhood with your life now",
+      "Uses the aorist + *-DI* for past habits (*yaşardık*, *giderdik*, *oynardım*)",
+      "Links actions with *-(y)Ip* or *-(y)ArAk* (*çalışıp*, *yürüyerek*)"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "tr:a2:s01",
+     "title": "Bir yolculuk",
+     "task": "Bir yolculuğunuzu anlatın.",
+     "taskEn": "Talk about a trip you have made.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Nereye gittiniz, kiminle?",
+       "en": "Where did you go, and who with?"
+      },
+      {
+       "text": "Nasıl gittiniz?",
+       "en": "How did you travel?"
+      },
+      {
+       "text": "Orada ne yaptınız?",
+       "en": "What did you do there?"
+      },
+      {
+       "text": "En çok neyi beğendiniz?",
+       "en": "What did you like most?"
+      },
+      {
+       "text": "Oraya tekrar gitmek ister misiniz?",
+       "en": "Would you like to go there again?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Geçen yaz ... gittik.",
+       "en": "Last summer we went to ..."
+      },
+      {
+       "text": "Otele eşyalarımızı bırakıp ...",
+       "en": "After leaving our things at the hotel, ..."
+      },
+      {
+       "text": "Akşam yemeğinden sonra ...",
+       "en": "After dinner ..."
+      },
+      {
+       "text": "En çok ... beğendim.",
+       "en": "What I liked most was ..."
+      },
+      {
+       "text": "Keşke ...",
+       "en": "If only ..."
+      }
+     ],
+     "sample": "Geçen yaz eşimle ve iki arkadaşımızla Karadeniz'e gittik. İstanbul'dan Trabzon'a uçakla gittik, sonra havaalanında bir araba kiraladık. Otele eşyalarımızı bırakıp hemen şehri gezdik. İkinci gün Uzungöl'e gittik. Göl çok güzeldi ve her yer yeşildi. Göl kenarında yürüyerek çok fotoğraf çektik. Akşam yemeğinden sonra bir çay bahçesinde oturup saatlerce konuştuk. Karadeniz'de hava her gün değişiyordu: sabah güneş vardı, öğleden sonra yağmur yağıyordu. Yemekler de harikaydı. En çok balığı ve mısır ekmeğini beğendim. Orada insanlar çok sıcak ve yardımseverdi. Gelecek yaz mutlaka tekrar gitmek istiyorum. Keşke her yaz Karadeniz'e gidebilsem!",
+     "sampleEn": "Last summer I went to the Black Sea coast with my wife and two of our friends. We flew from Istanbul to Trabzon, then rented a car at the airport. We left our things at the hotel and went straight out to see the city. On the second day we went to Uzungöl. The lake was very beautiful and everything was green. We walked along the lake and took lots of photos. After dinner we sat in a tea garden and talked for hours. On the Black Sea the weather changed every day: in the morning there was sun, in the afternoon it was raining. The food was wonderful too. What I liked most was the fish and the cornbread. The people there were very warm and helpful. Next summer I definitely want to go again. If only I could go to the Black Sea every summer!",
+     "checklist": [
+      "Says where you went, who with and how you travelled",
+      "Describes at least three things you did there, in the past tense (*gittik*, *gezdik*, *çektik*)",
+      "Links actions with *-(y)Ip* or *-(y)ArAk* (*bırakıp*, *yürüyerek*)",
+      "Says what you liked most and whether you want to go again",
+      "Speaks for about two minutes without long pauses"
+     ]
+    },
+    {
+     "id": "tr:a2:s02",
+     "title": "Sağlıklı yaşamak",
+     "task": "Bir arkadaşınız her zaman yorgun ve daha sağlıklı yaşamak istiyor. Ona tavsiye verin.",
+     "taskEn": "A friend of yours is always tired and wants to live more healthily. Give them advice.",
+     "seconds": 90,
+     "questions": [
+      {
+       "text": "Arkadaşınız ne yemeli, ne yememeli?",
+       "en": "What should your friend eat, and what not?"
+      },
+      {
+       "text": "Kaç saat uyumalı?",
+       "en": "How many hours should they sleep?"
+      },
+      {
+       "text": "Hangi sporu yapabilir?",
+       "en": "Which sport can they do?"
+      },
+      {
+       "text": "Siz sağlıklı yaşamak için ne yaparsınız?",
+       "en": "What do you do to live healthily?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Bence ... yemelisin.",
+       "en": "I think you should eat ..."
+      },
+      {
+       "text": "Eğer erken yatarsan ...",
+       "en": "If you go to bed early, ..."
+      },
+      {
+       "text": "Sağlıklı olmak için ... gerek.",
+       "en": "To be healthy, you need ..."
+      },
+      {
+       "text": "Ben her sabah ...",
+       "en": "Every morning I ..."
+      },
+      {
+       "text": "Akşamları hiç ... içme.",
+       "en": "Don't drink any ... in the evenings."
+      }
+     ],
+     "sample": "Bence sen çok az uyuyorsun. Her gece en az yedi saat uyumalısın. Yatmadan önce telefona bakma. Sabah kahvaltı yapmadan evden çıkma. Sağlıklı olmak için sebze ve meyve yemen gerek. Çok fazla şeker ve tuz yememelisin. Su da çok önemli; her gün sekiz bardak su içmelisin. Akşamları hiç kahve içme. Eğer akşam kahve içersen uyuyamazsın. Spor için pahalı bir spor salonuna gitmek zorunda değilsin. Her gün yarım saat yürüyebilirsin ya da bisiklete binebilirsin. Ben her sabah işe gitmeden önce parkta koşarım. Hafta sonları hem yüzerim hem de dağda yürürüm. Bu yüzden kendimi çok iyi hissediyorum. İstersen cumartesi benimle yürüyüşe gelebilirsin.",
+     "sampleEn": "I think you sleep too little. You should sleep at least seven hours every night. Don't look at your phone before going to bed. Don't leave the house in the morning without having breakfast. To be healthy you need to eat vegetables and fruit. You shouldn't eat too much sugar and salt. Water is very important too; you should drink eight glasses of water every day. Don't drink any coffee in the evenings. If you drink coffee in the evening, you can't sleep. For exercise you don't have to go to an expensive gym. You can walk for half an hour every day or ride a bike. Every morning before going to work I run in the park. At weekends I both swim and walk in the mountains. That's why I feel very good. If you like, you can come for a walk with me on Saturday.",
+     "checklist": [
+      "Gives advice on food, sleep and exercise",
+      "Uses *-mAlI* and *-mAmAlI* for advice (*uyumalısın*, *yememelisin*)",
+      "Uses *-mAk zorunda* or *gerek* at least once (*gitmek zorunda değilsin*, *yemen gerek*)",
+      "Uses at least one condition with *-sA* (*içersen*, *istersen*)",
+      "Says what you do yourself to stay healthy"
+     ]
+    },
+    {
+     "id": "tr:a2:s03",
+     "title": "Benim şehrim",
+     "task": "Bir yabancı arkadaşınız şehrinize geliyor. Ona şehrinizi anlatın.",
+     "taskEn": "A friend from abroad is coming to your city. Tell them about your city.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Şehrinizde neyi mutlaka görmeli?",
+       "en": "What must they see in your city?"
+      },
+      {
+       "text": "Hangi yemekleri denemeli?",
+       "en": "Which dishes should they try?"
+      },
+      {
+       "text": "Şehirde nasıl gezebilir?",
+       "en": "How can they get around the city?"
+      },
+      {
+       "text": "Hangi mevsimde gelmek daha iyi?",
+       "en": "Which season is it better to come in?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Şehrimde ... var.",
+       "en": "In my city there is ..."
+      },
+      {
+       "text": "Mutlaka ... görmelisin.",
+       "en": "You must definitely see ..."
+      },
+      {
+       "text": "... için ... gidebilirsin.",
+       "en": "For ... you can go to ..."
+      },
+      {
+       "text": "Denize bakan bir ...",
+       "en": "A ... with a view of the sea"
+      },
+      {
+       "text": "Bence en güzel mevsim ...",
+       "en": "I think the best season is ..."
+      }
+     ],
+     "sample": "Ben İzmir'de yaşıyorum. İzmir, Türkiye'nin üçüncü büyük şehri ve deniz kenarında. Buraya gelirsen mutlaka Kemeraltı'nı görmelisin. Kemeraltı çok eski ve büyük bir çarşı. Orada hem alışveriş yapabilir hem de Türk kahvesi içebilirsin. Sabah kahvaltıda mutlaka simit ve peynir yemelisin. Akşam denize bakan bir restoranda balık yiyebilirsin. Şehirde gezmek için otobüse ya da vapura binebilirsin. Vapurla Karşıyaka'ya gitmek hem ucuz hem de çok güzel. Denize girmek istersen Çeşme'ye gidebilirsin; arabayla bir saat sürer. Bence en güzel mevsim ilkbahar, çünkü yazın hava çok sıcak. Nisan ya da mayısta gelirsen hava ne çok sıcak ne çok soğuk olur.",
+     "sampleEn": "I live in İzmir. İzmir is Turkey's third largest city and lies by the sea. If you come here, you must see Kemeraltı. Kemeraltı is a very old and big market. There you can both go shopping and drink Turkish coffee. For breakfast you must have simit and cheese. In the evening you can eat fish in a restaurant with a view of the sea. To get around the city you can take the bus or the ferry. Going to Karşıyaka by ferry is both cheap and very nice. If you want to swim in the sea, you can go to Çeşme; it takes an hour by car. I think the best season is spring, because in summer the weather is very hot. If you come in April or May, the weather is neither too hot nor too cold.",
+     "checklist": [
+      "Names at least two places to see and one dish to try",
+      "Explains how to get around the city",
+      "Recommends a season and says why (*çünkü*)",
+      "Uses *-mAlI* and *-(y)Abil* for advice and possibilities (*görmelisin*, *gidebilirsin*)",
+      "Uses *hem ... hem de* or *ne ... ne* at least once"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr:test:b1",
+   "course": "tr",
+   "level": "B1",
+   "grammar": [
+    {
+     "text": "Bu sabah sana ___ ama işten çıkamadım.",
+     "en": "I was going to drop by your place this morning, but I couldn't get away from work.",
+     "options": [
+      "uğradım",
+      "uğrayacaktım",
+      "uğruyorum",
+      "uğrayacağım"
+     ],
+     "answer": 1,
+     "explain": "A plan that did not happen is the future plus the past: *uğrayacak* + *-tım* gives *uğrayacaktım* 'I was going to drop by'.",
+     "lesson": "tr:g:compound-tenses"
+    },
+    {
+     "text": "Biraz daha erken çıksaydık, treni ___.",
+     "en": "If we had left a little earlier, we wouldn't have missed the train.",
+     "options": [
+      "kaçırmayız",
+      "kaçırmadık",
+      "kaçırmazdık",
+      "kaçırmayacağız"
+     ],
+     "answer": 2,
+     "explain": "An unreal past condition with *-saydık* is answered by the aorist plus the past: *kaçırmazdık* 'we wouldn't have missed'.",
+     "lesson": "tr:g:compound-tenses"
+    },
+    {
+     "text": "Geçen hafta bana ___ kitabı çok beğendim.",
+     "en": "I really liked the book you gave me last week.",
+     "options": [
+      "verdiğin",
+      "veren",
+      "verdiğim",
+      "verecek"
+     ],
+     "answer": 0,
+     "explain": "'The book you gave' is an object relative, so it takes *-diğ-* with the doer's possessive ending: *verdiğin* (you), not *veren* 'who gives'.",
+     "lesson": "tr:g:participles-dik-acak"
+    },
+    {
+     "text": "Gelecek ay tatilde ___ otel denize çok yakınmış.",
+     "en": "Apparently the hotel we'll be staying at on holiday next month is very close to the sea.",
+     "options": [
+      "kaldığımız",
+      "kalan",
+      "kalıyoruz",
+      "kalacağımız"
+     ],
+     "answer": 3,
+     "explain": "*Gelecek ay* points to the future, so the object relative is *-acak* + possessive: *kalacağımız* 'where we will stay'.",
+     "lesson": "tr:g:participles-dik-acak"
+    },
+    {
+     "text": "Elif'in yeni bir işe ___ duydum.",
+     "en": "I heard that Elif has started a new job.",
+     "options": [
+      "başladı",
+      "başladığını",
+      "başlayan",
+      "başlamayı"
+     ],
+     "answer": 1,
+     "explain": "A fact you heard becomes a noun clause with *-dığı* + accusative, and the doer *Elif'in* is in the genitive: *başladığını*.",
+     "lesson": "tr:g:noun-clauses"
+    },
+    {
+     "text": "Akşamları dışarı çıkmaktansa evde kitap ___ tercih ederim.",
+     "en": "In the evenings I prefer reading at home to going out.",
+     "options": [
+      "okumak",
+      "okuduğu",
+      "okumayı",
+      "okumaya"
+     ],
+     "answer": 2,
+     "explain": "*Tercih etmek* takes its object in the accusative, so the verbal noun is *okumayı*.",
+     "lesson": "tr:g:noun-clauses"
+    },
+    {
+     "text": "Selin bana yaz tatilinde nereye ___ sordu.",
+     "en": "Selin asked me where I would go on my summer holiday.",
+     "options": [
+      "gidecek miyim",
+      "gideceğimi",
+      "gitmemi",
+      "gideyim"
+     ],
+     "answer": 1,
+     "explain": "A reported question is a noun clause in the accusative; the question word stays and the future becomes *-eceğ-* + possessive: *gideceğimi*.",
+     "lesson": "tr:g:reported-speech"
+    },
+    {
+     "text": "Müşteri, siparişinin hazır olup ___ sordu.",
+     "en": "The customer asked whether his order was ready.",
+     "options": [
+      "olmadığını",
+      "olmadı",
+      "olmasını",
+      "olmaz"
+     ],
+     "answer": 0,
+     "explain": "A reported yes/no question repeats the verb, positive with *-up* and then negative: *olup olmadığını* 'whether it was'.",
+     "lesson": "tr:g:reported-speech"
+    },
+    {
+     "text": "Otobüs ___ kadar durakta yarım saat bekledik.",
+     "en": "We waited at the stop for half an hour until the bus came.",
+     "options": [
+      "geldiğinde",
+      "gelince",
+      "gelene",
+      "gelirken"
+     ],
+     "answer": 2,
+     "explain": "'Until' is *-(y)ana kadar*: *gelene kadar*; the other forms cannot stand before *kadar*.",
+     "lesson": "tr:g:time-clauses"
+    },
+    {
+     "text": "İzmir'e ___ beri bu mahallede oturuyoruz.",
+     "en": "We have lived in this neighbourhood since we moved to İzmir.",
+     "options": [
+      "taşınınca",
+      "taşındığımızdan",
+      "taşınırken",
+      "taşınana"
+     ],
+     "answer": 1,
+     "explain": "'Since' is *-dığı* + possessive + ablative + *beri*: *taşındığımızdan beri*.",
+     "lesson": "tr:g:time-clauses"
+    },
+    {
+     "text": "Yağmur ___ rağmen parkta piknik yaptık.",
+     "en": "Although it was raining, we had a picnic in the park.",
+     "options": [
+      "yağdığı",
+      "yağsa",
+      "yağdığından",
+      "yağmasına"
+     ],
+     "answer": 3,
+     "explain": "*Rağmen* follows a verbal noun in *-ma* + possessive + dative: *yağmasına rağmen*.",
+     "lesson": "tr:g:cause-concession"
+    },
+    {
+     "text": "Kızım hasta ___ için bugün işe gidemedim.",
+     "en": "I couldn't go to work today because my daughter is ill.",
+     "options": [
+      "olduğu",
+      "olması",
+      "olsa",
+      "olunca"
+     ],
+     "answer": 0,
+     "explain": "'Because' is *-dığı* + possessive + *için*: *hasta olduğu için*; *olması için* would mean 'so that she is ill'.",
+     "lesson": "tr:g:cause-concession"
+    },
+    {
+     "text": "Bu ev 1950 yılında ___.",
+     "en": "This house was built in 1950.",
+     "options": [
+      "yaptı",
+      "yapıldı",
+      "yaptırdı"
+     ],
+     "answer": 1,
+     "explain": "The house does not build anything, it is built: the passive of *yapmak* is *yapılmak*, so *yapıldı*.",
+     "lesson": "tr:g:voice"
+    },
+    {
+     "text": "Hava çok soğuktu, ___ maça gittik.",
+     "en": "It was very cold; we went to the match anyway.",
+     "options": [
+      "ayrıca",
+      "hatta",
+      "yine de",
+      "çünkü"
+     ],
+     "answer": 2,
+     "explain": "Doing something despite the cold is a contrast: *yine de* 'still, anyway'.",
+     "lesson": "tr:g:connectors-b1"
+    },
+    {
+     "text": "Yeni işime alışmak biraz zaman ___.",
+     "en": "Getting used to my new job took some time.",
+     "options": [
+      "yaptı",
+      "verdi",
+      "aldı",
+      "etti"
+     ],
+     "answer": 2,
+     "explain": "Turkish says *zaman almak* 'to take time', like English.",
+     "lesson": null
+    },
+    {
+     "text": "Bu konuda ___ tamamen katılıyorum.",
+     "en": "I completely agree with you on this.",
+     "options": [
+      "size",
+      "sizi",
+      "sizden",
+      "sizde"
+     ],
+     "answer": 0,
+     "explain": "*Katılmak* 'to agree with, to join' takes the dative: *size katılıyorum*.",
+     "lesson": null
+    },
+    {
+     "text": "Bugün çok işim var, sana yardım ___.",
+     "en": "I have a lot of work today; I can't help you.",
+     "options": [
+      "yapamam",
+      "edemem",
+      "veremem"
+     ],
+     "answer": 1,
+     "explain": "'To help' is *yardım etmek*, so 'I can't help' is *yardım edemem*.",
+     "lesson": null
+    },
+    {
+     "text": "Yeni komşularımızdan hiç ___.",
+     "en": "I didn't like our new neighbours at all.",
+     "options": [
+      "sevmedim",
+      "beğenmedim",
+      "istemedim",
+      "hoşlanmadım"
+     ],
+     "answer": 3,
+     "explain": "Only *hoşlanmak* takes the ablative *-dan*; *sevmek* and *beğenmek* take the accusative.",
+     "lesson": null
+    },
+    {
+     "text": "Ailemle güzel bir hafta sonu ___.",
+     "en": "I spent a lovely weekend with my family.",
+     "options": [
+      "geçirdim",
+      "harcadım",
+      "yaptım",
+      "kaldım"
+     ],
+     "answer": 0,
+     "explain": "Time is spent with *geçirmek*; *harcamak* is for spending money.",
+     "lesson": null
+    },
+    {
+     "text": "Bu akşam sinemaya gitmeye ne ___?",
+     "en": "How about going to the cinema this evening?",
+     "options": [
+      "dedin",
+      "söylersin",
+      "dersin",
+      "konuşursun"
+     ],
+     "answer": 2,
+     "explain": "*Ne dersin?* 'what do you say?' is the fixed way to suggest something, with the aorist of *demek*.",
+     "lesson": null
+    }
+   ],
+   "reading": [
+    {
+     "id": "tr:b1:r01",
+     "kind": "notice",
+     "title": "Sayın Apartman Sakinleri",
+     "paragraphs": [
+      {
+       "text": "Binamızın asansörü 14 Ocak günü bakıma alınacak. Bakım sabah saat 9.00'da başlayacak ve teknik ekibin söylediğine göre akşam 17.00'ye kadar sürecek. Bu süre içinde asansörü kullanamayacaksınız.",
+       "en": "Our building's lift will be taken out of service for maintenance on 14 January. The maintenance will start at 9:00 in the morning and, according to the technical team, will last until 17:00 in the evening. During this time you will not be able to use the lift."
+      },
+      {
+       "text": "Bu durumun yaşlı komşularımız ve küçük çocuklu aileler için zor olacağını biliyoruz. Ağır alışverişi olan veya merdivenleri çıkmakta zorlanan sakinlerimiz kapıcımız Hasan Bey'den yardım isteyebilir. Hasan Bey gün boyunca binada olacak. Bakım sırasında teknik ekip merdivenleri de kullanacak, bu yüzden lütfen bisikletlerinizi ve ayakkabılarınızı merdivenlerde bırakmayın.",
+       "en": "We know that this will be difficult for our elderly neighbours and for families with small children. Residents who have heavy shopping or who find it hard to climb the stairs can ask our caretaker, Mr Hasan, for help. Mr Hasan will be in the building all day. During the maintenance the technical team will also use the stairs, so please do not leave your bicycles and shoes on the stairs."
+      },
+      {
+       "text": "Ayrıca aynı gün saat 13.00 ile 15.00 arasında binada su olmayacak. Lütfen ihtiyacınız olan suyu önceden ayırın. Anlayışınız için teşekkür ederiz.\nApartman Yönetimi",
+       "en": "In addition, on the same day there will be no water in the building between 13:00 and 15:00. Please set aside the water you need in advance. Thank you for your understanding.\nThe Building Management"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Asansör ne zaman tekrar çalışacak?",
+       "en": "When will the lift work again?",
+       "options": [
+        "14 Ocak'ta saat 13.00'te",
+        "14 Ocak akşamı saat 17.00'den sonra",
+        "15 Ocak sabahı saat 9.00'da"
+       ],
+       "answer": 1,
+       "explain": "The maintenance lasts *akşam 17.00'ye kadar* on 14 January; 13:00 is when the water goes off."
+      },
+      {
+       "question": "Merdivenleri çıkmakta zorlanan biri ne yapabilir?",
+       "en": "What can someone who finds it hard to climb the stairs do?",
+       "options": [
+        "Yönetimi arayabilir.",
+        "Hasan Bey'den yardım isteyebilir.",
+        "Başka bir binanın asansörünü kullanabilir."
+       ],
+       "answer": 1,
+       "explain": "The notice says these residents *kapıcımız Hasan Bey'den yardım isteyebilir*."
+      },
+      {
+       "question": "Saat 13.00 ile 15.00 arasında ne olacak?",
+       "en": "What will happen between 13:00 and 15:00?",
+       "options": [
+        "Binada su olmayacak.",
+        "Elektrik olmayacak.",
+        "Kapıcı binada olmayacak."
+       ],
+       "answer": 0,
+       "explain": "*Binada su olmayacak*: the water is off, which is why residents should set some aside."
+      }
+     ]
+    },
+    {
+     "id": "tr:b1:r02",
+     "kind": "email",
+     "title": "Konu: Yeni ofisimiz",
+     "paragraphs": [
+      {
+       "text": "Merhaba arkadaşlar,\nbildiğiniz gibi şirketimiz ay sonunda Kadıköy'deki yeni binaya taşınıyor. Taşınmadan önce herkesin masasını boşaltması ve kişisel eşyalarını kutulara koyması gerekiyor. Kutuları perşembe günü masalarınıza bırakacağız; lütfen her kutunun üzerine adınızı ve bölümünüzü yazın.",
+       "en": "Hello everyone,\nas you know, our company is moving to the new building in Kadıköy at the end of the month. Before the move everyone needs to clear their desk and put their personal things into boxes. We will leave the boxes on your desks on Thursday; please write your name and your department on each box."
+      },
+      {
+       "text": "Yeni ofis eskisinden daha büyük ve metroya sadece beş dakika uzaklıkta. Ayrıca binada bir kafe ve küçük bir spor salonu var. Ancak otopark yeri az olduğu için arabayla gelecek olanların bana önceden haber vermesini rica ediyorum. Yer kalmazsa yakındaki belediye otoparkı kullanılabilir.",
+       "en": "The new office is bigger than the old one and only five minutes from the metro. There is also a café and a small gym in the building. However, because there are few parking spaces, I ask those who will come by car to let me know in advance. If there is no space left, the nearby municipal car park can be used."
+      },
+      {
+       "text": "Taşınma günü olan 30 Nisan'da ofis kapalı olacak; o gün evden çalışacağız. Sorularınız olursa bana yazabilirsiniz.\nKolay gelsin,\nDeniz",
+       "en": "On 30 April, the day of the move, the office will be closed; that day we will work from home. If you have any questions, you can write to me.\nHave a good day at work,\nDeniz"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Çalışanlar kutulara ne yazmalı?",
+       "en": "What should the employees write on the boxes?",
+       "options": [
+        "Adlarını ve bölümlerini",
+        "Yeni ofisin adresini",
+        "Kutuların içindeki eşyaları"
+       ],
+       "answer": 0,
+       "explain": "Deniz asks *her kutunun üzerine adınızı ve bölümünüzü yazın*."
+      },
+      {
+       "question": "Arabayla gelmek isteyenler ne yapmalı?",
+       "en": "What should those who want to come by car do?",
+       "options": [
+        "Belediye otoparkını aramalı.",
+        "Deniz'e önceden haber vermeli.",
+        "Metroyu kullanmalı."
+       ],
+       "answer": 1,
+       "explain": "Because parking is limited, Deniz asks drivers *bana önceden haber vermesini*; the municipal car park is only for when no space is left."
+      },
+      {
+       "question": "Çalışanlar 30 Nisan'da nerede çalışacak?",
+       "en": "Where will the employees work on 30 April?",
+       "options": [
+        "Eski ofiste",
+        "Yeni ofiste",
+        "Evde"
+       ],
+       "answer": 2,
+       "explain": "On moving day the office is closed: *o gün evden çalışacağız*."
+      }
+     ]
+    },
+    {
+     "id": "tr:b1:r03",
+     "kind": "article",
+     "title": "Şehirde bisikletle dolaşmak artık daha kolay",
+     "paragraphs": [
+      {
+       "text": "Eskişehir Belediyesi geçen ay şehirde yeni bir bisiklet kiralama sistemi kurdu. Şehrin otuz farklı noktasında artık bisiklet istasyonları var. Bisiklet kiralamak isteyenler önce telefonlarına belediyenin uygulamasını indiriyor ve kayıt oluyor. Ondan sonra telefonla bir bisiklet seçip istasyondan alabiliyorlar.",
+       "en": "Last month the Eskişehir municipality set up a new bike rental system in the city. There are now bike stations at thirty different points in the city. People who want to rent a bike first download the municipality's app to their phone and register. After that they can choose a bike with their phone and take it from the station."
+      },
+      {
+       "text": "İlk yarım saat ücretsiz; daha uzun kullananlar her saat için yirmi lira ödüyor. Öğrenciler ise öğrenci kartlarıyla yarı fiyatına kiralayabiliyor. Bisikletler herhangi bir istasyona bırakılabiliyor.",
+       "en": "The first half hour is free; those who use it longer pay twenty lira for every hour. Students, on the other hand, can rent at half price with their student card. The bikes can be left at any station."
+      },
+      {
+       "text": "Belediye başkanının söylediğine göre sistem ilk ayda beklenenden çok daha fazla kullanılmış: on beş bin kişi sisteme kayıt olmuş. Ancak bazı kullanıcılar şehir merkezinde bisiklet yollarının hâlâ yeterli olmadığından şikâyet ediyor. Belediye gelecek yıl on kilometre yeni bisiklet yolu yapacağını açıkladı.",
+       "en": "According to the mayor, the system was used much more than expected in the first month: fifteen thousand people registered with it. However, some users complain that there are still not enough bike lanes in the city centre. The municipality announced that it will build ten kilometres of new bike lanes next year."
+      }
+     ],
+     "glossary": [
+      {
+       "form": "uygulamasını",
+       "lemma": "uygulama",
+       "en": "app"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Bisiklet kiralamak için önce ne yapmak gerekiyor?",
+       "en": "What do you need to do first to rent a bike?",
+       "options": [
+        "Belediyeye gitmek",
+        "Uygulamayı indirip kayıt olmak",
+        "İstasyonda para ödemek"
+       ],
+       "answer": 1,
+       "explain": "Renters *önce telefonlarına belediyenin uygulamasını indiriyor ve kayıt oluyor*."
+      },
+      {
+       "question": "Bisikletler nereye bırakılabiliyor?",
+       "en": "Where can the bikes be left?",
+       "options": [
+        "Sadece alındıkları istasyona",
+        "Herhangi bir istasyona",
+        "Belediye binasının önüne"
+       ],
+       "answer": 1,
+       "explain": "The article says *bisikletler herhangi bir istasyona bırakılabiliyor*."
+      },
+      {
+       "question": "Bazı kullanıcılar neden memnun değil?",
+       "en": "Why are some users not satisfied?",
+       "options": [
+        "Bisikletler çok pahalı olduğu için",
+        "Sistem iyi çalışmadığı için",
+        "Şehir merkezinde yeterli bisiklet yolu olmadığı için"
+       ],
+       "answer": 2,
+       "explain": "They complain that *bisiklet yollarının hâlâ yeterli olmadığından*; the system itself is used more than expected."
+      }
+     ]
+    },
+    {
+     "id": "tr:b1:r04",
+     "kind": "message",
+     "title": "Ayşe Hanım'dan mesaj",
+     "paragraphs": [
+      {
+       "text": "Merhaba Zeynep,\nyarın sabah erkenden Antalya'ya, kızımın yanına gidiyorum. Torunum doğdu, iki hafta onlara yardım edeceğim. Senden küçük bir ricam var: ben yokken çiçeklerimi sular mısın?",
+       "en": "Hello Zeynep,\nearly tomorrow morning I'm going to Antalya, to my daughter's. My grandchild has been born, and I'll help them for two weeks. I have a small favour to ask you: could you water my plants while I'm away?"
+      },
+      {
+       "text": "Salondaki büyük çiçekler haftada iki kez su istiyor, ama mutfaktakileri haftada bir kez sulaman yeterli. Büyükleri pazartesi ve perşembe günleri sularsan çok iyi olur. Çok su verirsen ölebilirler, o yüzden lütfen dikkat et. Anahtarı bu akşam sana getiririm.",
+       "en": "The big plants in the living room need water twice a week, but it's enough if you water the ones in the kitchen once a week. It would be great if you watered the big ones on Mondays and Thursdays. If you give them too much water they can die, so please be careful. I'll bring you the key this evening."
+      },
+      {
+       "text": "Ayrıca postacı bir paket getirecekmiş; gelirse benim yerime alabilir misin? Bir sorun olursa beni arayabilirsin; telefonum hep açık olacak. Döndüğümde sana Antalya'dan portakal getireceğim!\nSevgiler,\nAyşe",
+       "en": "Also, apparently the postman is going to bring a parcel; if he comes, could you take it for me? If there's a problem you can call me; my phone will always be on. When I'm back I'll bring you oranges from Antalya!\nLove,\nAyşe"
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Ayşe Hanım neden Antalya'ya gidiyor?",
+       "en": "Why is Mrs Ayşe going to Antalya?",
+       "options": [
+        "Tatil yapmak için",
+        "Kızına yardım etmek için",
+        "Yeni bir eve taşınmak için"
+       ],
+       "answer": 1,
+       "explain": "Her grandchild has been born and she will help her daughter's family: *iki hafta onlara yardım edeceğim*."
+      },
+      {
+       "question": "Mutfaktaki çiçekler ne sıklıkla sulanmalı?",
+       "en": "How often should the plants in the kitchen be watered?",
+       "options": [
+        "Her gün",
+        "Haftada iki kez",
+        "Haftada bir kez"
+       ],
+       "answer": 2,
+       "explain": "Twice a week is for the big plants in the living room; *mutfaktakileri haftada bir kez sulaman yeterli*."
+      },
+      {
+       "question": "Ayşe Hanım Zeynep'ten başka ne istiyor?",
+       "en": "What else does Mrs Ayşe ask Zeynep for?",
+       "options": [
+        "Paketini almasını",
+        "Postaneye gitmesini",
+        "Anahtarı kızına vermesini"
+       ],
+       "answer": 0,
+       "explain": "She asks *gelirse benim yerime alabilir misin?* about the parcel the postman will bring."
+      }
+     ]
+    },
+    {
+     "id": "tr:b1:r05",
+     "kind": "story",
+     "title": "Babaannemin yeni telefonu",
+     "paragraphs": [
+      {
+       "text": "Babaannem yetmiş sekiz yaşında ve Trabzon'da tek başına yaşıyor. Geçen ay doğum günü için ona akıllı bir telefon aldık. İlk başta telefonu hiç sevmedi. \"Benim eski telefonum yeter, bu kadar düğmeyi ne yapayım?\" dedi.",
+       "en": "My grandmother is seventy-eight and lives on her own in Trabzon. Last month we bought her a smartphone for her birthday. At first she didn't like the phone at all. \"My old phone is enough for me, what am I supposed to do with all these buttons?\" she said."
+      },
+      {
+       "text": "Ben de hafta sonları onu görüntülü arayıp telefonu nasıl kullanacağını anlatmaya başladım. Önce fotoğraf çekmeyi, sonra mesaj göndermeyi öğrendi. Bazı şeyleri unutsa bile hiç vazgeçmedi; unutmamak için her şeyi küçük bir deftere yazdı.",
+       "en": "So at weekends I started video-calling her and explaining how to use the phone. First she learned to take photos, then to send messages. Even if she forgot some things, she never gave up; so as not to forget, she wrote everything down in a small notebook."
+      },
+      {
+       "text": "Şimdi babaannem neredeyse her gün aile grubuna bahçesindeki çiçeklerin fotoğraflarını gönderiyor. Hatta geçen hafta ilk kez kendi başına internetten market alışverişi yaptı. Telefonu ilk aldığımızda bu kadar çabuk öğreneceğini hiç düşünmemiştim.",
+       "en": "Now my grandmother sends photos of the flowers in her garden to the family group almost every day. Last week she even did her grocery shopping online on her own for the first time. When we first bought the phone, I never thought she would learn so quickly."
+      }
+     ],
+     "glossary": [],
+     "questions": [
+      {
+       "question": "Babaanne telefonu ilk aldığında ne düşündü?",
+       "en": "What did the grandmother think when she first got the phone?",
+       "options": [
+        "Eski telefonunun yeterli olduğunu",
+        "Telefonun çok pahalı olduğunu",
+        "Telefonun rengini sevmediğini"
+       ],
+       "answer": 0,
+       "explain": "She said *Benim eski telefonum yeter*: her old phone was enough."
+      },
+      {
+       "question": "Babaanne öğrendiklerini unutmamak için ne yaptı?",
+       "en": "What did the grandmother do so as not to forget what she had learned?",
+       "options": [
+        "Her gün torununu aradı.",
+        "Her şeyi bir deftere yazdı.",
+        "Bir kursa gitti."
+       ],
+       "answer": 1,
+       "explain": "*Unutmamak için her şeyi küçük bir deftere yazdı*; it was the grandchild who called her, at weekends."
+      },
+      {
+       "question": "Babaanne geçen hafta ne yaptı?",
+       "en": "What did the grandmother do last week?",
+       "options": [
+        "İlk kez kendi başına internetten alışveriş yaptı.",
+        "Aile grubuna ilk kez fotoğraf gönderdi.",
+        "Torununu görmeye geldi."
+       ],
+       "answer": 0,
+       "explain": "*Geçen hafta ilk kez kendi başına internetten market alışverişi yaptı*; she sends photos almost every day."
+      }
+     ]
+    }
+   ],
+   "listening": [
+    {
+     "id": "tr:b1:l01",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Sayın yolcular, saat on dört otuzda Ankara'ya kalkacak olan trenimiz yirmi beş dakika gecikecektir.",
+       "en": "Dear passengers, our train to Ankara, which was due to leave at 14:30, will be twenty-five minutes late."
+      },
+      {
+       "speaker": "A",
+       "text": "Trenimiz saat on dört elli beşte kalkacaktır. Anlayışınız için teşekkür ederiz.",
+       "en": "Our train will leave at 14:55. Thank you for your understanding."
+      }
+     ],
+     "question": "Tren saat kaçta kalkacak?",
+     "en": "What time will the train leave?",
+     "options": [
+      "On dört otuzda",
+      "On dört elli beşte",
+      "On dört yirmi beşte"
+     ],
+     "answer": 1,
+     "explain": "The train was due at 14:30 (on dört otuz) and is 25 minutes late, so it leaves at 14:55 (on dört elli beş)."
+    },
+    {
+     "id": "tr:b1:l02",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba Selin Hanım, Güneş Diş Kliniğinden arıyorum.",
+       "en": "Hello Ms Selin, I'm calling from the Güneş Dental Clinic."
+      },
+      {
+       "speaker": "A",
+       "text": "Doktorumuz hasta olduğu için salı saat ondaki randevunuzu iptal etmek zorunda kaldık.",
+       "en": "Because our doctor is ill, we have had to cancel your appointment on Tuesday at ten."
+      },
+      {
+       "speaker": "A",
+       "text": "Perşembe saat on bir buçukta gelebilir misiniz? Uygun değilse lütfen bizi arayın.",
+       "en": "Can you come on Thursday at half past eleven? If that doesn't suit you, please call us."
+      }
+     ],
+     "question": "Klinik, Selin Hanım'a hangi zamanı öneriyor?",
+     "en": "Which time does the clinic suggest to Ms Selin?",
+     "options": [
+      "Salı saat onda",
+      "Perşembe saat onda",
+      "Perşembe saat on bir buçukta"
+     ],
+     "answer": 2,
+     "explain": "Tuesday at ten was the old appointment; the clinic asks whether she can come on Thursday at half past eleven (perşembe saat on bir buçukta)."
+    },
+    {
+     "id": "tr:b1:l03",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Toplantı yine saat üçte mi?",
+       "en": "Is the meeting at three again?"
+      },
+      {
+       "speaker": "B",
+       "text": "Hayır, değişti. Kemal Bey'e sordum.",
+       "en": "No, it has changed. I asked Mr Kemal."
+      },
+      {
+       "speaker": "B",
+       "text": "Toplantı odası boşmuş ama genel müdür bugün İzmir'deymiş.",
+       "en": "Apparently the meeting room is free, but the general manager is in İzmir today."
+      },
+      {
+       "speaker": "B",
+       "text": "O yüzden toplantı yarın sabah dokuzdaymış.",
+       "en": "So apparently the meeting is tomorrow at nine in the morning."
+      }
+     ],
+     "question": "Toplantı neden değişti?",
+     "en": "Why has the meeting changed?",
+     "options": [
+      "Kemal Bey hasta olduğu için",
+      "Toplantı odası dolu olduğu için",
+      "Genel müdür İzmir'de olduğu için"
+     ],
+     "answer": 2,
+     "explain": "The room is free (boşmuş); the reason is that the general manager is in İzmir today (genel müdür İzmir'deymiş). Kemal Bey only passed on the news."
+    },
+    {
+     "id": "tr:b1:l04",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bu montun fiyatı ne kadar?",
+       "en": "How much is this coat?"
+      },
+      {
+       "speaker": "B",
+       "text": "Normalde iki bin lira ama bu hafta yüzde yirmi indirim var.",
+       "en": "Normally two thousand lira, but this week there is a twenty percent discount."
+      },
+      {
+       "speaker": "B",
+       "text": "Ancak indirim sadece siyah montlarda. Mavi olan iki bin lira.",
+       "en": "However, the discount is only on the black coats. The blue one is two thousand lira."
+      },
+      {
+       "speaker": "A",
+       "text": "O zaman siyahını alayım.",
+       "en": "Then I'll take the black one."
+      }
+     ],
+     "question": "Müşteri mont için kaç lira ödeyecek?",
+     "en": "How many lira will the customer pay for the coat?",
+     "options": [
+      "Bin altı yüz lira",
+      "İki bin lira",
+      "Bin sekiz yüz lira"
+     ],
+     "answer": 0,
+     "explain": "The customer takes the black coat, which has the 20% discount: 2,000 minus 400 is 1,600 lira (bin altı yüz). Only the blue one costs 2,000."
+    },
+    {
+     "id": "tr:b1:l05",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Yarın İstanbul'da sabah hava güneşli olacak, sıcaklık on sekiz derece civarında.",
+       "en": "Tomorrow in İstanbul the weather will be sunny in the morning, with a temperature of around eighteen degrees."
+      },
+      {
+       "speaker": "A",
+       "text": "Öğleden sonra hava bulutlu olacak ve akşam yağmur bekleniyor.",
+       "en": "In the afternoon it will be cloudy, and rain is expected in the evening."
+      },
+      {
+       "speaker": "A",
+       "text": "Akşam dışarı çıkacaksanız şemsiyenizi unutmayın.",
+       "en": "If you are going out in the evening, don't forget your umbrella."
+      }
+     ],
+     "question": "Yarın akşam hava nasıl olacak?",
+     "en": "What will the weather be like tomorrow evening?",
+     "options": [
+      "Güneşli",
+      "Bulutlu",
+      "Yağmurlu"
+     ],
+     "answer": 2,
+     "explain": "Sunny is the morning, cloudy the afternoon; for the evening rain is expected (akşam yağmur bekleniyor, a passive form of beklemek)."
+    },
+    {
+     "id": "tr:b1:l06",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba, ben apartman yöneticisi Hasan.",
+       "en": "Hello, this is Hasan, the building manager."
+      },
+      {
+       "speaker": "A",
+       "text": "Yarın sabah dokuzdan öğlen bire kadar binada su olmayacak, çünkü ustalar bodrumda tamir yapacak.",
+       "en": "Tomorrow from nine in the morning until one in the afternoon there will be no water in the building, because workmen will be doing repairs in the basement."
+      },
+      {
+       "speaker": "A",
+       "text": "Elektrikte bir sorun yok, asansör de çalışacak. Lütfen bu akşam biraz su ayırın.",
+       "en": "There is no problem with the electricity, and the lift will work too. Please put some water aside this evening."
+      }
+     ],
+     "question": "Yarın binada ne olmayacak?",
+     "en": "What will there not be in the building tomorrow?",
+     "options": [
+      "Elektrik",
+      "Su",
+      "Asansör"
+     ],
+     "answer": 1,
+     "explain": "Hasan says there will be no water (binada su olmayacak); the electricity is fine and the lift will work."
+    },
+    {
+     "id": "tr:b1:l07",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Neredesin? Herkes restoranda seni bekliyor.",
+       "en": "Where are you? Everyone is waiting for you at the restaurant."
+      },
+      {
+       "speaker": "B",
+       "text": "Çok özür dilerim. Yolda trafik yoktu ama otobüs bozuldu.",
+       "en": "I'm very sorry. There was no traffic on the way, but the bus broke down."
+      },
+      {
+       "speaker": "B",
+       "text": "Şimdi taksiye bindim, on dakika sonra oradayım.",
+       "en": "I've just got into a taxi, I'll be there in ten minutes."
+      },
+      {
+       "speaker": "A",
+       "text": "Tamam, biz senin için de çorba söyleyelim mi?",
+       "en": "OK, shall we order soup for you too?"
+      }
+     ],
+     "question": "Arkadaşı neden geç kaldı?",
+     "en": "Why is the friend late?",
+     "options": [
+      "Yolda trafik vardı.",
+      "Taksi bulamadı.",
+      "Otobüs bozuldu."
+     ],
+     "answer": 2,
+     "explain": "There was no traffic (trafik yoktu); the bus broke down (otobüs bozuldu), and now the friend is in a taxi."
+    },
+    {
+     "id": "tr:b1:l08",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Sayın ziyaretçiler, müzemiz bugün saat on yedide kapanacaktır.",
+       "en": "Dear visitors, our museum will close today at five p.m."
+      },
+      {
+       "speaker": "A",
+       "text": "Bilet satışı yarım saat önce, saat on altı buçukta biter.",
+       "en": "Ticket sales end half an hour earlier, at half past four."
+      },
+      {
+       "speaker": "A",
+       "text": "Müzenin kafesi ise saat on sekize kadar açıktır.",
+       "en": "The museum café, however, is open until six p.m."
+      }
+     ],
+     "question": "Bugün en geç saat kaçta bilet alınabilir?",
+     "en": "What is the latest time a ticket can be bought today?",
+     "options": [
+      "On altı buçukta",
+      "On yedide",
+      "On sekizde"
+     ],
+     "answer": 0,
+     "explain": "Ticket sales end at 16:30 (on altı buçukta); 17:00 is when the museum closes and 18:00 when the café closes."
+    },
+    {
+     "id": "tr:b1:l09",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Bu ilacı nasıl kullanacağım?",
+       "en": "How should I take this medicine?"
+      },
+      {
+       "speaker": "B",
+       "text": "Günde üç kez, yemekten sonra alın. Yemekten önce almayın, mideniz ağrıyabilir.",
+       "en": "Take it three times a day, after meals. Don't take it before meals, your stomach might hurt."
+      },
+      {
+       "speaker": "A",
+       "text": "Ne kadar süre kullanmalıyım?",
+       "en": "How long should I take it for?"
+      },
+      {
+       "speaker": "B",
+       "text": "Bir hafta. Ağrınız geçse bile ilacı bitirin.",
+       "en": "One week. Even if the pain goes away, finish the medicine."
+      }
+     ],
+     "question": "İlaç nasıl alınmalı?",
+     "en": "How should the medicine be taken?",
+     "options": [
+      "Günde üç kez, yemekten sonra",
+      "Günde üç kez, yemekten önce",
+      "Günde bir kez, bir hafta boyunca"
+     ],
+     "answer": 0,
+     "explain": "The pharmacist says three times a day after meals (günde üç kez, yemekten sonra) and warns not to take it before meals; 'bir hafta' is how long, not how often."
+    },
+    {
+     "id": "tr:b1:l10",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Merhaba, Kaş'taki evinizi temmuzda kiralamak istiyoruz.",
+       "en": "Hello, we would like to rent your house in Kaş in July."
+      },
+      {
+       "speaker": "B",
+       "text": "Maalesef temmuz dolu. Ancak haziranın son iki haftası boş.",
+       "en": "Unfortunately July is full. However, the last two weeks of June are free."
+      },
+      {
+       "speaker": "B",
+       "text": "Ağustosta da yer var ama fiyatlar daha yüksek.",
+       "en": "There is also room in August, but the prices are higher."
+      },
+      {
+       "speaker": "A",
+       "text": "O zaman haziranda gelelim. Çocukların okulu da o zaman bitmiş olacak.",
+       "en": "Then let's come in June. The children's school will have finished by then, too."
+      }
+     ],
+     "question": "Aile tatile hangi ayda gidecek?",
+     "en": "In which month will the family go on holiday?",
+     "options": [
+      "Haziranda",
+      "Temmuzda",
+      "Ağustosta"
+     ],
+     "answer": 0,
+     "explain": "July is full and August is more expensive, so they choose June (o zaman haziranda gelelim)."
+    }
+   ],
+   "writing": [
+    {
+     "id": "tr:b1:w01",
+     "title": "Fotoğraf dersleri hakkında bilgi isteme",
+     "task": "Belediyenin kültür merkezinde ekim ayında fotoğraf derslerinin başlayacağını okudunuz. Kültür merkezine bir e-posta yazın. Kendinizi kısaca tanıtın, derslere neden katılmak istediğinizi açıklayın, derslerin günleri, saatleri ve ücreti hakkında bilgi isteyin ve yeni başlayanların da katılıp katılamayacağını sorun.",
+     "taskEn": "You have read that photography classes are starting at the municipality's cultural centre in October. Write an email to the cultural centre. Briefly introduce yourself, explain why you want to take part in the classes, ask for information about the days, times and fee of the classes, and ask whether beginners can take part too.",
+     "minWords": 100,
+     "maxWords": 160,
+     "minutes": 30,
+     "sample": "Sayın İlgili,\n\nAdım Emma Walker. İngilizim ve iki yıldır Bursa'da yaşıyorum. Belediyenin internet sitesinde, kültür merkezinizde ekim ayında fotoğraf derslerinin başlayacağını okudum ve bu derslere katılmak istiyorum.\n\nFotoğraf çekmeyi çok seviyorum. Hafta sonları şehirde dolaşırken eski binaların ve insanların fotoğraflarını çekiyorum. Ancak iyi bir fotoğraf makinem olmasına rağmen onu nasıl kullanacağımı tam olarak bilmiyorum.\n\nDersler hakkında birkaç sorum var. Dersler hangi günlerde ve saat kaçta olacak? Hafta içi akşam altıya kadar çalıştığım için akşam derslerine katılmayı tercih ederim. Ayrıca derslerin ücreti ne kadar? Bir de, daha önce hiç fotoğraf dersi almadım. Yeni başlayanlar da bu derslere katılabilir mi?\n\nCevabınız için şimdiden teşekkür ederim.\n\nSaygılarımla,\nEmma Walker",
+     "sampleEn": "Dear Sir or Madam,\n\nMy name is Emma Walker. I am English and I have been living in Bursa for two years. I read on the municipality's website that photography classes are starting at your cultural centre in October, and I would like to take part in these classes.\n\nI love taking photos. At weekends, while I walk around the city, I take photos of old buildings and of people. However, although I have a good camera, I don't really know how to use it.\n\nI have a few questions about the classes. On which days and at what time will the classes be? Because I work until six in the evening on weekdays, I would prefer to attend evening classes. Also, how much is the fee for the classes? And one more thing: I have never taken a photography class before. Can beginners take part in these classes too?\n\nThank you in advance for your answer.\n\nKind regards,\nEmma Walker",
+     "checklist": [
+      "Opens and closes formally (*Sayın İlgili*, *Saygılarımla*) and uses *siz* forms throughout",
+      "Introduces yourself and says where you read about the classes",
+      "Explains why you want to take part in the classes",
+      "Asks about the days, times and fee, and whether beginners can join",
+      "Uses noun clauses with a possessive (*başlayacağını okudum*, *nasıl kullanacağımı bilmiyorum*)",
+      "Gives a reason or a contrast with *-DIğI için* or *-mAsInA rağmen*"
+     ]
+    },
+    {
+     "id": "tr:b1:w02",
+     "title": "Büyük şehir mi, küçük kasaba mı?",
+     "task": "Bir dergi okurlarına şu soruyu soruyor: “Büyük bir şehirde mi yaşamak daha iyi, yoksa küçük bir kasabada mı?” Fikrinizi anlatan bir yazı yazın. İki yerin de iyi ve kötü yanlarını anlatın, kendi tercihinizi nedenleriyle açıklayın ve bir örnek verin.",
+     "taskEn": "A magazine asks its readers this question: “Is it better to live in a big city or in a small town?” Write a text giving your opinion. Describe the good and bad sides of both places, explain your own preference with reasons, and give an example.",
+     "minWords": 120,
+     "maxWords": 180,
+     "minutes": 35,
+     "sample": "Bence bu sorunun tek bir doğru cevabı yok, çünkü herkesin hayatı farklı.\n\nBüyük şehirlerde iş bulmak daha kolay. Ayrıca müzeler, tiyatrolar ve iyi hastaneler var. Ancak büyük şehirlerde hayat çok pahalı ve trafik yüzünden insanlar her gün saatlerce yolda kalıyor. Hatta bazı insanlar işe gitmek için iki saat harcıyor.\n\nKüçük kasabalarda ise hayat daha sakin ve ucuz. İnsanlar birbirini tanıyor ve komşular birbirine yardım ediyor. Yine de gençler için iş ve okul seçenekleri az.\n\nBen şu an İstanbul'da yaşıyorum ama yıllar geçtikçe sakin bir yerde yaşamak istediğimi anlıyorum. Örneğin geçen yaz bir ay boyunca Karadeniz'de küçük bir kasabada kaldım. Orada sabahları balkonda kahvaltı ederken yeşil dağları izledim ve hiç stres hissetmedim. Bu yüzden çocuklarım büyüdükten sonra bir kasabaya taşınmayı düşünüyorum.\n\nKısacası, genç ve iş hayatına yeni başlayan biri için büyük şehir daha iyi olabilir. Fakat huzurlu bir hayat isteyen biri için küçük kasaba daha iyidir.",
+     "sampleEn": "In my opinion there is no single right answer to this question, because everyone's life is different.\n\nIn big cities it is easier to find work. There are also museums, theatres and good hospitals. However, life in big cities is very expensive, and because of the traffic people spend hours on the road every day. Some people even spend two hours getting to work.\n\nIn small towns, on the other hand, life is calmer and cheaper. People know each other and neighbours help each other. Even so, there are few choices of jobs and schools for young people.\n\nI live in İstanbul at the moment, but as the years go by I realise that I want to live in a calm place. For example, last summer I stayed in a small town on the Black Sea for a month. There, while I had breakfast on the balcony in the mornings, I watched the green mountains and felt no stress at all. That is why I am thinking of moving to a town after my children have grown up.\n\nIn short, for someone who is young and just starting their working life, a big city may be better. But for someone who wants a peaceful life, a small town is better.",
+     "checklist": [
+      "Gives your opinion clearly at the beginning and at the end",
+      "Describes at least one good and one bad side of each place",
+      "Explains your own preference with reasons and gives an example from your life",
+      "Links ideas with connectors such as *ancak*, *ayrıca*, *hatta*, *yine de*, *ise*",
+      "Uses B1 clauses such as *-DIkçA*, *-DIğI için*, *-ken* or a noun clause (*istediğimi anlıyorum*)",
+      "Writes in paragraphs and stays within 120-180 words"
+     ]
+    }
+   ],
+   "speaking": [
+    {
+     "id": "tr:b1:s01",
+     "title": "Unutamadığım bir gün",
+     "task": "Hayatınızda hiç unutamadığınız bir günü anlatın. Neler olduğunu ve o günün sizin için neden önemli olduğunu açıklayın.",
+     "taskEn": "Talk about a day in your life that you have never been able to forget. Explain what happened and why that day is important to you.",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Bu gün ne zaman ve nerede oldu?",
+       "en": "When and where was this day?"
+      },
+      {
+       "text": "Kiminle birlikteydiniz?",
+       "en": "Who were you with?"
+      },
+      {
+       "text": "O gün neler oldu?",
+       "en": "What happened that day?"
+      },
+      {
+       "text": "Bu günü neden unutamıyorsunuz?",
+       "en": "Why can't you forget this day?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Hiç unutamadığım bir gün…",
+       "en": "A day I have never been able to forget…"
+      },
+      {
+       "text": "Tam evden çıkarken…",
+       "en": "Just as I was leaving the house…"
+      },
+      {
+       "text": "Oraya vardığımızda…",
+       "en": "When we arrived there…"
+      },
+      {
+       "text": "Meğer…",
+       "en": "It turned out that…"
+      },
+      {
+       "text": "Bu günü unutamıyorum, çünkü…",
+       "en": "I can't forget this day, because…"
+      }
+     ],
+     "sample": "Hiç unutamadığım bir gün, beş yıl önceki bir kış günü. O zaman Ankara'da öğrenciydim ve annemle babam beni ziyarete geliyorlardı. Onları almak için otogara gidecektim. Tam evden çıkarken telefonum çaldı. Babam, otobüslerinin kar yüzünden yolda kaldığını söyledi. Çok üzüldüm, çünkü onları altı aydır görmüyordum. Bütün gün haber bekledim. Akşam saat dokuzda babam tekrar aradı ve yolun açıldığını söyledi. Otogara vardığımda saat gece yarısıydı ve hava çok soğuktu. Annem otobüsten iner inmez bana sarıldı ve ağlamaya başladı. Meğer bütün gün otobüste çok korkmuş, çünkü yolda çok kar varmış. O gece eve döndüğümüzde annem benim için çorba yaptı ve sabaha kadar konuştuk. Bu günü unutamıyorum, çünkü ailemin beni ne kadar çok sevdiğini o gün bir kez daha anladım. Ayrıca o günden beri kışın yolculuk yaparken hava durumuna mutlaka bakıyorum.",
+     "sampleEn": "A day I have never been able to forget is a winter day five years ago. At that time I was a student in Ankara and my mother and father were coming to visit me. I was going to go to the bus station to pick them up. Just as I was leaving the house, my phone rang. My father said that their bus was stuck on the road because of the snow. I was very sad, because I hadn't seen them for six months. I waited for news all day. In the evening at nine my father called again and said that the road had been opened. When I arrived at the bus station it was midnight and the weather was very cold. As soon as my mother got off the bus she hugged me and started to cry. It turned out she had been very frightened on the bus all day, because there was a lot of snow on the road. That night, when we got home, my mother made soup for me and we talked until the morning. I can't forget this day, because that day I understood once again how much my family loves me. And since that day, I always check the weather forecast when I travel in winter.",
+     "checklist": [
+      "Says when and where it happened and who was there",
+      "Tells the events in order, with past tenses (*-DI*, *-(I)yordu*, *-mIştI*)",
+      "Uses time clauses such as *-ken*, *-DIğIndA*, *-(y)IncA* or *-r … -mAz*",
+      "Explains why the day is important to you",
+      "Speaks for about two minutes without long pauses"
+     ]
+    },
+    {
+     "id": "tr:b1:s02",
+     "title": "Bir arkadaşın haberi",
+     "task": "Geçen hafta bir arkadaşınız sizi aradı ve size önemli bir haber verdi (yeni bir iş, bir taşınma, bir düğün…). Bu haberi başka bir arkadaşınıza anlatın: arkadaşınız ne söyledi, ne sordu ve sizden ne istedi?",
+     "taskEn": "Last week a friend called you and gave you some important news (a new job, a move, a wedding…). Tell this news to another friend: what did your friend say, what did they ask and what did they ask you to do?",
+     "seconds": 120,
+     "questions": [
+      {
+       "text": "Arkadaşınız kim ve size ne söyledi?",
+       "en": "Who is your friend and what did they tell you?"
+      },
+      {
+       "text": "Arkadaşınız size ne sordu?",
+       "en": "What did your friend ask you?"
+      },
+      {
+       "text": "Sizden ne yapmanızı istedi?",
+       "en": "What did they ask you to do?"
+      },
+      {
+       "text": "Siz bu haber hakkında ne düşünüyorsunuz?",
+       "en": "What do you think about this news?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Geçen hafta … beni aradı ve … söyledi.",
+       "en": "Last week … called me and said that …"
+      },
+      {
+       "text": "Bana … diye sordu.",
+       "en": "They asked me …"
+      },
+      {
+       "text": "Benden … istedi.",
+       "en": "They asked me to …"
+      },
+      {
+       "text": "Anlattığına göre…",
+       "en": "According to what they told me…"
+      },
+      {
+       "text": "Bence…",
+       "en": "In my opinion…"
+      }
+     ],
+     "sample": "Geçen hafta eski iş arkadaşım Zeynep beni aradı ve çok güzel bir haberi olduğunu söyledi. Anlattığına göre İzmir'de büyük bir şirketten iş teklifi almış. Yeni işi kasımda başlayacakmış. Zeynep çok mutluydu ama biraz da endişeliydi, çünkü bütün ailesi Ankara'da yaşıyor. Bana, onun yerinde olsam ne yapacağımı sordu. Ben de böyle bir fırsatın her zaman gelmediğini, bence bu işi alması gerektiğini söyledim. Sonra bana İzmir'i bilip bilmediğimi sordu, çünkü ben orada üç yıl yaşadım. Benden ona iyi bir mahalle önermemi istedi. Ayrıca taşınırken ona yardım edip edemeyeceğimi sordu. Ben de seve seve yardım edeceğimi söyledim. Bence Zeynep doğru bir karar verdi. Yeni şehir başta zor olabilir, yine de İzmir çok güzel bir şehir ve deniz kenarında yaşamak ona iyi gelecek. Hatta ben de tatilde onu ziyaret etmeyi düşünüyorum.",
+     "sampleEn": "Last week my former colleague Zeynep called me and said she had some very good news. According to what she told me, she has had a job offer from a big company in İzmir. Her new job apparently starts in November. Zeynep was very happy but also a little worried, because her whole family lives in Ankara. She asked me what I would do if I were in her place. I said that such an opportunity doesn't always come along and that in my opinion she should accept the job. Then she asked me whether I knew İzmir, because I lived there for three years. She asked me to suggest a good neighbourhood to her. She also asked whether I could help her when she moves. I said that I would gladly help. I think Zeynep made the right decision. A new city may be hard at first; still, İzmir is a very beautiful city, and living by the sea will do her good. In fact, I'm thinking of visiting her on holiday too.",
+     "checklist": [
+      "Reports what the friend said, with *-DIğInI söyledi* or *-mIş*",
+      "Reports at least one question (*-Ip -mAdIğInI sordu*, *diye sordu*) and one request (*-mAmI istedi*)",
+      "Changes person and time words where needed (*ben* → *o*, *yarın* → *ertesi gün*)",
+      "Gives your own opinion about the news",
+      "Speaks for about two minutes without long pauses"
+     ]
+    },
+    {
+     "id": "tr:b1:s03",
+     "title": "Evden çalışmak",
+     "task": "Bugün birçok insan evden çalışıyor. Sizce evden çalışmak mı daha iyi, yoksa iş yerinde çalışmak mı? Fikrinizi nedenleriyle anlatın.",
+     "taskEn": "Today many people work from home. In your opinion, is it better to work from home or at the workplace? Give your opinion with reasons.",
+     "seconds": 150,
+     "questions": [
+      {
+       "text": "Evden çalışmanın iyi yanları neler?",
+       "en": "What are the good sides of working from home?"
+      },
+      {
+       "text": "Evden çalışmanın kötü yanları neler?",
+       "en": "What are the bad sides of working from home?"
+      },
+      {
+       "text": "Siz hangisini tercih edersiniz, neden?",
+       "en": "Which do you prefer, and why?"
+      },
+      {
+       "text": "Sizce gelecekte insanlar nasıl çalışacak?",
+       "en": "How do you think people will work in the future?"
+      }
+     ],
+     "phrases": [
+      {
+       "text": "Bir yandan…, öte yandan…",
+       "en": "On the one hand…, on the other hand…"
+      },
+      {
+       "text": "…-mAsInA rağmen…",
+       "en": "Although…"
+      },
+      {
+       "text": "Diyelim ki…",
+       "en": "Let's say that…"
+      },
+      {
+       "text": "Bence en önemli şey…",
+       "en": "In my opinion the most important thing is…"
+      },
+      {
+       "text": "Kısacası…",
+       "en": "In short…"
+      }
+     ],
+     "sample": "Bence bu soru çok önemli, çünkü son yıllarda çalışma hayatı çok değişti. Bir yandan evden çalışmanın birçok iyi yanı var. Her sabah trafikte bir saat kaybetmiyorsunuz ve yol için para harcamıyorsunuz. Ayrıca evde daha sakin olduğu için bazı işleri daha hızlı yapabiliyorsunuz. Öte yandan evden çalışmanın kötü yanları da var. İş arkadaşlarınızı görmediğiniz için bazen kendinizi yalnız hissediyorsunuz. Hatta bazı insanlar iş ile özel hayatı ayıramıyor ve gece geç saatlere kadar çalışıyor. Diyelim ki küçük bir çocuğunuz var. O zaman evde çalışmak hem kolay hem de zor olabilir. Ben haftada iki gün evden, üç gün ofisten çalışıyorum. Evden çalışmayı sevmeme rağmen ofise gitmeyi de seviyorum, çünkü orada yeni fikirler bulmak daha kolay. Toplantılarda insanlarla yüz yüze konuştuğumuzda birbirimizi daha iyi anlıyoruz. Bence gelecekte çoğu şirket böyle bir sistem kullanacak. Kısacası, en iyi çözüm iki yolu birlikte kullanmak. Böylece hem zamanımızı daha iyi kullanabiliriz hem de iş arkadaşlarımızla ilişkimizi kaybetmeyiz.",
+     "sampleEn": "I think this question is very important, because working life has changed a lot in recent years. On the one hand, working from home has many good sides. You don't lose an hour in traffic every morning and you don't spend money on travel. Also, because it is calmer at home, you can do some tasks faster. On the other hand, working from home also has bad sides. Because you don't see your colleagues, you sometimes feel lonely. Some people even can't separate work and private life and work until late at night. Let's say you have a small child. Then working at home can be both easy and hard. I work from home two days a week and from the office three days. Although I like working from home, I also like going to the office, because it is easier to find new ideas there. When we talk to people face to face in meetings, we understand each other better. I think in the future most companies will use a system like this. In short, the best solution is to use both ways together. That way we can use our time better and we don't lose our relationship with our colleagues.",
+     "checklist": [
+      "Names at least two good and two bad sides of working from home",
+      "Says clearly which you prefer and why",
+      "Uses connectors such as *bir yandan … öte yandan*, *ayrıca*, *hatta*, *diyelim ki*, *kısacası*",
+      "Uses cause and concession (*-DIğI için*, *-mAsInA rağmen*)",
+      "Speaks for about two and a half minutes and ends with a short conclusion"
+     ]
+    }
+   ]
+  }
+ ]
+}

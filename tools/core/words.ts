@@ -8,7 +8,7 @@ import { SHARED_GUIDE, SOURCES } from "../../content/courses.ts";
 import { LANGUAGES } from "../../content/languages/index.ts";
 import { formsSchemaFor, Level, Pos, Tag, TAGS, type CourseId, type Draft, type Example, type WordEntry, type WordsFile } from "../../content/schema.ts";
 import { TOOLS } from "../languages/index.ts";
-import { buildDir, courseDir, readJson, writeJson } from "../lib.ts";
+import { buildDir, courseDir, readJson, wordId, writeJson } from "../lib.ts";
 import { normalizeText, stripStress } from "../text.ts";
 import type { Issue } from "./check.ts";
 
@@ -21,6 +21,9 @@ function answerEntry(course: CourseId) {
     z.object({
       ...id,
       keep: z.literal(true),
+      correctPos: Pos.nullable()
+        .optional()
+        .describe("Only when Wiktionary files the word under a part of speech learners would not use it as (an adjective or adverb filed as a noun, an interjection filed as a noun): the right one. Else null"),
       level: Level,
       translations: z.array(z.string()).describe("1-4 English translations, most common first"),
       explanation: z.string(),
@@ -120,7 +123,9 @@ export function wordsTask(course: CourseId, drafts: Draft[], existing: { lemma: 
 // ---------- answer + draft → entry ----------
 
 /** Letters only, no accents, lower case: Tatoeba text with added stress marks or fixed diacritics still matches. */
-const loose = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t");
+// Same as grammar.ts: Turkish fixes may also turn i into ı and add the apostrophe before a name's suffix.
+const loose = (s: string) =>
+  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("ş", "s").replaceAll("ţ", "t").replaceAll("ı", "i").replace(/['’]/g, "");
 
 export function toEntries(course: CourseId, drafts: Draft[], answers: Answer[]) {
   const errors: Issue[] = [];
@@ -137,10 +142,16 @@ export function toEntries(course: CourseId, drafts: Draft[], answers: Answer[]) 
     if (stripStress(a.lemma) !== d.lemma || a.pos !== d.pos) return err(`entry ${i + 1} is "${a.lemma}" (${a.pos}), expected "${d.lemma}" (${d.pos})`);
     if (!a.keep) return void dropped.push({ id: d.id, reason: a.reason });
 
+    // A corrected part of speech gives the card its own id; the lexicon's id is recorded as handled.
+    const pos = a.correctPos && a.correctPos !== d.pos ? a.correctPos : d.pos;
+    const id = pos === d.pos ? d.id : wordId(course, d.lemma, pos);
+    if (pos !== d.pos) dropped.push({ id: d.id, reason: `part of speech corrected: the card is ${id}` });
+    const tablePos = TOOLS[course].tablePos ?? ["noun", "verb", "adj"];
+
     // A worker's table replaces Wiktionary's only when it lacks one, or when Wiktionary's belongs to a homograph (bar "pressure unit").
-    let forms = a.forms ?? d.forms;
-    if (!forms) return err(`no inflection table in Wiktionary: write "forms"`);
-    if (d.forms && a.forms && a.forms.kind !== d.forms.kind) err(`"forms" is a ${a.forms.kind} table, but the lemma's table is ${d.forms.kind}`);
+    let forms = pos !== d.pos ? (a.forms ?? (tablePos.includes(pos) ? null : { kind: "none" as const })) : (a.forms ?? d.forms);
+    if (!forms) return err(pos !== d.pos ? `the corrected part of speech ${pos} has a table: write "forms"` : `no inflection table in Wiktionary: write "forms"`);
+    if (pos === d.pos && d.forms && a.forms && a.forms.kind !== d.forms.kind) err(`"forms" is a ${a.forms.kind} table, but the lemma's table is ${d.forms.kind}`);
     if ("government" in forms) forms = { ...forms, government: a.government };
     else if (a.government) err(`"government" is only for Russian verbs; set it to null`);
 
@@ -156,11 +167,11 @@ export function toEntries(course: CourseId, drafts: Draft[], answers: Answer[]) 
     });
 
     entries.push({
-      id: d.id,
+      id,
       rank: d.rank,
       lemma: d.lemma,
       stressed: LANGUAGES[course].stress ? d.stressed : null,
-      pos: d.pos,
+      pos,
       level: a.level,
       translations: a.translations,
       explanation: a.explanation,

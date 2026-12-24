@@ -1,6 +1,7 @@
 // Shared UI pieces.
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { Icon, type IconName } from "./Icon.tsx";
 import { back, navigate, useRoute } from "../lib/router.ts";
 import { parseInline, parseMarkdown } from "../lib/text.ts";
@@ -199,14 +200,16 @@ export function Sheet({ onClose, children }: { onClose: () => void; children: Re
     window.addEventListener("keydown", k);
     return () => window.removeEventListener("keydown", k);
   }, [onClose]);
-  return (
+  // Rendered into <body>: inside the sticky, blurred top bar a fixed sheet would be trapped under the tab bar.
+  return createPortal(
     <>
       <div className="scrim" onClick={onClose} />
       <div className="sheet" role="dialog">
         <div className="grab" />
         {children}
       </div>
-    </>
+    </>,
+    document.body,
   );
 }
 

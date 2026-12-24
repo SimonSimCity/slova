@@ -22,6 +22,8 @@ export type LanguageTools = {
   written(form: string): string;
   /** The entry's inflection table in the course format; null if it has none (or an incomplete one). `popularity` ranks candidate words. */
   convertForms(pos: "noun" | "verb" | "adj", e: KEntry, popularity: (word: string) => number): Forms | null;
+  /** Parts of speech that have a forms table (default noun, verb, adj; Turkish adjectives do not inflect). */
+  tablePos?: Pos[];
   /** Parts of speech whose headword is not the likelier reading of a subtitle form spelled the same. */
   noHeadwordBonus?: Pos[];
 
@@ -48,6 +50,8 @@ export type LanguageTools = {
   headwordStems?(e: WordEntry): string[];
   /** Shorter words a written word may be built from, longest first, for words no table lists (Turkish evdeyim → evde). */
   stems?(w: string): string[];
+  /** Forms of a card that neither Wiktionary nor its table list, by lemma (Turkish mi: mısın, musun …). */
+  extraForms?: Record<string, string[]>;
   /** Ordinals by cardinal, counted as forms of the number's card. */
   ordinals?: Record<string, string[]>;
   /** The parts of a hyphenated word that have their own cards (Romanian clitic clusters: l-am, într-un). */

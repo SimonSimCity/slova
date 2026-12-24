@@ -71,6 +71,7 @@ export function sentences(course: CourseId): Sentence[] {
 }
 
 const lemmaCache = new Map<CourseId, Map<string, string[]>>();
+const cardLemmas = new Map<CourseId, Set<string>>();
 /** Lemmas ("lemma|pos", kept lemmas only) a written form can belong to. */
 export function lemmasOf(course: CourseId, form: string): string[] {
   if (!lemmaCache.has(course)) {
@@ -79,11 +80,23 @@ export function lemmasOf(course: CourseId, form: string): string[] {
       const [f, lemmas] = line.split("\t");
       if (lemmas) map.set(f, lemmas.split(";"));
     }
+    const entries = loadWords(course).entries;
+    // A card filed under another part of speech than Wiktionary's (Turkish değil: noun → particle) takes over the
+    // forms Wiktionary gives that lemma.
+    const cards = new Set(entries.map((e) => `${e.lemma}|${e.pos}`));
+    const cardsOf = new Map<string, string[]>();
+    for (const e of entries) cardsOf.set(e.lemma, [...(cardsOf.get(e.lemma) ?? []), `${e.lemma}|${e.pos}`]);
+    for (const [f, ls] of map) {
+      const extra = ls.filter((l) => !cards.has(l)).flatMap((l) => cardsOf.get(l.split("|")[0]) ?? []);
+      if (extra.length) map.set(f, [...new Set([...ls, ...extra])]);
+    }
     // The word cards' own tables, too: lemmas.tsv only has the forms seen in the frequency list (joia, vacanța are not).
-    for (const e of loadWords(course).entries) {
+    for (const e of entries) {
+      // A multi-word card (kabul etmek, hafta sonu) does not claim the forms of its last word: they belong to that word's card.
+      if (e.lemma.includes(" ")) continue;
       const l = `${e.lemma}|${e.pos}`;
-      const extra = TOOLS[course].impliedForms?.(e.forms) ?? [];
-      for (const f of [...formStrings(e.forms), ...extra]) {
+      const extra = [...(TOOLS[course].impliedForms?.(e.forms) ?? []), ...(TOOLS[course].extraForms?.[e.lemma] ?? [])];
+      for (const f of [e.lemma, ...formStrings(e.forms), ...extra]) {
         const last = f.split(" ").pop()!;
         const k = key(course, last);
         if (!/^[\p{L}-]+$/u.test(k)) continue;
@@ -100,14 +113,20 @@ export function lemmasOf(course: CourseId, form: string): string[] {
     lemmaCache.set(course, map);
   }
   const map = lemmaCache.get(course)!;
+  if (!cardLemmas.has(course)) cardLemmas.set(course, new Set(loadWords(course).entries.map((e) => `${e.lemma}|${e.pos}`)));
+  const withCard = cardLemmas.get(course)!;
   const direct = map.get(key(course, form));
-  if (direct) return direct;
-  // A form no table lists: the lemmas of the longest known word it is built from.
+  if (direct?.some((l) => withCard.has(l)) || (direct && !TOOLS[course].stems)) return direct;
+  // A form no table lists, or one whose lemmas have no card (yemeden: the noun yeme "eating" has none): the lemmas of
+  // the longest known word it is built from, preferring one with a card (yapmadan → yapma → yapmak).
+  let first: string[] | null = direct ?? null;
   for (const s of TOOLS[course].stems?.(form) ?? []) {
     const hit = map.get(s);
-    if (hit) return hit;
+    if (!hit) continue;
+    if (hit.some((l) => withCard.has(l))) return hit;
+    first ??= hit;
   }
-  return [];
+  return first ?? [];
 }
 
 const levelCache = new Map<CourseId, Map<string, Level>>();
@@ -133,19 +152,45 @@ export function wordParts(course: CourseId, w: string): string[] {
   return parts(w);
 }
 
-export const wordsOf = (text: string) => text.match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
+/** Words of a text; a suffix after an apostrophe belongs to the name before it (Turkish Tom'un, Kabataş'ta). */
+export const wordsOf = (text: string) => text.replace(/(?<=\p{L})['’]\p{L}+/gu, "").match(/[\p{L}́]+(?:-[\p{L}́]+)*/gu) ?? [];
 
 /** Words of a sentence above `level` or not in the course at all (names, i.e. capitalised words inside the sentence, excepted). */
 export function wordsAbove(course: CourseId, text: string, level: Level): string[] {
   const max = LEVELS.indexOf(level);
   const out: string[] = [];
-  wordsOf(text).forEach((w, i) => {
+  const words = wordsOf(text);
+  const covered = phraseWords(course, words, max);
+  words.forEach((w, i) => {
+    if (covered.has(i)) return;
     if (i > 0 && w[0] !== w[0].toLowerCase()) return;
     for (const p of wordParts(course, w)) {
       const l = vocabularyLevel(course, p);
       if (l === null ? !TOOLS[course].clitic?.(p) : LEVELS.indexOf(l) > max) out.push(p);
     }
   });
+  return out;
+}
+
+const phraseCache = new Map<CourseId, { words: string[]; level: Level }[]>();
+/**
+ * Positions of words that belong to a multi-word card at or below the level (hafta sonu, kabul etmek): its first
+ * words as written, its last word in any form (hafta sonunda, kabul ediyorum).
+ */
+function phraseWords(course: CourseId, words: string[], max: number): Set<number> {
+  if (!phraseCache.has(course))
+    phraseCache.set(course, loadWords(course).entries.filter((e) => e.lemma.includes(" ")).map((e) => ({ words: key(course, e.lemma).split(" "), level: e.level })));
+  const out = new Set<number>();
+  const keys = words.map((w) => key(course, w));
+  for (const p of phraseCache.get(course)!) {
+    if (LEVELS.indexOf(p.level) > max) continue;
+    const last = p.words.at(-1)!;
+    for (let i = 0; i + p.words.length <= keys.length; i++) {
+      if (!p.words.slice(0, -1).every((w, j) => keys[i + j] === w)) continue;
+      const t = keys[i + p.words.length - 1];
+      if (t === last || t.startsWith(last) || lemmasOf(course, t).some((l) => key(course, l.split("|")[0]) === last)) p.words.forEach((_, j) => out.add(i + j));
+    }
+  }
   return out;
 }
 
