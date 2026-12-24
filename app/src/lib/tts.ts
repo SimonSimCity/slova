@@ -30,6 +30,23 @@ if (synth) {
   }, 250);
 }
 
+/** Whether the browser has listed its voices yet. */
+export const voicesListed = () => voices.length > 0;
+
+/** Waits (up to 2 s) for the browser's voice list: Chrome fills it a moment after the page loads. */
+function voicesReady(): Promise<void> {
+  if (voices.length) return Promise.resolve();
+  return new Promise((resolve) => {
+    const done = () => {
+      voiceListeners.delete(done);
+      clearTimeout(t);
+      resolve();
+    };
+    const t = setTimeout(done, 2000);
+    voiceListeners.add(done);
+  });
+}
+
 export function voicesFor(course: CourseId): SpeechSynthesisVoice[] {
   const lang = LANGUAGES[course].ttsLang.slice(0, 2);
   return voices
@@ -60,22 +77,56 @@ export function useTts(course: CourseId): TtsStatus {
 
 let generation = 0;
 
-/** Speaks one text; resolves when done (or cancelled). */
-export function speak(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}): Promise<void> {
+// What is playing now, so a speaker button can turn into a stop button.
+let playing: string | null = null;
+const playingListeners = new Set<() => void>();
+const setPlaying = (k: string | null) => {
+  if (k === playing) return;
+  playing = k;
+  playingListeners.forEach((l) => l());
+};
+const playKey = (course: CourseId, text: string) => course + "\u0000" + text;
+
+/** Whether this text is being spoken now. */
+export function useSpeaking(course: CourseId, text: string): boolean {
+  const k = useSyncExternalStore(
+    (l) => {
+      playingListeners.add(l);
+      return () => playingListeners.delete(l);
+    },
+    () => playing,
+  );
+  return k === playKey(course, text);
+}
+
+/**
+ * Speaks one text; resolves when done (or cancelled). Without a voice for the language it stays silent: the browser
+ * would otherwise read the text with its default (English) voice.
+ */
+export async function speak(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}): Promise<void> {
   const s = getSettings();
-  if (!synth || !s.speech) return Promise.resolve();
+  if (!synth || !s.speech) return;
+  const gen = generation;
+  await voicesReady();
+  if (gen !== generation) return;
+  const v = pick(course, opts.speaker ?? "A");
+  if (!v) return;
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(stripStress(text));
     u.lang = LANGUAGES[course].ttsLang;
-    const v = pick(course, opts.speaker ?? "A");
-    if (v) u.voice = v;
+    u.voice = v;
     u.rate = s.speechRate * (opts.rate ?? 1);
-    // Chrome sometimes never fires onend; resolve after a generous timeout.
-    const timer = setTimeout(resolve, 2000 + text.length * 150);
-    u.onend = u.onerror = () => {
+    const key = playKey(course, text);
+    const done = () => {
       clearTimeout(timer);
+      if (playing === key) setPlaying(null);
       resolve();
     };
+    // Chrome sometimes never fires onend; resolve after a generous timeout.
+    const timer = setTimeout(done, 2000 + text.length * 150);
+    u.onstart = () => setPlaying(key);
+    u.onend = u.onerror = done;
+    setPlaying(key);
     synth.speak(u);
   });
 }
@@ -84,6 +135,12 @@ export function speak(course: CourseId, text: string, opts: { rate?: number; spe
 export function say(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}) {
   stop();
   return speak(course, text, opts);
+}
+
+/** Speaks a text, or stops it if it is playing. */
+export function toggle(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}) {
+  if (playing === playKey(course, text)) stop();
+  else void say(course, text, opts);
 }
 
 /** Reads several texts in a row with pauses; onIndex(i) before each, onIndex(-1) at the end. Cancelled by stop(). */
@@ -102,6 +159,7 @@ export async function sequence(course: CourseId, items: { text: string; speaker?
 
 export function stop() {
   generation++;
+  setPlaying(null);
   synth?.cancel();
 }
 

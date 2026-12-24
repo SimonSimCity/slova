@@ -6,8 +6,8 @@ import type { Course, ReadingText } from "../lib/content.ts";
 import { bestScores, useAttempts } from "../lib/activity.ts";
 import { navigate } from "../lib/router.ts";
 import { fold, tokenize } from "../lib/text.ts";
-import { say, sequence, stop, useTts } from "../lib/tts.ts";
-import { Empty, LevelBadge, Sheet, TopBar } from "../ui/kit.tsx";
+import { sequence, stop, useTts } from "../lib/tts.ts";
+import { Empty, LevelBadge, Sheet, Speak, TopBar } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordHead, WordMeta } from "../ui/WordView.tsx";
 import { KIND_LABEL } from "./Read.tsx";
@@ -157,9 +157,7 @@ export default function Passage({ id }: { id?: string }) {
                   </div>
                   <div className="ctl">
                     {canSpeak && (
-                      <button className="icon-btn" aria-label="Listen" onClick={() => void say(c, s.text, { rate, speaker: voice(s.speaker) })}>
-                        <Icon name="speaker" />
-                      </button>
+                      <Speak course={c} text={s.text} rate={rate} speaker={voice(s.speaker)} />
                     )}
                     <button
                       className={"icon-btn" + (en ? " on" : "")}
@@ -218,9 +216,7 @@ function LookupView({ course, look }: { course: Course; look: Lookup }) {
             <span lang={c} style={{ fontWeight: 600 }}>
               {look.lemma}
             </span>
-            <button className="icon-btn" aria-label="Listen" onClick={() => void say(c, look.lemma)}>
-              <Icon name="speaker" />
-            </button>
+            <Speak course={c} text={look.lemma} />
           </div>
           <div style={{ fontSize: "1.1rem", fontWeight: 600 }}>{look.en}</div>
           <div className="note small">Explained for this text: not in your cards yet.</div>

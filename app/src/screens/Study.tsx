@@ -8,7 +8,7 @@ import { APP_LANGUAGES } from "../lib/lang/index.ts";
 import { back } from "../lib/router.ts";
 import { buildQueue, formatInterval, getState, isDifficult, makeQuiz, markIntroduced, plan, preview, Rating, requeuePosition, review, type Grade, type Quiz, type QueueItem } from "../lib/srs.ts";
 import { checkAnswer, fold, wrongLetters, type Verdict } from "../lib/text.ts";
-import { pauseListening, say, useCanListen } from "../lib/tts.ts";
+import { pauseListening, say, toggle, useCanListen, useSpeaking } from "../lib/tts.ts";
 import { AnswerInput, Empty, Loading, Sheet, Solution, Speak, TopBar } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordBody, WordHead, WordMeta } from "../ui/WordView.tsx";
@@ -405,6 +405,7 @@ function Flash({ course, w, direction, flipped, onFlip }: { course: Course; w: W
 function Choice({ course, w, quiz, outcome, onFinish, onSkipListening }: { course: Course; w: WordEntry; quiz: Extract<Quiz, { mode: "choice" | "listen" }>; outcome: Outcome | null; onFinish: (o: Outcome) => void; onSkipListening: () => void }) {
   const c = course.course;
   const listen = quiz.mode === "listen";
+  const playing = useSpeaking(c, display(c, w));
   useEffect(() => {
     void say(c, display(c, w));
   }, [c, w]);
@@ -419,8 +420,8 @@ function Choice({ course, w, quiz, outcome, onFinish, onSkipListening }: { cours
         <div className="kicker">{listen ? "What do you hear?" : "What does it mean?"}</div>
         {listen ? (
           <>
-            <button className="big-play" aria-label="Play" onClick={() => say(c, display(c, w))}>
-              <Icon name="speaker" />
+            <button className="big-play" aria-label={playing ? "Stop" : "Play"} onClick={() => toggle(c, display(c, w))}>
+              <Icon name={playing ? "stop" : "speaker"} />
             </button>
             <button className="btn ghost sm" onClick={() => say(c, display(c, w), { rate: 0.7 })}>
               <Icon name="turtle" /> Slower

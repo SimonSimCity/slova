@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { Icon, type IconName } from "./Icon.tsx";
 import { back, navigate, useRoute } from "../lib/router.ts";
 import { parseInline, parseMarkdown } from "../lib/text.ts";
-import { say, useTts } from "../lib/tts.ts";
+import { toggle, useSpeaking, useTts, voicesListed } from "../lib/tts.ts";
 import { LANGUAGES } from "../../../content/languages/index.ts";
 import { COURSES, type CourseId, type Level } from "../lib/content.ts";
 import { APP_LANGUAGES } from "../lib/lang/index.ts";
@@ -119,22 +119,29 @@ export function TabBar() {
 
 export const LevelBadge = ({ level }: { level: Level | string }) => <span className={"badge " + level}>{level}</span>;
 
-/** Speaker button for a text in the course language. */
+/**
+ * Speaker button for a text in the course language; a stop button while the text plays. Without a voice for the
+ * language it says where to install one instead of speaking.
+ */
 export function Speak({ course, text, rate, size, speaker }: { course: CourseId; text: string; rate?: number; size?: number; speaker?: "A" | "B" }) {
   const status = useTts(course);
+  const playing = useSpeaking(course, text);
   const { speech } = useSettings();
   if (status === "unavailable" || !speech) return null;
+  // Before the browser lists its voices, a tap waits for them (speak does).
+  const missing = status === "missing" && voicesListed();
   return (
     <button
-      className="icon-btn"
+      className={"icon-btn" + (missing ? " off" : "")}
       style={size ? { width: size + 14, height: size + 14 } : undefined}
-      aria-label="Listen"
+      aria-label={playing ? "Stop" : "Listen"}
       onClick={(e) => {
         e.stopPropagation();
-        void say(course, text, { rate, speaker });
+        if (missing) toast(`No ${LANGUAGES[course].name} voice on this device: see Settings.`);
+        else toggle(course, text, { rate, speaker });
       }}
     >
-      <Icon name="speaker" size={size ?? 20} />
+      <Icon name={playing ? "stop" : "speaker"} size={size ?? 20} />
     </button>
   );
 }
