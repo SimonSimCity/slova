@@ -1,5 +1,6 @@
 // The app: a React PWA that works offline. Content comes from content/courses/* via tools/build-app-data.ts.
 import { existsSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
@@ -12,6 +13,8 @@ export default defineConfig({
   root: "app",
   define: { __COURSES__: JSON.stringify(courses) },
   base: "./",
+  // The phonemizer of the Piper library (espeak-ng in WebAssembly); the package does not export it.
+  resolve: { alias: { "piper-phonemize": fileURLToPath(new URL("node_modules/@mintplex-labs/piper-tts-web/dist/piper-o91UDS6e.js", import.meta.url)) } },
   build: { outDir: "../dist", emptyOutDir: true },
   server: { host: true },
   plugins: [
@@ -23,7 +26,7 @@ export default defineConfig({
       manifest: {
         name: "Slova & Cuvinte",
         short_name: "Slova",
-        description: "Russian and Romanian, A1 to B1",
+        description: "Russian, Romanian and Turkish, A1 to B1",
         lang: "en",
         start_url: ".",
         scope: ".",
@@ -42,6 +45,15 @@ export default defineConfig({
         // Only the font subsets the courses use (Latin, Romanian, Cyrillic).
         globIgnores: ["**/*-{devanagari,greek,greek-ext,vietnamese}-*.woff2"],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        // The natural voices' runtime (ONNX Runtime, the espeak phonemizer), fetched from CDNs on first use: kept for
+        // offline use. The voice models themselves are in the private file storage.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.href.startsWith("https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/") || url.href.startsWith("https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm"),
+            handler: "CacheFirst",
+            options: { cacheName: "voice-runtime", cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 20 } },
+          },
+        ],
       },
     }),
   ],

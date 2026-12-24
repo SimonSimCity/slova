@@ -8,7 +8,7 @@ import { APP_LANGUAGES } from "../lib/lang/index.ts";
 import { back } from "../lib/router.ts";
 import { buildQueue, formatInterval, getState, isDifficult, makeQuiz, markIntroduced, plan, preview, Rating, requeuePosition, review, type Grade, type Quiz, type QueueItem } from "../lib/srs.ts";
 import { checkAnswer, fold, wrongLetters, type Verdict } from "../lib/text.ts";
-import { pauseListening, say, toggle, useCanListen, useSpeaking } from "../lib/tts.ts";
+import { pauseListening, prefetch, say, toggle, useCanListen, useSpeaking } from "../lib/tts.ts";
 import { AnswerInput, Empty, Loading, Sheet, Solution, Speak, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordBody, WordHead, WordMeta } from "../ui/WordView.tsx";
@@ -47,6 +47,13 @@ export default function Study({ mode }: { mode: Mode }) {
   }, [load]);
 
   const close = () => back("#/learn");
+
+  // The next card's word, made ahead of time with a natural voice, so it plays without a wait.
+  const nextId = queue?.[1]?.wordId;
+  useEffect(() => {
+    const w = nextId ? course.byId.get(nextId) : undefined;
+    if (w) prefetch(course.course, display(course.course, w));
+  }, [nextId, course]);
 
   if (!queue) return <Loading />;
   const item = queue[0];

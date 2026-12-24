@@ -6,6 +6,7 @@ import { Icon, type IconName } from "./Icon.tsx";
 import { back, navigate, useRoute } from "../lib/router.ts";
 import { parseInline, parseMarkdown } from "../lib/text.ts";
 import { toggle, useSpeaking, useTts, voicesListed } from "../lib/tts.ts";
+import type { Gender } from "../lib/gender.ts";
 import { LANGUAGES } from "../../../content/languages/index.ts";
 import { COURSES, type CourseId, type Level } from "../lib/content.ts";
 import { APP_LANGUAGES } from "../lib/lang/index.ts";
@@ -123,7 +124,7 @@ export const LevelBadge = ({ level }: { level: Level | string }) => <span classN
  * Speaker button for a text in the course language; a stop button while the text plays. Without a voice for the
  * language it says where to install one instead of speaking.
  */
-export function Speak({ course, text, rate, size, speaker }: { course: CourseId; text: string; rate?: number; size?: number; speaker?: "A" | "B" }) {
+export function Speak({ course, text, rate, size, speaker, gender }: { course: CourseId; text: string; rate?: number; size?: number; speaker?: "A" | "B"; gender?: Gender | null }) {
   const status = useTts(course);
   const playing = useSpeaking(course, text);
   const { speech } = useSettings();
@@ -137,8 +138,8 @@ export function Speak({ course, text, rate, size, speaker }: { course: CourseId;
       aria-label={playing ? "Stop" : "Listen"}
       onClick={(e) => {
         e.stopPropagation();
-        if (missing) toast(`No ${LANGUAGES[course].name} voice on this device: see Settings.`);
-        else toggle(course, text, { rate, speaker });
+        if (missing) toast(`No ${LANGUAGES[course].name} voice on this device: download one in Settings.`);
+        else toggle(course, text, { rate, speaker, gender });
       }}
     >
       <Icon name={playing ? "stop" : "speaker"} size={size ?? 20} />
@@ -246,7 +247,7 @@ export function Toaster() {
   }, []);
   useEffect(() => {
     if (!t) return;
-    const id = setTimeout(() => setT(null), 2600);
+    const id = setTimeout(() => setT(null), Math.max(2600, t.length * 60));
     return () => clearTimeout(id);
   }, [t]);
   return t ? <div className="toast">{t}</div> : null;

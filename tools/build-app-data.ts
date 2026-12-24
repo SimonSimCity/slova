@@ -39,6 +39,9 @@ for (const course of COURSE_IDS) {
   const dir = join(root, "app/public/data");
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, `${course}.json`), json);
+  // Pronunciations with the course's stress for the natural voices (tools/phonemes.py), loaded when they speak.
+  const phonemes = join(root, "content/courses", course, "phonemes.json");
+  if (existsSync(phonemes)) writeFileSync(join(dir, `${course}-phonemes.json`), JSON.stringify(JSON.parse(readFileSync(phonemes, "utf8"))));
   index[course] = { version, words: bundle.words.length, lessons: bundle.lessons.length, texts: bundle.texts.length, tests: bundle.tests.length };
   console.log(`${course}: ${bundle.words.length} words, ${bundle.lessons.length} lessons, ${bundle.texts.length} texts, ${bundle.tests.length} tests, ${(json.length / 1e6).toFixed(1)} MB (${version})`);
 }

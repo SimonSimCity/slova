@@ -7,6 +7,7 @@ import { bestScores, useAttempts } from "../lib/activity.ts";
 import { navigate } from "../lib/router.ts";
 import { fold, tokenize } from "../lib/text.ts";
 import { sequence, stop, useTts } from "../lib/tts.ts";
+import { castVoices, type Gender } from "../lib/gender.ts";
 import { Empty, LevelBadge, Sheet, Speak, TopBar } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordHead, WordMeta } from "../ui/WordView.tsx";
@@ -80,6 +81,12 @@ export default function Passage({ id }: { id?: string }) {
     return order;
   }, [text]);
 
+  // Natural voices: the voice gender of each speaker (and of the narration), from all their lines.
+  const [cast, setCast] = useState<Map<string | null, Gender>>(new Map());
+  useEffect(() => {
+    if (text) void castVoices(c, text.sentences).then(setCast);
+  }, [c, text]);
+
   if (!text)
     return (
       <>
@@ -101,7 +108,7 @@ export default function Passage({ id }: { id?: string }) {
     }
     void sequence(
       c,
-      text.sentences.map((s) => ({ text: s.text, speaker: voice(s.speaker) })),
+      text.sentences.map((s) => ({ text: s.text, speaker: voice(s.speaker), gender: cast.get(s.speaker) ?? null })),
       { gapMs: 350, rate, onIndex: setPlaying },
     );
   };
@@ -157,7 +164,7 @@ export default function Passage({ id }: { id?: string }) {
                   </div>
                   <div className="ctl">
                     {canSpeak && (
-                      <Speak course={c} text={s.text} rate={rate} speaker={voice(s.speaker)} />
+                      <Speak course={c} text={s.text} rate={rate} speaker={voice(s.speaker)} gender={cast.get(s.speaker) ?? null} />
                     )}
                     <button
                       className={"icon-btn" + (en ? " on" : "")}

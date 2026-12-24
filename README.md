@@ -24,9 +24,15 @@ React, Vite and vite-plugin-pwa; the code is in [app/src](app/src). Everything r
 - **Grammar:** the lessons, and practice from their exercises plus form drills filled from the word cards' inflection tables; 80 % passes.
 - **Read:** the texts sentence by sentence, read aloud (a second voice for the other speaker in dialogues, slow mode), translation per sentence or for all; tap a word for its glossary entry or word card; a quiz (70 % counts as understood).
 - **Tests:** the mock test per level, any combination of sections, scored at the end with an answer review; writing and speaking are self-assessed against the model answer and checklist.
-- **Statistics, settings:** heatmap, words by status, accuracy, the reviews due in the next 14 days; daily limits, quiz types, flashcard direction, voice and speed, light/dark theme, on-screen Cyrillic keyboard.
+- **Statistics, settings:** heatmap, words by status, accuracy, the reviews due in the next 14 days; daily limits, quiz types, flashcard direction, natural voices, device voice and speed, light/dark theme, on-screen Cyrillic keyboard.
 
-Speech uses the device's voices (Web Speech API). If a phone has no voice for the language, install one: iOS *Settings → Accessibility → Spoken Content → Voices*, Android *Settings → Text-to-speech*. "Can't listen now" pauses listening tasks for 30 minutes. The font is Noto Sans (bundled), because system fonts misplace the Russian stress marks.
+Speech has two engines:
+- **Natural voices** (Settings → Speech, about 63 MB per voice, downloaded once): [Piper](https://github.com/rhasspy/piper) voices running on the device in WebAssembly (ONNX Runtime). The audio plays as media, so it follows the media volume and the iPhone's silent switch does not mute it. Russian uses Irina and Ruslan: a sentence whose grammar shows the speaker (*я была́* / *я был*, *я ра́да* / *я рад*) gets the matching voice, dialogue speakers keep one voice each (from their lines, else their name), everything else alternates. Romanian has Mihai, Turkish a choice of three male voices. The models are stored in the browser's private file storage, the runtime files in the service worker's cache, so they work offline. The app makes the next study card's clip ahead of time.
+- **The device's voices** (Web Speech API) until a natural voice is downloaded. If a phone has no voice for the language, install one: iOS *Settings → Accessibility → Spoken Content → Voices*, Android *Settings → Text-to-speech*. On an iPhone they are quiet and silent mode mutes them; the app says so the first time they speak.
+
+The phonemizer that runs in the browser ignores stress marks, so Russian course text gets its phonemes ahead of time from the newer espeak-ng in the `piper-tts` Python package, which follows them (*за́мок* / *замо́к*): `tools/phonemes.py` writes `content/courses/ru/phonemes.json` (every Russian string with a stress mark the app can say). Run it again after changing Russian content (`npm run app:data` first, then `python tools/phonemes.py ru` in a venv with `piper-tts`); text without phonemes is read by the browser's phonemizer.
+
+"Can't listen now" pauses listening tasks for 30 minutes. The font is Noto Sans (bundled), because system fonts misplace the Russian stress marks.
 
 ## How the content is made
 

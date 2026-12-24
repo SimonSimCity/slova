@@ -5,10 +5,11 @@ import { useCourse } from "../lib/course.tsx";
 import { COURSES, LEVELS, type CourseId } from "../lib/content.ts";
 import { exportBackup, importBackup, resetProgress, type Backup } from "../lib/db.ts";
 import { MODES, MODE_LABEL, updateCourseSettings, updateSettings, useSettings, type Settings as S } from "../lib/settings.ts";
-import { hasAudioSession, pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
+import { pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
 import { Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { navigate } from "../lib/router.ts";
+import { courseVoices, downloadNatural, PIPER_VOICES, removeNatural, useNatural, VOICE_MB } from "../lib/piper.ts";
 import "./home-words.css";
 
 const SAMPLE: Record<CourseId, string> = { ru: "Здра́вствуйте! Как у вас дела́?", ro: "Bună ziua! Ce mai faceți?", tr: "Merhaba! Nasılsınız?" };
@@ -158,13 +159,11 @@ function SpeechSection() {
         <Row label="Speed">
           <Range value={s.speechRate} min={0.5} max={1.5} step={0.05} onChange={(speechRate) => updateSettings({ speechRate })} format={(v) => v.toFixed(2).replace(/0$/, "") + "×"} />
         </Row>
-        {hasAudioSession && (
-          <Row label="Play speech as media" sub="Louder on iPhone: follows the media volume and plays in silent mode. Pauses music while a word plays.">
-            <input type="checkbox" className="switch" checked={s.mediaAudio} onChange={() => updateSettings({ mediaAudio: !s.mediaAudio })} />
-          </Row>
-        )}
+        {COURSES.map((c) => (
+          <NaturalRow key={c.id} course={c.id} name={c.name} />
+        ))}
         <button className="list-item" onClick={() => navigate("#/voice-test")}>
-          <span className="main">Natural voices (test)</span>
+          <span className="main">Compare voices</span>
           <Icon name="chevron" />
         </button>
         {COURSES.map((c) => (
@@ -179,6 +178,52 @@ function SpeechSection() {
         )}
       </div>
     </>
+  );
+}
+
+/** A course's natural (Piper) voices: download, progress, delete; Turkish has a choice of voice. */
+function NaturalRow({ course, name }: { course: CourseId; name: string }) {
+  const s = useSettings();
+  const n = useNatural(course);
+  const [error, setError] = useState<string | null>(null);
+  const list = PIPER_VOICES[course];
+  const v = courseVoices(course);
+  const names = [v.f, v.m].filter(Boolean).map((id) => list.find((x) => x.id === id)?.name).join(" and ");
+  const count = v.f ? 2 : 1;
+  const get = () => {
+    setError(null);
+    downloadNatural(course).catch((e) => setError(String((e as Error)?.message ?? e)));
+  };
+  const sub =
+    n.state === "downloading"
+      ? `Downloading… ${Math.round(n.progress * 100)}%`
+      : n.state === "ready"
+        ? `${names}: on this device, also offline.`
+        : `${names}, ${count * VOICE_MB} MB. Clear, as loud as music, and plays with the phone on silent. Until then the device voice reads.`;
+  return (
+    <Row label={`Natural ${name} voice${count > 1 ? "s" : ""}`} sub={error ? <span style={{ color: "var(--again)" }}>{error}</span> : sub}>
+      <div className="row" style={{ gap: 6 }}>
+        {course !== "ru" && list.length > 1 && n.state !== "downloading" && (
+          <select value={v.m} onChange={(e) => updateSettings({ naturalVoices: { ...s.naturalVoices, [course]: e.target.value } })} style={{ maxWidth: 120 }}>
+            {list.map((x) => (
+              <option key={x.id} value={x.id}>
+                {x.name}
+              </option>
+            ))}
+          </select>
+        )}
+        {n.state === "missing" && (
+          <button className="btn primary sm" onClick={get}>
+            Download
+          </button>
+        )}
+        {n.state === "ready" && (
+          <button className="btn sm" onClick={() => void removeNatural(course)}>
+            Delete
+          </button>
+        )}
+      </div>
+    </Row>
   );
 }
 

@@ -6,6 +6,8 @@ import { getSettings } from "./settings.ts";
 import { getValue, setValue } from "./settings.ts";
 import { stripStress } from "./text.ts";
 import type { CourseId } from "./content.ts";
+import { castVoices, hashGender, textGender, type Gender } from "./gender.ts";
+import { clip, courseVoices, naturalReady, play, stopAudio, useNatural } from "./piper.ts";
 
 const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
 
@@ -92,11 +94,16 @@ export function useTts(course: CourseId): TtsStatus {
     },
     () => voicesSig,
   );
+  const natural = useNatural(course);
+  if (natural.state === "ready" && getSettings().speech) return "ready";
   if (!synth) return "unavailable";
   return voicesFor(course).length ? "ready" : "missing";
 }
 
 let generation = 0;
+
+/** How to say a text: speed, dialogue speaker (device voices: A and B differ), voice gender (natural voices). */
+export type SpeakOpts = { rate?: number; speaker?: "A" | "B"; gender?: Gender | null };
 
 // What is playing now, so a speaker button can turn into a stop button.
 let playing: string | null = null;
@@ -124,31 +131,67 @@ export function useSpeaking(course: CourseId, text: string): boolean {
  * Speaks one text; resolves when done (or cancelled). Without a voice for the language it stays silent: the browser
  * would otherwise read the text with its default (English) voice.
  */
-export function speak(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}): Promise<void> {
+export function speak(course: CourseId, text: string, opts: SpeakOpts = {}): Promise<void> {
   const s = getSettings();
-  if (!synth || !s.speech) return Promise.resolve();
+  if (!s.speech) return Promise.resolve();
+  if (naturalReady(course)) return speakNatural(course, text, opts);
+  if (!synth) return Promise.resolve();
   // Speak right away when the voices are known: iOS only speaks from inside the tap that asked for it.
   if (voices.length) return utter(course, text, opts);
   const gen = generation;
   return voicesReady().then(() => (gen === generation ? utter(course, text, opts) : undefined));
 }
 
-// Safari 17+ lets a page say what its audio is: "playback" is media (media volume, plays in silent mode, pauses other
-// audio), "auto" is the browser's choice.
-type AudioSession = { type: string };
-const audioSession = typeof navigator !== "undefined" ? (navigator as Navigator & { audioSession?: AudioSession }).audioSession : undefined;
-export const hasAudioSession = !!audioSession;
-function setAudioSession() {
-  const type = getSettings().mediaAudio ? "playback" : "auto";
-  if (audioSession && audioSession.type !== type) audioSession.type = type;
+// ---------- natural voices (Piper) ----------
+
+/** The text a natural voice reads: Russian keeps its stress marks, which Piper follows (за́мок / замо́к). */
+const naturalText = (course: CourseId, text: string) => (course === "ru" ? text : stripStress(text));
+
+/** The voice for a text: Russian picks a woman's or a man's by the grammar (я была́ / я был), else alternates. */
+async function naturalVoice(course: CourseId, text: string, gender: Gender | null | undefined): Promise<string> {
+  const v = courseVoices(course);
+  if (!v.f) return v.m;
+  const g = gender ?? (await textGender(course, [text])) ?? hashGender(text);
+  return g === "f" ? v.f : v.m;
+}
+
+async function speakNatural(course: CourseId, text: string, opts: SpeakOpts): Promise<void> {
+  const gen = generation;
+  const key = playKey(course, text);
+  setPlaying(key);
+  try {
+    const wav = await clip(course, await naturalVoice(course, text, opts.gender), naturalText(course, text));
+    if (gen !== generation) return;
+    await play(wav, getSettings().speechRate * (opts.rate ?? 1));
+  } catch (e) {
+    console.error(e);
+  } finally {
+    if (playing === key) setPlaying(null);
+  }
+}
+
+/** Makes the clip for a text ahead of time (the next card), so it plays without a wait. */
+export function prefetch(course: CourseId, text: string, opts: SpeakOpts = {}) {
+  if (!getSettings().speech || !naturalReady(course)) return;
+  void naturalVoice(course, text, opts.gender).then((v) => clip(course, v, naturalText(course, text)).catch(() => {}));
 }
 
 // The utterance playing now: Safari stops calling onend for an utterance nothing refers to.
 let current: SpeechSynthesisUtterance | null = null;
 
-function utter(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" }): Promise<void> {
+// iPhone and iPad: the silent switch mutes the device voice, and a page cannot tell whether it is on.
+const IOS = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+let silentNoteShown = false;
+function silentNote() {
+  if (!IOS || silentNoteShown) return;
+  silentNoteShown = true;
+  void import("../ui/kit.tsx").then(({ toast }) => toast("No sound? Silent mode mutes this voice. The natural voice (Settings → Speech) plays anyway."));
+}
+
+function utter(course: CourseId, text: string, opts: SpeakOpts): Promise<void> {
   const v = pick(course, opts.speaker ?? "A");
   if (!synth || !v) return Promise.resolve();
+  silentNote();
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(stripStress(text));
     u.lang = v.lang || LANGUAGES[course].ttsLang;
@@ -167,31 +210,35 @@ function utter(course: CourseId, text: string, opts: { rate?: number; speaker?: 
     u.onend = u.onerror = done;
     current = u;
     setPlaying(key);
-    setAudioSession();
     synth.speak(u);
   });
 }
 
 /** Speaks one text, cancelling whatever is playing. */
-export function say(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}) {
+export function say(course: CourseId, text: string, opts: SpeakOpts = {}) {
   stop();
   return speak(course, text, opts);
 }
 
 /** Speaks a text, or stops it if it is playing. */
-export function toggle(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}) {
+export function toggle(course: CourseId, text: string, opts: SpeakOpts = {}) {
   if (playing === playKey(course, text)) stop();
   else void say(course, text, opts);
 }
 
 /** Reads several texts in a row with pauses; onIndex(i) before each, onIndex(-1) at the end. Cancelled by stop(). */
-export async function sequence(course: CourseId, items: { text: string; speaker?: "A" | "B" }[], opts: { gapMs?: number; rate?: number; onIndex?: (i: number) => void } = {}) {
+export async function sequence(course: CourseId, items: { text: string; speaker?: "A" | "B"; gender?: Gender | null }[], opts: { gapMs?: number; rate?: number; onIndex?: (i: number) => void } = {}) {
   stop();
   const gen = generation;
+  // Natural voices: one voice per speaker for the whole dialogue (or text), chosen from all their lines.
+  const cast = items.some((x) => x.gender === undefined) ? await castVoices(course, items.map((x) => ({ speaker: x.speaker ?? null, text: x.text }))) : null;
+  const genderOf = (x: (typeof items)[number]) => (x.gender !== undefined ? x.gender : (cast?.get(x.speaker ?? null) ?? null));
   for (let i = 0; i < items.length; i++) {
     if (gen !== generation) return;
     opts.onIndex?.(i);
-    await speak(course, items[i].text, { rate: opts.rate, speaker: items[i].speaker });
+    const next = items[i + 1];
+    if (next) prefetch(course, next.text, { gender: genderOf(next) });
+    await speak(course, items[i].text, { rate: opts.rate, speaker: items[i].speaker, gender: genderOf(items[i]) });
     if (gen !== generation) return;
     await new Promise((r) => setTimeout(r, opts.gapMs ?? 350));
   }
@@ -201,6 +248,7 @@ export async function sequence(course: CourseId, items: { text: string; speaker?
 export function stop() {
   generation++;
   setPlaying(null);
+  stopAudio();
   // Only when something plays: on iOS, cancel() right before speak() swallows the new utterance.
   if (synth && (synth.speaking || synth.pending)) synth.cancel();
 }

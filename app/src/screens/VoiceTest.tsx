@@ -3,7 +3,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useCourse } from "../lib/course.tsx";
-import { loadVoice, PIPER_VOICES, play, removeVoice, stopAudio, storedVoices, synthesize, unlockAudio, wavSeconds } from "../lib/piper.ts";
+import { clip, downloadVoice, hasVoice, loadVoice, PIPER_VOICES, play, removeVoice, stopAudio, unlockAudio, useNatural, wavSeconds } from "../lib/piper.ts";
 import { stripStress } from "../lib/text.ts";
 import { say } from "../lib/tts.ts";
 import { TopBar } from "../ui/kit.tsx";
@@ -16,7 +16,6 @@ export default function VoiceTest() {
   const c = course.course;
   const voices = PIPER_VOICES[c];
   const [voice, setVoice] = useState(voices[0].id);
-  const [have, setHave] = useState<string[]>([]);
   const [loading, setLoading] = useState<string | null>(null);
   const [loadMs, setLoadMs] = useState<number | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
@@ -25,8 +24,7 @@ export default function VoiceTest() {
   const [own, setOwn] = useState("");
 
   useEffect(() => setVoice(voices[0].id), [voices]);
-  const refresh = () => void storedVoices().then(setHave).catch(() => setHave([]));
-  useEffect(refresh, []);
+  useNatural(c); // re-render when voices are downloaded or deleted
 
   // A few words and example sentences of the course, and (Russian) the same sentence said by a woman and by a man.
   const samples = useMemo(() => {
@@ -46,9 +44,10 @@ export default function VoiceTest() {
     const t = performance.now();
     setLoading("Loading the voice…");
     try {
-      await loadVoice(voice, (loaded, total) => setLoading(total ? `Downloading the voice: ${Math.round((loaded / total) * 100)}% of ${Math.round(total / 1e6)} MB` : "Downloading the voice…"));
+      if (!hasVoice(voice)) await downloadVoice(voice, (share) => setLoading(`Downloading the voice: ${Math.round(share * 100)}%`));
+      setLoading("Loading the voice…");
+      await loadVoice(voice);
       setLoadMs(Math.round(performance.now() - t));
-      refresh();
       return true;
     } catch (e) {
       setResults((r) => [{ text: "Loading " + voice, error: String((e as Error)?.message ?? e) }, ...r]);
@@ -65,7 +64,7 @@ export default function VoiceTest() {
     setBusy(raw);
     const t = performance.now();
     try {
-      const wav = await synthesize(text);
+      const wav = await clip(c, voice, text);
       const ms = Math.round(performance.now() - t);
       setResults((r) => [{ text, ms, seconds: 0 }, ...r].slice(0, 12));
       const seconds = await wavSeconds(wav);
@@ -81,7 +80,7 @@ export default function VoiceTest() {
 
   return (
     <>
-      <TopBar onBack title="Natural voices (test)" />
+      <TopBar onBack title="Compare voices" />
       <main className="page">
         <div className="stack" style={{ gap: 14 }}>
           <p className="muted small">
@@ -95,13 +94,12 @@ export default function VoiceTest() {
                 <span className="main">
                   {v.name} <span className="muted small">({v.gender})</span>
                 </span>
-                {have.includes(v.id) ? (
+                {hasVoice(v.id) ? (
                   <button
                     className="btn ghost sm"
                     onClick={async (e) => {
                       e.preventDefault();
                       await removeVoice(v.id);
-                      refresh();
                     }}
                   >
                     Delete
