@@ -47,7 +47,7 @@ export default function Levels() {
                 <div className="row">
                   <LevelBadge level={p.level} />
                   <h2>{NAMES[p.level]}</h2>
-                  {isCurrent && <span className="chip on" style={{ padding: "2px 10px" }}>Current</span>}
+                  {isCurrent && <span className="small" style={{ color: "var(--accent)", fontWeight: 650 }}>Current</span>}
                 </div>
                 <div style={{ fontSize: "1.4rem", fontWeight: 750 }}>{Math.round(p.overall * 100)} %</div>
               </div>

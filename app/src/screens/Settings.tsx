@@ -198,8 +198,8 @@ function NaturalRow({ course, name }: { course: CourseId; name: string }) {
     n.state === "downloading"
       ? `Downloading… ${Math.round(n.progress * 100)}%`
       : n.state === "ready"
-        ? `${names}: on this device, also offline.`
-        : `${names}, ${count * VOICE_MB} MB. Clear, as loud as music, and plays with the phone on silent. Until then the device voice reads.`;
+        ? `${names} · on this device`
+        : `${names} · ${count * VOICE_MB} MB · also plays on silent`;
   return (
     <Row label={`Natural ${name} voice${count > 1 ? "s" : ""}`} sub={error ? <span style={{ color: "var(--again)" }}>{error}</span> : sub}>
       <div className="row" style={{ gap: 6 }}>

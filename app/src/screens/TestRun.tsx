@@ -7,7 +7,7 @@ import { rng, shuffle, type CourseId, type Level, type LevelTest } from "../lib/
 import { db } from "../lib/db.ts";
 import { back } from "../lib/router.ts";
 import { countWords } from "../lib/text.ts";
-import { sequence, stop, useTts } from "../lib/tts.ts";
+import { sequence, stop, toggle, useTts } from "../lib/tts.ts";
 import { Bar, Empty, Speak, TopBar } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { SECTIONS, SECTION_LABEL, sectionCount, type SectionKey } from "./Tests.tsx";
@@ -465,10 +465,11 @@ function Speaking({ course, task, index, total, onScore, onNext }: { course: Cou
             </div>
             <div className="row wrap" style={{ gap: 8 }}>
               {task.phrases.map((p, i) => (
-                <span key={i} className="chip" title={p.en} style={{ whiteSpace: "normal" }}>
+                <button key={i} className="chip" style={{ whiteSpace: "normal", textAlign: "left" }} onClick={() => toggle(course, p.text)}>
+                  <Icon name="speaker" size={14} />
                   <span lang={course}>{p.text}</span>
                   {showEn && <span className="muted"> · {p.en}</span>}
-                </span>
+                </button>
               ))}
             </div>
           </div>
@@ -552,7 +553,7 @@ function Result({ course, test, sections, choices, self, minutes, onClose }: { c
           <div style={{ fontSize: "2.6rem", fontWeight: 750, letterSpacing: "-0.02em" }}>{Math.round(overall * 100)} %</div>
           <h1>{verdict}</h1>
           <div className="muted small">
-            {minutes} min · {correct} of {qs.length} questions right
+            {minutes} min{qs.length > 0 && ` · ${correct} of ${qs.length} questions right`}
           </div>
         </div>
         <div className="card stack">

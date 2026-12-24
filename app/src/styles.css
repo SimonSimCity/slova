@@ -114,6 +114,8 @@ html, body { margin: 0; background: var(--bg); color: var(--text); font-family: 
 body { min-height: 100dvh; overscroll-behavior-y: none; }
 button, input, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+/* No double-tap zoom: quick taps (answers, the speaker) stay taps. */
+html { touch-action: manipulation; }
 a { color: var(--accent); }
 h1, h2, h3 { line-height: 1.25; margin: 0; }
 h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.01em; }
@@ -144,7 +146,6 @@ p { margin: 0.5em 0; }
 .topbar .title { flex: 1; min-width: 0; font-weight: 650; font-size: 1.05rem; padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .topbar .title.big { font-size: 1.5rem; font-weight: 750; letter-spacing: -0.01em; }
 .icon-btn { width: 40px; height: 40px; border-radius: 999px; border: 0; background: transparent; display: inline-grid; place-items: center; color: var(--text); flex: none; }
-.icon-btn:hover { background: var(--surface-2); }
 .icon-btn.on { color: var(--accent); }
 .icon-btn.off { opacity: 0.4; }
 .icon-btn svg { width: 22px; height: 22px; }
@@ -171,7 +172,6 @@ button.card:active { transform: scale(0.99); }
 .list { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
 .list > * + * { border-top: 1px solid var(--border); }
 .list-item { display: flex; align-items: center; gap: 12px; padding: 12px 14px; width: 100%; background: none; border: 0; text-align: left; }
-button.list-item:hover { background: var(--surface-2); }
 .list-item .main { flex: 1; min-width: 0; }
 .list-item .sub { color: var(--muted); font-size: 0.86rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stat { display: flex; flex-direction: column; gap: 2px; }
@@ -180,9 +180,7 @@ button.list-item:hover { background: var(--surface-2); }
 
 /* ---------- Buttons ---------- */
 .btn { border: 0; border-radius: 999px; padding: 12px 20px; font-weight: 650; background: var(--surface-2); color: var(--text); display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; }
-.btn:hover { background: var(--surface-3); }
 .btn.primary { background: var(--accent); color: var(--on-accent); }
-.btn.primary:hover { filter: brightness(1.06); }
 .btn.ghost { background: transparent; }
 .btn.outline { background: transparent; border: 1px solid var(--border); }
 .btn.block { width: 100%; }
@@ -255,7 +253,6 @@ textarea.input { min-height: 200px; resize: vertical; line-height: 1.5; font-siz
 .prompt .pron { color: var(--muted); }
 .options { display: flex; flex-direction: column; gap: 10px; }
 .option { border: 1.5px solid var(--border); background: var(--surface); border-radius: 14px; padding: 14px 16px; text-align: left; font-size: 1.02rem; display: flex; gap: 12px; align-items: center; }
-.option:hover:not(:disabled) { border-color: var(--accent); }
 .option .key { width: 24px; height: 24px; border-radius: 7px; background: var(--surface-2); font-size: 0.78rem; font-weight: 700; display: grid; place-items: center; color: var(--muted); flex: none; }
 .option.right { border-color: var(--good); background: var(--good-soft); }
 .option.wrong { border-color: var(--again); background: var(--again-soft); }
@@ -311,7 +308,6 @@ textarea.input { min-height: 200px; resize: vertical; line-height: 1.5; font-siz
 .sentence .speaker { font-weight: 700; color: var(--accent); margin-right: 4px; }
 .sentence .tr { color: var(--muted); font-size: 0.92rem; margin-top: 2px; }
 .tap { border-radius: 4px; cursor: pointer; }
-.tap:hover { background: var(--surface-2); }
 .tap.sel { background: var(--accent-soft); color: var(--accent); }
 .tap.gloss { text-decoration: underline dotted var(--muted); text-underline-offset: 4px; }
 
@@ -347,7 +343,7 @@ textarea.input { min-height: 200px; resize: vertical; line-height: 1.5; font-siz
 @keyframes spin { to { transform: rotate(360deg); } }
 .empty { text-align: center; padding: 40px 16px; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .empty svg { width: 44px; height: 44px; opacity: 0.6; }
-.toast { position: fixed; left: 50%; bottom: calc(var(--tabbar) + 20px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; z-index: 60; font-size: 0.92rem; animation: up 0.2s; max-width: calc(100% - 32px); }
+.toast { pointer-events: none; position: fixed; left: 50%; bottom: calc(var(--tabbar) + 20px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; z-index: 60; font-size: 0.92rem; animation: up 0.2s; max-width: calc(100% - 32px); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -364,3 +360,13 @@ textarea.input { min-height: 200px; resize: vertical; line-height: 1.5; font-siz
 .course-dot { width: 12px; height: 12px; border-radius: 99px; flex: none; background: #c23b2b; }
 [data-course="ro"] > .course-dot { background: #2459c2; }
 [data-course="tr"] > .course-dot { background: #0b7f78; }
+
+/* Hover only with a mouse: on a touch screen it sticks to the last thing tapped (an answer looked picked). */
+@media (hover: hover) {
+  .icon-btn:hover { background: var(--surface-2); }
+  button.list-item:hover { background: var(--surface-2); }
+  .btn:hover { background: var(--surface-3); }
+  .btn.primary:hover { filter: brightness(1.06); }
+  .option:hover:not(:disabled) { border-color: var(--accent); }
+  .tap:hover { background: var(--surface-2); }
+}

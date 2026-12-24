@@ -9,6 +9,7 @@ import { Empty, Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordBody, WordHead, WordMeta } from "../ui/WordView.tsx";
 import "./home-words.css";
+import { openTopic } from "./Words.tsx";
 
 export default function WordDetail({ id }: { id?: string }) {
   const course = useCourse();
@@ -69,9 +70,9 @@ export default function WordDetail({ id }: { id?: string }) {
         {w.tags.length > 0 && (
           <div className="chips" style={{ flexWrap: "wrap" }}>
             {w.tags.map((t) => (
-              <span key={t} className="chip">
+              <button key={t} className="chip" onClick={() => openTopic(c, t)}>
                 {course.tags[t] ?? t}
-              </span>
+              </button>
             ))}
           </div>
         )}

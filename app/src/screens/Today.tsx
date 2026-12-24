@@ -83,18 +83,22 @@ function WordOfTheDay({ course }: { course: Course }) {
     void getValue(key, false).then(setRevealed);
   }, [key]);
   if (!word) return null;
+  const open = () => {
+    if (revealed) navigate(`/word/${encodeURIComponent(word.id)}`);
+    else {
+      setRevealed(true);
+      void setValue(key, true);
+    }
+  };
   return (
     <>
       <div className="section-title">Word of the day</div>
-      <button
+      <div
         className="card wotd"
-        onClick={() => {
-          if (revealed) navigate(`/word/${encodeURIComponent(word.id)}`);
-          else {
-            setRevealed(true);
-            void setValue(key, true);
-          }
-        }}
+        role="button"
+        tabIndex={0}
+        onClick={open}
+        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), open())}
       >
         <div className="row" style={{ justifyContent: "center", gap: 4 }}>
           <span className="w" lang={course.course}>
@@ -112,7 +116,7 @@ function WordOfTheDay({ course }: { course: Course }) {
         ) : (
           <div className="muted small">Tap to see what it means</div>
         )}
-      </button>
+      </div>
     </>
   );
 }

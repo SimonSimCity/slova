@@ -24,6 +24,12 @@ function loadFilter(course: string): Filter {
     return EMPTY;
   }
 }
+/** Opens the word list showing one topic (from a word card's topic chip). */
+export function openTopic(course: string, tag: string) {
+  saveFilter(course, { ...EMPTY, tag });
+  navigate("#/words");
+}
+
 function saveFilter(course: string, f: Filter) {
   try {
     sessionStorage.setItem(`words-filter:${course}`, JSON.stringify(f));

@@ -65,7 +65,7 @@ export function App() {
       screen = <Tests />;
       break;
     case "test-run":
-      screen = <TestRun level={id} sections={route.query.get("sections")?.split(",") ?? []} />;
+      screen = <TestRun key={route.path + "?" + route.query} level={id} sections={route.query.get("sections")?.split(",") ?? []} />;
       break;
     case "levels":
       screen = <Levels />;
