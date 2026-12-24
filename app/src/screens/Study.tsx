@@ -9,19 +9,19 @@ import { back } from "../lib/router.ts";
 import { buildQueue, formatInterval, getState, isDifficult, makeQuiz, markIntroduced, plan, preview, Rating, requeuePosition, review, type Grade, type Quiz, type QueueItem } from "../lib/srs.ts";
 import { checkAnswer, fold, wrongLetters, type Verdict } from "../lib/text.ts";
 import { pauseListening, say, toggle, useCanListen, useSpeaking } from "../lib/tts.ts";
-import { AnswerInput, Empty, Loading, Sheet, Solution, Speak, TopBar } from "../ui/kit.tsx";
+import { AnswerInput, Empty, Loading, Sheet, Solution, Speak, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { WordBody, WordHead, WordMeta } from "../ui/WordView.tsx";
 
 type Mode = "normal" | "extra" | "difficult";
-type Summary = { rated: number; correct: number; fresh: number; start: number };
+type Summary = { rated: number; correct: number; fresh: number; known: number; start: number };
 
 export default function Study({ mode }: { mode: Mode }) {
   const course = useCourse();
   const [queue, setQueue] = useState<QueueItem[] | null>(null);
   const [total, setTotal] = useState(0);
   const [done, setDone] = useState(0);
-  const [summary, setSummary] = useState<Summary>({ rated: 0, correct: 0, fresh: 0, start: Date.now() });
+  const [summary, setSummary] = useState<Summary>({ rated: 0, correct: 0, fresh: 0, known: 0, start: Date.now() });
   const extra = mode === "difficult";
   // "Keep going" rounds: each one allows 5 more new words and 50 more reviews than the daily limits.
   const [rounds, setRounds] = useState(mode === "extra" ? 1 : 0);
@@ -39,7 +39,7 @@ export default function Study({ mode }: { mode: Mode }) {
     setQueue(q);
     setTotal(q.length);
     setDone(0);
-    setSummary({ rated: 0, correct: 0, fresh: 0, start: Date.now() });
+    setSummary({ rated: 0, correct: 0, fresh: 0, known: 0, start: Date.now() });
   }, [course, mode, rounds]);
 
   useEffect(() => {
@@ -68,7 +68,10 @@ export default function Study({ mode }: { mode: Mode }) {
         onClose={close}
         onIntroDone={(known) => {
           const rest = queue.slice(1);
-          if (known) return advance(rest, true);
+          if (known) {
+            setSummary((s) => ({ ...s, known: s.known + 1 }));
+            return advance(rest, true);
+          }
           const q = [...rest];
           q.splice(Math.min(3, q.length), 0, { wordId: item.wordId, kind: "quiz" });
           setSummary((s) => ({ ...s, fresh: s.fresh + 1 }));
@@ -198,6 +201,7 @@ function Intro({ course, w, state, onDone }: { course: Course; w: WordEntry; sta
           className="btn outline"
           onClick={async () => {
             await setFlags(course.course, w.id, { known: true });
+            toast("Marked as known: it won't be quizzed. The word's page can undo this.");
             onDone(true);
           }}
         >
@@ -542,6 +546,17 @@ function SessionEnd({ course, summary, empty, mode, rounds, onMore, onClose }: {
     void plan(course, (rounds + 1) * 5).then((p) => setMore(p.newWords.length + p.reviews.length + p.learning.length > 0));
   }, [course, mode, rounds]);
   const minutes = Math.max(1, Math.round((Date.now() - summary.start) / 60_000));
+  // "Right" counts quiz answers only: words marked "I know it" are never quizzed, so a session of them has no score.
+  const tiles: [string | number, string][] = [
+    [summary.fresh, "new words"],
+    ...(summary.known ? [[summary.known, "already known"] as [number, string]] : []),
+    ...(summary.rated
+      ? [
+          [summary.rated, "answers"],
+          [Math.round((summary.correct / summary.rated) * 100) + "%", "right"],
+        ] as [string | number, string][]
+      : []),
+  ];
   return (
     <>
       <TopBar close={onClose} />
@@ -554,19 +569,13 @@ function SessionEnd({ course, summary, empty, mode, rounds, onMore, onClose }: {
           <div className="stack center" style={{ gap: 18, paddingTop: 30 }}>
             <div style={{ fontSize: 56 }}>🎉</div>
             <h1>Done!</h1>
-            <div className="grid3">
-              <div className="card tight stat">
-                <span className="n">{summary.rated}</span>
-                <span className="l">cards</span>
-              </div>
-              <div className="card tight stat">
-                <span className="n">{summary.fresh}</span>
-                <span className="l">new words</span>
-              </div>
-              <div className="card tight stat">
-                <span className="n">{summary.rated ? Math.round((summary.correct / summary.rated) * 100) : 0}%</span>
-                <span className="l">right</span>
-              </div>
+            <div className="grid3" style={{ gridTemplateColumns: `repeat(${tiles.length}, 1fr)` }}>
+              {tiles.map(([n, l]) => (
+                <div key={l} className="card tight stat">
+                  <span className="n">{n}</span>
+                  <span className="l">{l}</span>
+                </div>
+              ))}
             </div>
             <div className="muted">
               {minutes} minute{minutes === 1 ? "" : "s"}
