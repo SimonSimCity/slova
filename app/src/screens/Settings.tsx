@@ -5,7 +5,7 @@ import { useCourse } from "../lib/course.tsx";
 import { COURSES, LEVELS, type CourseId } from "../lib/content.ts";
 import { exportBackup, importBackup, resetProgress, type Backup } from "../lib/db.ts";
 import { MODES, MODE_LABEL, updateCourseSettings, updateSettings, useSettings, type Settings as S } from "../lib/settings.ts";
-import { pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
+import { hasAudioSession, pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
 import { Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import "./home-words.css";
@@ -157,6 +157,11 @@ function SpeechSection() {
         <Row label="Speed">
           <Range value={s.speechRate} min={0.5} max={1.5} step={0.05} onChange={(speechRate) => updateSettings({ speechRate })} format={(v) => v.toFixed(2).replace(/0$/, "") + "×"} />
         </Row>
+        {hasAudioSession && (
+          <Row label="Play speech as media" sub="Louder on iPhone: follows the media volume and plays in silent mode. Pauses music while a word plays.">
+            <input type="checkbox" className="switch" checked={s.mediaAudio} onChange={() => updateSettings({ mediaAudio: !s.mediaAudio })} />
+          </Row>
+        )}
         {COURSES.map((c) => (
           <VoiceRow key={c.id} course={c.id} name={c.name} />
         ))}

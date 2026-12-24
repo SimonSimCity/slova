@@ -29,6 +29,8 @@ export type Settings = {
   modes: Record<Mode, boolean>;
   speech: boolean;
   speechRate: number;
+  /** iPhone (Safari 17+): play speech as media, which follows the media volume and the silent switch does not mute. */
+  mediaAudio: boolean;
   /** Voice names chosen per course; null = automatic. */
   voices: Partial<Record<CourseId, string | null>>;
   theme: "system" | "light" | "dark";
@@ -45,6 +47,7 @@ export const DEFAULTS: Settings = {
   modes: { choice: true, flash: true, listen: true, type: true, cloze: true, forms: true },
   speech: true,
   speechRate: 1,
+  mediaAudio: false,
   voices: {},
   theme: "system",
   cyrillicKeyboard: false,

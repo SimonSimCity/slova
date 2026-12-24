@@ -133,6 +133,16 @@ export function speak(course: CourseId, text: string, opts: { rate?: number; spe
   return voicesReady().then(() => (gen === generation ? utter(course, text, opts) : undefined));
 }
 
+// Safari 17+ lets a page say what its audio is: "playback" is media (media volume, plays in silent mode, pauses other
+// audio), "auto" is the browser's choice.
+type AudioSession = { type: string };
+const audioSession = typeof navigator !== "undefined" ? (navigator as Navigator & { audioSession?: AudioSession }).audioSession : undefined;
+export const hasAudioSession = !!audioSession;
+function setAudioSession() {
+  const type = getSettings().mediaAudio ? "playback" : "auto";
+  if (audioSession && audioSession.type !== type) audioSession.type = type;
+}
+
 // The utterance playing now: Safari stops calling onend for an utterance nothing refers to.
 let current: SpeechSynthesisUtterance | null = null;
 
@@ -157,6 +167,7 @@ function utter(course: CourseId, text: string, opts: { rate?: number; speaker?: 
     u.onend = u.onerror = done;
     current = u;
     setPlaying(key);
+    setAudioSession();
     synth.speak(u);
   });
 }
