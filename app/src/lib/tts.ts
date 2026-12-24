@@ -10,11 +10,22 @@ import type { CourseId } from "./content.ts";
 const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
 
 let voices: SpeechSynthesisVoice[] = [];
+let voicesSig = "";
 const voiceListeners = new Set<() => void>();
 function loadVoices() {
   if (!synth) return;
-  const v = synth.getVoices();
-  if (v.length !== voices.length) {
+  // iOS lists voices twice, sometimes in two qualities (Milena, Milena): keep one per name and language, the best.
+  const seen = new Set<string>();
+  const quality = (x: SpeechSynthesisVoice) => ["premium", "enhanced"].findIndex((q) => (x.voiceURI ?? "").toLowerCase().includes(`.${q}.`)) >>> 0;
+  const v = [...synth.getVoices()].sort((a, b) => quality(a) - quality(b)).filter((x) => {
+    const keys = [x.voiceURI, x.name + "|" + x.lang].filter(Boolean);
+    if (keys.some((k) => seen.has(k))) return false;
+    keys.forEach((k) => seen.add(k));
+    return true;
+  });
+  const sig = v.map((x) => x.voiceURI + x.name + x.lang).join(",");
+  if (sig !== voicesSig) {
+    voicesSig = sig;
     voices = v;
     voiceListeners.forEach((l) => l());
   }
@@ -28,6 +39,16 @@ if (synth) {
     loadVoices();
     if (voices.length || ++tries > 20) clearInterval(poll);
   }, 250);
+}
+
+/** The id a chosen voice is stored under. */
+export const voiceId = (v: SpeechSynthesisVoice) => v.voiceURI || v.name;
+
+/** A voice's name for the voice picker, with its quality or region where two share a name (iOS: Milena, Milena). */
+export function voiceLabel(v: SpeechSynthesisVoice, list: SpeechSynthesisVoice[]): string {
+  if (list.filter((x) => x.name === v.name).length < 2) return v.name;
+  const quality = /\b(premium|enhanced|compact|eloquence)\b/i.exec(v.voiceURI ?? "")?.[1];
+  return `${v.name} (${quality ? quality.toLowerCase() : v.lang})`;
 }
 
 /** Whether the browser has listed its voices yet. */
@@ -57,7 +78,7 @@ export function voicesFor(course: CourseId): SpeechSynthesisVoice[] {
 function pick(course: CourseId, speaker: "A" | "B"): SpeechSynthesisVoice | null {
   const list = voicesFor(course);
   const chosen = getSettings().voices[course];
-  const first = list.find((v) => v.name === chosen) ?? list[0] ?? null;
+  const first = list.find((v) => voiceId(v) === chosen) ?? list.find((v) => v.name === chosen) ?? list[0] ?? null;
   if (speaker === "A") return first;
   return list.find((v) => v !== first) ?? first;
 }
@@ -69,7 +90,7 @@ export function useTts(course: CourseId): TtsStatus {
       voiceListeners.add(l);
       return () => voiceListeners.delete(l);
     },
-    () => voices.length,
+    () => voicesSig,
   );
   if (!synth) return "unavailable";
   return voicesFor(course).length ? "ready" : "missing";
@@ -103,22 +124,30 @@ export function useSpeaking(course: CourseId, text: string): boolean {
  * Speaks one text; resolves when done (or cancelled). Without a voice for the language it stays silent: the browser
  * would otherwise read the text with its default (English) voice.
  */
-export async function speak(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}): Promise<void> {
+export function speak(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" } = {}): Promise<void> {
   const s = getSettings();
-  if (!synth || !s.speech) return;
+  if (!synth || !s.speech) return Promise.resolve();
+  // Speak right away when the voices are known: iOS only speaks from inside the tap that asked for it.
+  if (voices.length) return utter(course, text, opts);
   const gen = generation;
-  await voicesReady();
-  if (gen !== generation) return;
+  return voicesReady().then(() => (gen === generation ? utter(course, text, opts) : undefined));
+}
+
+// The utterance playing now: Safari stops calling onend for an utterance nothing refers to.
+let current: SpeechSynthesisUtterance | null = null;
+
+function utter(course: CourseId, text: string, opts: { rate?: number; speaker?: "A" | "B" }): Promise<void> {
   const v = pick(course, opts.speaker ?? "A");
-  if (!v) return;
+  if (!synth || !v) return Promise.resolve();
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(stripStress(text));
-    u.lang = LANGUAGES[course].ttsLang;
+    u.lang = v.lang || LANGUAGES[course].ttsLang;
     u.voice = v;
-    u.rate = s.speechRate * (opts.rate ?? 1);
+    u.rate = getSettings().speechRate * (opts.rate ?? 1);
     const key = playKey(course, text);
     const done = () => {
       clearTimeout(timer);
+      if (current === u) current = null;
       if (playing === key) setPlaying(null);
       resolve();
     };
@@ -126,6 +155,7 @@ export async function speak(course: CourseId, text: string, opts: { rate?: numbe
     const timer = setTimeout(done, 2000 + text.length * 150);
     u.onstart = () => setPlaying(key);
     u.onend = u.onerror = done;
+    current = u;
     setPlaying(key);
     synth.speak(u);
   });
@@ -160,7 +190,8 @@ export async function sequence(course: CourseId, items: { text: string; speaker?
 export function stop() {
   generation++;
   setPlaying(null);
-  synth?.cancel();
+  // Only when something plays: on iOS, cancel() right before speak() swallows the new utterance.
+  if (synth && (synth.speaking || synth.pending)) synth.cancel();
 }
 
 if (typeof document !== "undefined") document.addEventListener("visibilitychange", () => document.hidden && stop());

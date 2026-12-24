@@ -5,7 +5,7 @@ import { useCourse } from "../lib/course.tsx";
 import { COURSES, LEVELS, type CourseId } from "../lib/content.ts";
 import { exportBackup, importBackup, resetProgress, type Backup } from "../lib/db.ts";
 import { MODES, MODE_LABEL, updateCourseSettings, updateSettings, useSettings, type Settings as S } from "../lib/settings.ts";
-import { pauseListening, say, useListeningPause, useTts, voicesFor } from "../lib/tts.ts";
+import { pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
 import { Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import "./home-words.css";
@@ -176,6 +176,8 @@ function VoiceRow({ course, name }: { course: CourseId; name: string }) {
   const s = useSettings();
   const status = useTts(course);
   const voices = status === "ready" ? voicesFor(course) : [];
+  // Stored as voiceURI; earlier versions stored the name.
+  const chosen = voices.find((v) => voiceId(v) === s.voices[course]) ?? voices.find((v) => v.name === s.voices[course]);
   if (status === "unavailable") return <Row label={`${name} voice`} sub="This browser has no text-to-speech." />;
   if (status === "missing")
     return (
@@ -191,11 +193,11 @@ function VoiceRow({ course, name }: { course: CourseId; name: string }) {
   return (
     <Row label={`${name} voice`}>
       <div className="row" style={{ gap: 6 }}>
-        <select value={s.voices[course] ?? ""} onChange={(e) => updateSettings({ voices: { ...s.voices, [course]: e.target.value || null } })} style={{ maxWidth: 170 }}>
+        <select value={chosen ? voiceId(chosen) : ""} onChange={(e) => updateSettings({ voices: { ...s.voices, [course]: e.target.value || null } })} style={{ maxWidth: 170 }}>
           <option value="">Automatic</option>
           {voices.map((v) => (
-            <option key={v.name} value={v.name}>
-              {v.name}
+            <option key={voiceId(v)} value={voiceId(v)}>
+              {voiceLabel(v, voices)}
             </option>
           ))}
         </select>
