@@ -1,5 +1,6 @@
 // App shell: routes, tab bar and the current course.
 
+import { lazy, Suspense } from "react";
 import { useRoute } from "./lib/router.ts";
 import { CourseProvider } from "./lib/course.tsx";
 import { TabBar, Toaster } from "./ui/kit.tsx";
@@ -20,6 +21,9 @@ import TestRun from "./screens/TestRun.tsx";
 import Levels from "./screens/Levels.tsx";
 import Stats from "./screens/Stats.tsx";
 import Settings from "./screens/Settings.tsx";
+
+// The voice test loads the ONNX runtime: only when opened.
+const VoiceTest = lazy(() => import("./screens/VoiceTest.tsx"));
 
 /** Routes without the tab bar: focused flows. */
 const FULL = new Set(["study", "practice", "quiz", "test-run"]);
@@ -71,6 +75,13 @@ export function App() {
       break;
     case "settings":
       screen = <Settings />;
+      break;
+    case "voice-test":
+      screen = (
+        <Suspense fallback={null}>
+          <VoiceTest />
+        </Suspense>
+      );
       break;
     default:
       screen = <Today />;

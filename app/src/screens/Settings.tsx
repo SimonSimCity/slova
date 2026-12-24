@@ -8,6 +8,7 @@ import { MODES, MODE_LABEL, updateCourseSettings, updateSettings, useSettings, t
 import { hasAudioSession, pauseListening, say, useListeningPause, useTts, voiceId, voiceLabel, voicesFor } from "../lib/tts.ts";
 import { Sheet, TopBar, toast } from "../ui/kit.tsx";
 import { Icon } from "../ui/Icon.tsx";
+import { navigate } from "../lib/router.ts";
 import "./home-words.css";
 
 const SAMPLE: Record<CourseId, string> = { ru: "Здра́вствуйте! Как у вас дела́?", ro: "Bună ziua! Ce mai faceți?", tr: "Merhaba! Nasılsınız?" };
@@ -162,6 +163,10 @@ function SpeechSection() {
             <input type="checkbox" className="switch" checked={s.mediaAudio} onChange={() => updateSettings({ mediaAudio: !s.mediaAudio })} />
           </Row>
         )}
+        <button className="list-item" onClick={() => navigate("#/voice-test")}>
+          <span className="main">Natural voices (test)</span>
+          <Icon name="chevron" />
+        </button>
         {COURSES.map((c) => (
           <VoiceRow key={c.id} course={c.id} name={c.name} />
         ))}
