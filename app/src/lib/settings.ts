@@ -39,6 +39,10 @@ export type Settings = {
   cyrillicKeyboard: boolean;
   /** Model id the tutor uses (MODELS in tutor.ts); its key is stored apart from the settings. */
   tutorModel: string;
+  /** How the tutor addresses the learner; asked before the first scene. */
+  tutorGender: "f" | "m" | null;
+  /** Show corrections during a scene, not only in its summary. */
+  tutorCorrections: boolean;
 };
 
 export const DEFAULTS: Settings = {
@@ -55,6 +59,8 @@ export const DEFAULTS: Settings = {
   theme: "system",
   cyrillicKeyboard: false,
   tutorModel: DEFAULT_MODEL,
+  tutorGender: null,
+  tutorCorrections: true,
 };
 
 let current: Settings = DEFAULTS;

@@ -21,6 +21,11 @@ export default function TutorSetup() {
         <Account />
         <Model />
         {key && <Test key={key} />}
+        {key && (
+          <button className="btn primary" onClick={() => navigate("/tutor")}>
+            Start a role-play
+          </button>
+        )}
         <Share />
       </main>
     </>
@@ -226,7 +231,7 @@ function Test() {
       <div className="card stack">
         <div className="small">Asks the model for a greeting in {course.name}. Uses one of today's free requests.</div>
         <button className="btn" disabled={busy} onClick={() => void run()}>
-          {busy ? "Waiting, up to 30 seconds…" : "Say hello"}
+          {busy ? "Waiting, up to a minute…" : "Say hello"}
         </button>
         {result && (
           <div>
