@@ -107,6 +107,14 @@ export default function Settings() {
 
         <SpeechSection />
 
+        <div className="section-title">Tutor</div>
+        <div className="list settings-list">
+          <button className="list-item" onClick={() => navigate("#/tutor-setup")}>
+            <span className="main">Set up the AI tutor</span>
+            <Icon name="chevron" />
+          </button>
+        </div>
+
         <div className="section-title">Appearance</div>
         <div className="list settings-list">
           <Row label="Theme">
