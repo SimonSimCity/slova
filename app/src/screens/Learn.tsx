@@ -55,6 +55,16 @@ export default function Learn() {
           </div>
         )}
         <DifficultTile course={course} />
+        <button className="card tight row" onClick={() => navigate("/tutor")}>
+          <span className="tile-icon accent">
+            <Icon name="chat" />
+          </span>
+          <span className="grow">
+            <strong>Tutor</strong>
+            <div className="muted small">Role-play a conversation with an AI and get corrections.</div>
+          </span>
+          <Icon name="chevron" />
+        </button>
         <button className="card tight row" onClick={() => navigate("/tests")}>
           <span className="tile-icon accent">
             <Icon name="test" />

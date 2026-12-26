@@ -14,7 +14,7 @@ import { WordHead, WordMeta } from "../ui/WordView.tsx";
 import { KIND_LABEL } from "./Read.tsx";
 import "./grammar-reading.css";
 
-type Lookup =
+export type Lookup =
   | { kind: "gloss"; token: string; lemma: string; en: string }
   | { kind: "cards"; token: string; ids: string[] }
   | { kind: "name"; token: string }
@@ -204,7 +204,7 @@ export default function Passage({ id }: { id?: string }) {
   );
 }
 
-function LookupView({ course, look }: { course: Course; look: Lookup }) {
+export function LookupView({ course, look }: { course: Course; look: Lookup }) {
   const c = course.course;
   const head = (
     <div className="row" style={{ gap: 6 }}>

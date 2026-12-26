@@ -21,6 +21,7 @@ import TestRun from "./screens/TestRun.tsx";
 import Levels from "./screens/Levels.tsx";
 import Stats from "./screens/Stats.tsx";
 import Settings from "./screens/Settings.tsx";
+import Tutor from "./screens/Tutor.tsx";
 import TutorSetup from "./screens/TutorSetup.tsx";
 
 // The voice test loads the ONNX runtime: only when opened.
@@ -32,7 +33,7 @@ const FULL = new Set(["study", "practice", "quiz", "test-run"]);
 export function App() {
   const route = useRoute();
   const [head, id, sub] = route.parts;
-  const full = FULL.has(head) || sub === "practice" || sub === "quiz";
+  const full = FULL.has(head) || sub === "practice" || sub === "quiz" || (head === "tutor" && id !== undefined);
   let screen;
   switch (head) {
     case undefined:
@@ -76,6 +77,9 @@ export function App() {
       break;
     case "settings":
       screen = <Settings />;
+      break;
+    case "tutor":
+      screen = <Tutor id={id} />;
       break;
     case "tutor-setup":
       screen = <TutorSetup />;

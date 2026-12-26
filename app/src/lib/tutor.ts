@@ -10,13 +10,13 @@ export const KEYS_URL = "https://openrouter.ai/settings/keys";
 
 /**
  * Models the tutor offers, in the order they are tried. All free: they need an account, but no payment. All free users
- * share their capacity, so most are often busy; Nemotron is slow (about 15 s) but was the only one that always answered.
+ * share their capacity, so each is often busy. In a test with learner mistakes in all three languages (December 2026)
+ * Particle 1 corrected every one and was free about every other time; Nemotron was always free but invented words.
  */
 export const MODELS = [
-  { id: "nvidia/nemotron-3.5-lightning:free", name: "Nemotron 3.5 Lightning" },
-  { id: "z-ai/glm-5.3:free", name: "GLM 5.3" },
-  { id: "google/gemma-4-31b-it:free", name: "Gemma 4 31B" },
-  { id: "google/gemma-4-26b-a4b-it:free", name: "Gemma 4 26B" },
+  { id: "particle-ai/particle-1:free", name: "Particle 1", thinks: false },
+  { id: "z-ai/glm-5.3:free", name: "GLM 5.3", thinks: true },
+  { id: "google/gemma-4-31b-it:free", name: "Gemma 4 31B", thinks: false },
 ] as const;
 export type ModelId = (typeof MODELS)[number]["id"];
 export const DEFAULT_MODEL: ModelId = MODELS[0].id;
@@ -118,19 +118,29 @@ export async function saveOwnKey(key: string) {
 
 type Reply = { ok: boolean; status: number; json: unknown };
 
-async function call(path: string, { body, key = state.key }: { body?: unknown; key?: string | null } = {}): Promise<Reply> {
+async function call(path: string, { body, key = state.key, signal }: { body?: unknown; key?: string | null; signal?: AbortSignal } = {}): Promise<Reply> {
   let res: Response;
+  // Not AbortSignal.any: iPhones before iOS 17.4 lack it.
+  const ctl = new AbortController();
+  let late = false;
+  const timer = setTimeout(() => ((late = true), ctl.abort()), 90_000);
+  const cancel = () => ctl.abort();
+  signal?.addEventListener("abort", cancel);
   try {
     res = await fetch(API + path, {
       method: body ? "POST" : "GET",
       headers: { ...(body ? { "Content-Type": "application/json" } : {}), ...(key ? { Authorization: `Bearer ${key}` } : {}) },
       body: body ? JSON.stringify(body) : undefined,
-      signal: AbortSignal.timeout(90_000),
+      signal: ctl.signal,
     });
     return { ok: res.ok, status: res.status, json: await res.json().catch(() => null) };
   } catch (e) {
-    if ((e as Error).name === "TimeoutError") throw new Error("The model took too long to answer. Try again or choose another model.");
+    signal?.throwIfAborted();
+    if (late) throw new Error("The model took too long to answer. Try again or choose another model.");
     throw new Error(navigator.onLine ? "OpenRouter can't be reached right now." : "You're offline. The tutor needs an internet connection.");
+  } finally {
+    clearTimeout(timer);
+    signal?.removeEventListener("abort", cancel);
   }
 }
 
@@ -158,21 +168,31 @@ export type Message = { role: "system" | "user" | "assistant"; content: string }
 /** The host of the model can't take the request now; another model may. */
 class Busy extends Error {}
 
-/** Asks the chosen model, then the others while the one asked is busy. Busy answers come fast and don't use up the day. */
-export async function chat(chosen: ModelId, messages: Message[]): Promise<{ text: string; model: ModelId }> {
-  for (const model of [chosen, ...MODELS.map((m) => m.id).filter((id) => id !== chosen)]) {
-    try {
-      return { text: await ask(model, messages), model };
-    } catch (e) {
-      if (!(e instanceof Busy)) throw e;
+const ROUND_MS = 6000;
+const PATIENCE_MS = 60_000;
+
+/** Asks the chosen model, then the others; while all are busy, the chosen and the first one again for up to a minute. Busy answers don't use up the day. */
+export async function chat(chosen: ModelId, messages: Message[], signal?: AbortSignal): Promise<{ text: string; model: ModelId }> {
+  const order = [chosen, ...MODELS.map((m) => m.id).filter((id) => id !== chosen)];
+  const start = Date.now();
+  for (let round = 0; ; round++) {
+    for (const model of round ? new Set([chosen, MODELS[0].id]) : order) {
+      signal?.throwIfAborted();
+      try {
+        return { text: await ask(model, messages, signal), model };
+      } catch (e) {
+        if (!(e instanceof Busy)) throw e;
+      }
     }
+    if (round === 0 && (await keyInfo().then((i) => i.free?.remaining, () => undefined)) === 0) throw new Error("Today's free requests are used up. Try again tomorrow.");
+    if (Date.now() - start + ROUND_MS > PATIENCE_MS) throw new Error("All free models are busy or not available. Try again in a few minutes.");
+    // Slow enough for OpenRouter's limit of 20 requests per minute.
+    await new Promise((r) => setTimeout(r, ROUND_MS));
   }
-  const left = await keyInfo().then((i) => i.free?.remaining, () => undefined);
-  throw new Error(left === 0 ? "Today's free requests are used up. Try again tomorrow." : "All free models are busy or not available. Try again in a few minutes.");
 }
 
-async function ask(model: ModelId, messages: Message[]): Promise<string> {
-  const res = await call("/chat/completions", { body: { model, messages, max_tokens: 4000, reasoning: { effort: "low" } } });
+async function ask(model: ModelId, messages: Message[], signal?: AbortSignal): Promise<string> {
+  const res = await call("/chat/completions", { body: { model, messages, max_tokens: 4000, reasoning: modelById(model)?.thinks ? { effort: "low" } : { enabled: false } }, signal });
   type Body = { choices?: { message?: { content?: string | null } }[]; error?: { code?: number; message?: string } };
   const body = res.json as Body | null;
   // A failure at the model's host can arrive as an error inside a 200 response.
