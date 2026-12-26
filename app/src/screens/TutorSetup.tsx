@@ -177,6 +177,7 @@ function Model() {
   return (
     <>
       <div className="section-title">Model</div>
+      <div className="muted small">Free models are often busy. The tutor then tries the others.</div>
       <div className="list" role="radiogroup" aria-label="Model">
         {MODELS.map((m) => {
           const gone = available !== null && !available.has(m.id);
@@ -208,11 +209,11 @@ function Test() {
     setResult(null);
     setError(null);
     try {
-      const text = await chat(model.id, [
+      const answer = await chat(model.id, [
         { role: "system", content: `You are a friendly ${course.name} teacher for English-speaking beginners (A1).` },
         { role: "user", content: `Greet me and ask me one simple question in ${course.name}. Then give the English translation on a new line. Plain text only.` },
       ]);
-      setResult({ text, by: model.name });
+      setResult({ text: answer.text, by: answer.model === model.id ? model.name : `${modelById(answer.model)?.name} (${model.name} was busy)` });
     } catch (e) {
       setError(message(e));
     } finally {
@@ -225,7 +226,7 @@ function Test() {
       <div className="card stack">
         <div className="small">Asks the model for a greeting in {course.name}. Uses one of today's free requests.</div>
         <button className="btn" disabled={busy} onClick={() => void run()}>
-          {busy ? "Waiting for the answer…" : "Say hello"}
+          {busy ? "Waiting, up to 30 seconds…" : "Say hello"}
         </button>
         {result && (
           <div>

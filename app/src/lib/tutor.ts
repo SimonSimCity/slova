@@ -8,8 +8,12 @@ const API = "https://openrouter.ai/api/v1";
 export const PRIVACY_URL = "https://openrouter.ai/settings/privacy";
 export const KEYS_URL = "https://openrouter.ai/settings/keys";
 
-/** Models the tutor offers. All free: they need an account, but no payment. */
+/**
+ * Models the tutor offers, in the order they are tried. All free: they need an account, but no payment. All free users
+ * share their capacity, so most are often busy; Nemotron is slow (about 15 s) but was the only one that always answered.
+ */
 export const MODELS = [
+  { id: "nvidia/nemotron-3.5-lightning:free", name: "Nemotron 3.5 Lightning" },
   { id: "z-ai/glm-5.3:free", name: "GLM 5.3" },
   { id: "google/gemma-4-31b-it:free", name: "Gemma 4 31B" },
   { id: "google/gemma-4-26b-a4b-it:free", name: "Gemma 4 26B" },
@@ -151,25 +155,37 @@ export async function availableModels(): Promise<Set<string>> {
 
 export type Message = { role: "system" | "user" | "assistant"; content: string };
 
-export async function chat(model: ModelId, messages: Message[]): Promise<string> {
+/** The host of the model can't take the request now; another model may. */
+class Busy extends Error {}
+
+/** Asks the chosen model, then the others while the one asked is busy. Busy answers come fast and don't use up the day. */
+export async function chat(chosen: ModelId, messages: Message[]): Promise<{ text: string; model: ModelId }> {
+  for (const model of [chosen, ...MODELS.map((m) => m.id).filter((id) => id !== chosen)]) {
+    try {
+      return { text: await ask(model, messages), model };
+    } catch (e) {
+      if (!(e instanceof Busy)) throw e;
+    }
+  }
+  const left = await keyInfo().then((i) => i.free?.remaining, () => undefined);
+  throw new Error(left === 0 ? "Today's free requests are used up. Try again tomorrow." : "All free models are busy or not available. Try again in a few minutes.");
+}
+
+async function ask(model: ModelId, messages: Message[]): Promise<string> {
   const res = await call("/chat/completions", { body: { model, messages, max_tokens: 4000, reasoning: { effort: "low" } } });
   type Body = { choices?: { message?: { content?: string | null } }[]; error?: { code?: number; message?: string } };
   const body = res.json as Body | null;
   // A failure at the model's host can arrive as an error inside a 200 response.
   const status = body?.error ? (Number(body.error.code) || res.status) : res.status;
-  if (!res.ok || body?.error) throw new Error(await explain(status, body?.error?.message));
+  if ([404, 429, 502, 503].includes(status)) throw new Busy();
+  if (!res.ok || body?.error) throw new Error(explain(status, body?.error?.message));
   const text = body?.choices?.[0]?.message?.content?.trim();
   if (!text) throw new Error("The model sent an empty answer. Try again or choose another model.");
   return text;
 }
 
-async function explain(status: number, message = ""): Promise<string> {
+function explain(status: number, message = ""): string {
   if (status === 401) return "OpenRouter no longer accepts this key. Sign out and sign in again.";
   if (status === 402) return "This key has no credit left.";
-  if (status === 429) {
-    const left = await keyInfo().then((i) => i.free?.remaining, () => undefined);
-    return left === 0 ? "Today's free requests are used up. Try again tomorrow." : "This free model is busy. Wait a moment or choose another model.";
-  }
-  if (status === 404 || status === 503) return "OpenRouter has no free provider for this model right now, or your privacy settings there don't allow it. Check them or choose another model.";
   return `The model could not answer (error ${status}${message ? `: ${message}` : ""}).`;
 }
