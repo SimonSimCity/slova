@@ -21,6 +21,7 @@ import TestRun from "./screens/TestRun.tsx";
 import Levels from "./screens/Levels.tsx";
 import Stats from "./screens/Stats.tsx";
 import Settings from "./screens/Settings.tsx";
+import TutorSetup from "./screens/TutorSetup.tsx";
 
 // The voice test loads the ONNX runtime: only when opened.
 const VoiceTest = lazy(() => import("./screens/VoiceTest.tsx"));
@@ -75,6 +76,9 @@ export function App() {
       break;
     case "settings":
       screen = <Settings />;
+      break;
+    case "tutor-setup":
+      screen = <TutorSetup />;
       break;
     case "voice-test":
       screen = (

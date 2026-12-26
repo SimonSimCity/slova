@@ -5,6 +5,7 @@ import { LANGUAGES } from "../../../content/languages/index.ts";
 import { db } from "./db.ts";
 import { COURSES } from "./content.ts";
 import type { CourseId, Level } from "./content.ts";
+import { DEFAULT_MODEL } from "./tutor.ts";
 
 export const MODES = ["choice", "flash", "listen", "type", "cloze", "forms"] as const;
 export type Mode = (typeof MODES)[number];
@@ -36,6 +37,8 @@ export type Settings = {
   theme: "system" | "light" | "dark";
   /** Show the on-screen Cyrillic keyboard under Russian answer fields. */
   cyrillicKeyboard: boolean;
+  /** Model id the tutor uses (MODELS in tutor.ts); its key is stored apart from the settings. */
+  tutorModel: string;
 };
 
 export const DEFAULTS: Settings = {
@@ -51,6 +54,7 @@ export const DEFAULTS: Settings = {
   voices: {},
   theme: "system",
   cyrillicKeyboard: false,
+  tutorModel: DEFAULT_MODEL,
 };
 
 let current: Settings = DEFAULTS;

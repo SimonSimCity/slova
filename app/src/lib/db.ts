@@ -121,6 +121,10 @@ export const dayKey = (t: number) => {
 
 // ---------- Backup ----------
 
+/** Values that never leave this device: the tutor's key and a sign-in in progress (tutor.ts). */
+const PRIVATE_KEYS = ["tutor-key", "tutor-login"];
+const isPublic = (v: KeyValue) => !PRIVATE_KEYS.includes(v.key);
+
 export type Backup = {
   format: "slova-backup";
   version: 1;
@@ -139,7 +143,7 @@ export async function exportBackup(): Promise<Backup> {
     states: await db.states.toArray(),
     logs: await db.logs.toArray(),
     attempts: await db.attempts.toArray(),
-    kv: await db.kv.toArray(),
+    kv: (await db.kv.toArray()).filter(isPublic),
   };
 }
 
@@ -148,11 +152,11 @@ export async function importBackup(b: Backup, mode: "replace" | "merge") {
   if (b.format !== "slova-backup") throw new Error("This is not a backup of this app.");
   await db.transaction("rw", [db.states, db.logs, db.attempts, db.kv], async () => {
     if (mode === "replace") {
-      await Promise.all([db.states.clear(), db.logs.clear(), db.attempts.clear(), db.kv.clear()]);
+      await Promise.all([db.states.clear(), db.logs.clear(), db.attempts.clear(), db.kv.where("key").noneOf(PRIVATE_KEYS).delete()]);
       await db.states.bulkPut(b.states);
       await db.logs.bulkPut(b.logs.map(({ id: _, ...l }) => l));
       await db.attempts.bulkPut(b.attempts.map(({ id: _, ...a }) => a));
-      await db.kv.bulkPut(b.kv);
+      await db.kv.bulkPut(b.kv.filter(isPublic));
       return;
     }
     const current = new Map((await db.states.toArray()).map((s) => [s.wordId, s]));
